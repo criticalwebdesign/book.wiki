@@ -3,24 +3,19 @@
 
 
 
-> Occassionally, we wanted to elaborate on a specific topic in the book or share other examples. The Wiki is where that content landed. 
-
-
-
-
-
-
-
 
 # Critical Web Design Resources
 <!-- https://bit.ly/cwd-resources -->
 
 
+> Occassionally, we wanted to elaborate on a specific topic in the book or share other examples. The Wiki is where that content landed. 
+
+
 A collection of related content, references, and inspiration to accompany the book. 
 
 
-- Find an issue and want to check the [Errata](errata.md)?
-- Want to share or ask a question? [Join the discussion](https://github.com/omundy/critical-web-design-book/discussions)
+- Find an issue? [Check the errata](../errata.md)
+- Want to share or ask a question? [Join the discussion](../discussions)
 
 
 
@@ -147,14 +142,8 @@ See these sites and texts for more inspiring examples of generative design:
 
 
 ### Flash
+👉 https://github.com/omundy/critical-web-design-book/wiki/Flash
 
-Macromedia’s Flash was a software tool that combined an animation timeline, a highly intuitive vector drawing and tweening tool, and a script editor which allowed creators to attach scripts to keyframes, objects, or events. Flash files could be exported in SWF format and then embedded in HTML. Flash was widespread, inspiring international conferences, and artists, designers, game developers across the web. Adobe, who purchased Macromedia, has mostly discontinued Flash today due to performance, accessibility, and security issues on mobile devices. While publishing Flash projects online is no longer possible one can still find evidence of its impact on generative design:
-
-- Flash Math Creativity (see photos http://levitated.net/bones/flashmath/photos.html) with interviews and sample code from generative artists and designers 
-- Jared Tarbell https://www.artnome.com/news/2020/8/24/interview-with-generative-artist-jared-tarbell 
-- Paul Prudence https://www.transphormetic.com/ 
-- Manny Tan https://experiments.withgoogle.com/search?q=Manny%20Tan 
-- The New York Times has recently made it possible to view all their interactive reporting built using Flash in their archives. See: Robert Kosara, “The New York Times Now Has a Web Flash Player,” (January 8, 2024) https://eagereyes.org/blog/2024/nytimes-web-flash-player.
 
 
 ### Electronic and Generative Literature
@@ -181,13 +170,7 @@ If you are interested in computational, electronic, or generative literature/poe
 
 
 ### Demoscene
-
-Another important influence on the history and practice of generative art is the demoscene, a subculture of hackers, clubs, and competitions (a.k.a. demoparties) (Figure 8.x) that blended creativity, hacking, and hardware testing. Emerging in Europe during the 1980s, demos were small self-contained computer programs written to test computer hardware capabilities using the most intense algorithmically-generated graphics and audio effects of the time. Typical competition categories restricted the size of the demo's executable, the compiled code packaged into a single file, by overall size (e.g. 1k, 4k, or 64k), and platform (8-bit like Atari or Commodore 64 or 16 bit Amiga). While the results (like "[PC DOS Demoscene mix](https://www.youtube.com/watch?v=O4T7pIs--LA)" or "[Hologon by The Electronic Knights [Amiga 500]](https://www.youtube.com/watch?v=pYtleuGV7ok)") might appear simplistic today, their output can be appreciated for their technical and artistic constraints when considering the abundant limitations on their hardware and access to programming resources (Stinson, Liz. “[The Ever-Changing Art of the Screensaver.](https://eyeondesign.aiga.org/the-ever-changing-art-of-the-screensaver/)” in Eye on Design).  
-
-
-<a href="https://upload.wikimedia.org/wikipedia/commons/e/ea/Assembly2004-areena01.jpg" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/Assembly2004-areena01.jpg" width="600"></a>
-
-Caption: Hackers gathered in an ice rink during the 2004 Assembly demoscene party in Finland
+👉 https://github.com/omundy/critical-web-design-book/wiki/Demoscene
 
 
 
