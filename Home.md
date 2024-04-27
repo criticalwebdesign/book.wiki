@@ -14,19 +14,16 @@
 A collection of related content, references, and inspiration to accompany the book. 
 
 
-- Find an issue? [Check the errata](../errata.md)
-- Want to share or ask a question? [Join the discussion](../discussions)
+- ⚠️ Find an issue? [Check the errata](../errata.md)
+- 🙌 Want to share or 💬 ask a question? [Join the discussion](../discussions)
 
 
 
-<!-- 
-## 0-Introduction
- -->
-
-## 1-Networks
 <!-- /////////////////////////////////////////////// -->
 
 
+
+## 1-Networks
 
 ### Design Manifestos
 
@@ -40,52 +37,52 @@ A list of manifestos by artists, designers, and engineers:
 
 
 
+<!-- /////////////////////////////////////////////// -->
 
 
 
 
 ## 2-View Source
+
+
+
+
 <!-- /////////////////////////////////////////////// -->
-
-
-
-
 
 
 
 
 ## 3-Critical Design
+
+
+
+
 <!-- /////////////////////////////////////////////// -->
-
-
-
-
 
 
 
 
 ## 4-On the Grid
+
+
+
 <!-- /////////////////////////////////////////////// -->
-
-
-
 
 
 
 
 
 ## 5-Usability & Forms
+
+
+
+
 <!-- /////////////////////////////////////////////// -->
-
-
-
-
 
 
 
 
 ## 6-Off the Grid
-<!-- /////////////////////////////////////////////// -->
 
 
 ### ch6 Inspiration
@@ -96,10 +93,15 @@ A list of manifestos by artists, designers, and engineers:
 
 
 
-## 7-Ethical Design
+
+
 <!-- /////////////////////////////////////////////// -->
 
 
+
+
+
+## 7-Ethical Design
 
 ### Accessibility Testing Tools
 
@@ -112,15 +114,12 @@ A list of accessibility testing tools that we found to be helpful and intuitive:
 
 
 
+<!-- /////////////////////////////////////////////// -->
 
 
 
 
 ## 8-Generative Design
-<!-- /////////////////////////////////////////////// -->
-
-
-
 
 
 ### Generative Art & Design
@@ -187,9 +186,12 @@ Example generative art and design web interfaces
 
 
 
+<!-- /////////////////////////////////////////////// -->
+
+
+
 
 ## 9-Data Tracking
-<!-- /////////////////////////////////////////////// -->
 
 
 ### ch9 Inspiration
@@ -201,6 +203,15 @@ Example generative art and design web interfaces
 
 
 
+### Data Privacy
+
+- Jamie Wilkinson and Greg Leuch (fffff.at) [Google Alarm extension](https://fffff.at/google-alarm/) 
+- Ben Grosser [Facebook Demetricator](https://bengrosser.com/projects/facebook-demetricator/)
+- Tim Schwartz [Resistant Systems](https://www.timschwartz.org/resistant-systems-spring-2022/), [Digital Resistance Kit](https://www.timschwartz.org/digital-resistance-kit/), [Password Cleanse](https://www.timschwartz.org/password-cleanse/) 
+- https://themarkup.org/series/blacklight
+- https://datadetoxkit.org/
+
+
 
 ### Javascript Prototype
 👉 https://github.com/omundy/critical-web-design-book/wiki/Javascript-Prototype
@@ -210,16 +221,15 @@ Example generative art and design web interfaces
 
 
 
-## 10-Design & Power
+
+
+
 <!-- /////////////////////////////////////////////// -->
 
 
 
-### Data Privacy
 
-- Jamie Wilkinson and Greg Leuch (fffff.at) [Google Alarm extension](https://fffff.at/google-alarm/) 
-- Ben Grosser [Facebook Demetricator](https://bengrosser.com/projects/facebook-demetricator/)
-- Tim Schwartz [Resistant Systems](https://www.timschwartz.org/resistant-systems-spring-2022/), [Digital Resistance Kit](https://www.timschwartz.org/digital-resistance-kit/), [Password Cleanse](https://www.timschwartz.org/password-cleanse/) 
+## 10-Design & Power
 
 
 
@@ -235,32 +245,43 @@ Groups who encourage technology companies to consider the public good over profi
 - https://accountabletech.org
 - https://cltc.berkeley.edu/
 - https://cyber.harvard.edu/
+- https://lowtechmagazine.com/
 
 
 ### Online Participation
 
 Examples that involve crowdsourced information, user contributions, or other shared experiences.
 
-- Alex Fuller [onamountaintop.com](http://www.onamountaintop.com/)	
 
-
-
+- https://tosdr.org/
+- https://en.greatfire.org/analyzer
+- https://thenicestplace.net/
+- Miranda July [Somebody](https://somebodyapp.com/)
+- Pip Shea [Any Cast](https://dev.themaninblue.com/anycast/)
+- Alex Fuller [On a Mountain Top](http://www.onamountaintop.com)
 
 
 ### Mapping
 
 - Brooke Singer [toxicsites.us](https://toxicsites.us) 
+- Lucas LaRochelle https://queeringthemap.com
+- Kyle McDonald https://exhaustingacrowd.com
+- Native Land Digital https://native-land.ca/
+- Yehwan Song [And it's pouring in Korea](https://www.instagram.com/p/CDwHr6nBb5S/), [Rainbow behind clouds](https://www.instagram.com/p/B4ca3lThEvQ/)
+- Jodi [GeoGoo](https://digitalartarchive.at/database/general/work/geo-goo.html)
+- James Bridle [Dronestagram](https://www.instagram.com/dronestagram/?hl=en)
+- https://www.geokitten.com
+- Josh Begley [Metadata+](https://joshbegley.com/metadata/)
 
 
 
 
+
+<!-- /////////////////////////////////////////////// -->
 
 
 
 ## 11-Distribution
-<!-- /////////////////////////////////////////////// -->
-
-
 
 ### Interactive Documentaries
 
@@ -270,6 +291,7 @@ Examples that involve crowdsourced information, user contributions, or other sha
 
 ### Data Journalism
 
+- https://themarkup.org/
 - [9 Ways To Imagine Jeff Bezos' Wealth](https://www.nytimes.com/interactive/2022/04/07/magazine/jeff-bezos-net-worth.html) The New York Times
 - Adam Pearce https://roadtolarissa.com/
 
