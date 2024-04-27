@@ -1,14 +1,13 @@
 <!-- https://bit.ly/cwd-wiki -->
+<!-- e.g. https://bit.ly/cwd-wiki#electronic-and-generative-literature -->
+
+
+
+> Occassionally, we wanted to elaborate on a specific topic in the book or share other examples. The Wiki is where that content landed. 
 
 
 
 
-
-Occassionally, we wanted to elaborate on a specific topic in the book or share other examples. The Wiki is where that content landed. 
-
-
-
-[Install-Node](Install-Node)
 
 
 
@@ -220,14 +219,14 @@ Example generative art and design web interfaces
 
 
 
-### Javascript Prototype
+<!-- ### Javascript Prototype -->
 
-👉 https://github.com/omundy/critical-web-design-book/wiki/Javascript-Prototype
+#### 👉 [Javascript-Prototype](Javascript-Prototype)
 
 
 ### Install Node
 
-👉 https://github.com/omundy/critical-web-design-book/wiki/Install-Node
+👉 [Install-Node](Install-Node)
 
 
 
