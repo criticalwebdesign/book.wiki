@@ -219,12 +219,14 @@ Example generative art and design web interfaces
 
 
 
-<!-- ### Javascript Prototype -->
+### Javascript Prototype
 
- 👉
+👉 https://github.com/omundy/critical-web-design-book/wiki/Javascript-Prototype
 
-#### [Javascript-Prototype](Javascript-Prototype)
-#### [Install-Node](Install-Node)
+
+### Install Node
+
+👉 https://github.com/omundy/critical-web-design-book/wiki/Install-Node
 
 
 
