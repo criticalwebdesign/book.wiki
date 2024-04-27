@@ -220,12 +220,9 @@ Example generative art and design web interfaces
 
 
 ### Javascript Prototype
-
 👉 https://github.com/omundy/critical-web-design-book/wiki/Javascript-Prototype
 
-
 ### Install Node
-
 👉 https://github.com/omundy/critical-web-design-book/wiki/Install-Node
 
 
@@ -234,8 +231,9 @@ Example generative art and design web interfaces
 <!-- /////////////////////////////////////////////// -->
 
 
+<a href="#data-privacy">Data Privacy</a>
 
-### Data Privacy
+<!-- ### Data Privacy -->
 
 - Jamie Wilkinson and Greg Leuch (fffff.at) [Google Alarm extension](https://fffff.at/google-alarm/) 
 - Ben Grosser [Facebook Demetricator](https://bengrosser.com/projects/facebook-demetricator/)
