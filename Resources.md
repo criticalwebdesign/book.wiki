@@ -1,4 +1,4 @@
-Welcome to the critical-web-design-book wiki!
+Occassionally, we wanted to elaborate on a specific topic in the book or share other examples. The Wiki is where that content landed. 
 
 
 
