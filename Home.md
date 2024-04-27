@@ -221,12 +221,10 @@ Example generative art and design web interfaces
 
 <!-- ### Javascript Prototype -->
 
-#### 👉 [Javascript-Prototype](Javascript-Prototype)
+ 👉
 
-
-### Install Node
-
-👉 [Install-Node](Install-Node)
+#### [Javascript-Prototype](Javascript-Prototype)
+#### [Install-Node](Install-Node)
 
 
 
