@@ -231,9 +231,8 @@ Example generative art and design web interfaces
 <!-- /////////////////////////////////////////////// -->
 
 
-<a href="#data-privacy">Data Privacy</a>
 
-<!-- ### Data Privacy -->
+### Data Privacy
 
 - Jamie Wilkinson and Greg Leuch (fffff.at) [Google Alarm extension](https://fffff.at/google-alarm/) 
 - Ben Grosser [Facebook Demetricator](https://bengrosser.com/projects/facebook-demetricator/)
