@@ -232,18 +232,6 @@ Example generative art and design web interfaces
 ## 10-Design & Power
 
 
-### Map Tileset Providers
-
-- https://alexurquhart.github.io/free-tiles/
-- https://wiki.openstreetmap.org/wiki/Raster_tile_providers
-- https://leaflet-extras.github.io/leaflet-providers/preview/
-- https://maps.stamen.com/
-- https://www.thunderforest.com/maps/
-- https://www.mapbox.com/gallery
-
-
-
-
 ### Organizations
 
 Groups who encourage technology companies to consider the public good over profit
@@ -272,19 +260,34 @@ Examples that involve crowdsourced information, user contributions, or other sha
 - Alex Fuller [On a Mountain Top](http://www.onamountaintop.com)
 
 
-### Mapping
+### Map Inspiration
 
+- Jodi https://geogoo.net/
 - Brooke Singer [toxicsites.us](https://toxicsites.us) 
 - Lucas LaRochelle https://queeringthemap.com
 - Kyle McDonald https://exhaustingacrowd.com
 - Native Land Digital https://native-land.ca/
 - Yehwan Song [And it's pouring in Korea](https://www.instagram.com/p/CDwHr6nBb5S/), [Rainbow behind clouds](https://www.instagram.com/p/B4ca3lThEvQ/)
-- Jodi [GeoGoo](https://digitalartarchive.at/database/general/work/geo-goo.html)
 - James Bridle [Dronestagram](https://www.instagram.com/dronestagram/?hl=en)
 - https://www.geokitten.com
 - Josh Begley [Metadata+](https://joshbegley.com/metadata/)
+- Owen Mundy https://iknowwhereyourcatlives.com/
 
 
+### Map Tileset Providers
+
+- https://alexurquhart.github.io/free-tiles/
+- https://wiki.openstreetmap.org/wiki/Raster_tile_providers
+- https://leaflet-extras.github.io/leaflet-providers/preview/
+- https://maps.stamen.com/
+- https://www.thunderforest.com/maps/
+- https://www.mapbox.com/gallery
+
+### Map Resources
+
+- https://leafletjs.com/
+- https://geojson.io
+- https://jsonlint.com/
 
 
 
