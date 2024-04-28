@@ -232,6 +232,17 @@ Example generative art and design web interfaces
 ## 10-Design & Power
 
 
+### Map Tileset Providers
+
+- https://alexurquhart.github.io/free-tiles/
+- https://wiki.openstreetmap.org/wiki/Raster_tile_providers
+- https://leaflet-extras.github.io/leaflet-providers/preview/
+- https://maps.stamen.com/
+- https://www.thunderforest.com/maps/
+- https://www.mapbox.com/gallery
+
+
+
 
 ### Organizations
 
