@@ -312,5 +312,4 @@ Examples that involve crowdsourced information, user contributions, or other sha
 
 ### All Resources
 
-### Install Node
 👉 https://github.com/omundy/critical-web-design-book/wiki/Resources
