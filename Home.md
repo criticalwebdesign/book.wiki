@@ -291,6 +291,51 @@ Examples that involve crowdsourced information, user contributions, or other sha
 
 
 
+
+
+### Glitch Tips
+
+- Check the status https://status.glitch.com/ 
+- Type `refresh` in the console to get a server to restart 
+- Start a server (if it didn't) `node .`
+- Import a file from the web `wget <url>`
+
+
+
+### Glitch Starter Projects
+
+- https://glitch.com/discover 
+- https://glitch.com/@glitch 
+- "Hello World" https://glitch.com/edit/#!/glitch-hello-website 
+- "Hello Node" https://glitch.com/edit/#!/glitch-hello-node 
+- "Hello Node/Express" https://glitch.com/edit/#!/hello-express 
+- "Hello Node/Express/SQLite" https://glitch.com/edit/#!/hello-sqlite  
+- https://blog.glitch.com/apps-we-love/
+
+
+
+### SQLite
+
+- Check a database file exists (in .data directory) `ls -la .data`
+- Delete (reset) a database `rm .data/sqlite.db` 
+- Dump a table `sqlite3 .data/sqlite.db "select * from People"`
+- Dump a table into an html file `sqlite3 .data/sqlite.db "select * from People" > export.html`
+- More https://sqlitetutorial.net/sqlite-commands
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- /////////////////////////////////////////////// -->
 
 
