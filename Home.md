@@ -22,7 +22,8 @@ A collection of related content, references, and inspiration to accompany the bo
 
 # 0-Introduction
 
-👉 https://github.com/omundy/critical-web-design-book/wiki/Chapter-0
+- [Chapter-0](Chapter-0) Introduction
+- [Chapter-1](Chapter-1) Networks
 
 # 1-Networks
 
