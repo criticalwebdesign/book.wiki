@@ -1,13 +1,6 @@
 
-# Data Tracking
+Links, references, and footnotes from CHapter 9 - Data Tracking.
 
-
-## ch9 Inspiration
-
-- https://clickclickclick.click/ 
-- https://pointerpointer.com/ 
-- https://studiomoniker.com/projects/do-not-touch 
-- https://designingfriction.com/ 
 
 
 
@@ -18,7 +11,8 @@
 - Tim Schwartz [Resistant Systems](https://www.timschwartz.org/resistant-systems-spring-2022/), [Digital Resistance Kit](https://www.timschwartz.org/digital-resistance-kit/), [Password Cleanse](https://www.timschwartz.org/password-cleanse/) 
 - https://themarkup.org/series/blacklight
 - https://datadetoxkit.org/
-
+- https://clickclickclick.click/ 
+- https://pointerpointer.com/ 
 
 
 ## Javascript Prototype
