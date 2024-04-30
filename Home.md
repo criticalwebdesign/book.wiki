@@ -20,30 +20,18 @@ A collection of related content, references, and inspiration to accompany the bo
 <!-- /////////////////////////////////////////////// -->
 
 
-# 0-Introduction
+## Chapters
 
-- [Chapter-0](Chapter-0) Introduction
-- [Chapter-1](Chapter-1) Networks
+- [Chapter 0 - Introduction](Chapter-0)
+- [Chapter 1 - Networks](Chapter-01)
+- [Chapter 2 - View Source](Chapter-02)
+- [Chapter 3 - Critical Design](Chapter-03)
+- [Chapter 4 - On the Grid](Chapter-04)
+- [Chapter 5 - Usability & Forms](Chapter-05)
 
-# 1-Networks
 
-👉 https://github.com/omundy/critical-web-design-book/wiki/Chapter-1
 
-# 2-View Source
 
-👉 https://github.com/omundy/critical-web-design-book/wiki/Chapter-2
-
-# 3-Critical Design
-
-👉 https://github.com/omundy/critical-web-design-book/wiki/Chapter-3
-
-# 4-On the Grid
-
-👉 https://github.com/omundy/critical-web-design-book/wiki/Chapter-4
-
-# 5-Usability & Forms
-
-👉 https://github.com/omundy/critical-web-design-book/wiki/Chapter-5
 
 # 6-Off the Grid
 
