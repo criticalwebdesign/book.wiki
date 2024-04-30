@@ -1,8 +1,8 @@
 
 <!-- # Critical Web Design Resources -->
 <!-- https://bit.ly/cwd-wiki -->
-<!-- https://bit.ly/cwd-wiki-9 -->
-<!-- https://bit.ly/cwd-wiki-9#data-privacy -->
+<!-- https://bit.ly/cwd-wiki-09 -->
+<!-- https://bit.ly/cwd-wiki-09#data-privacy -->
 
 
 
@@ -22,15 +22,15 @@ A collection of related content, references, and inspiration to accompany the bo
 ## Chapters
 
 - [Chapter 0 - Introduction](Chapter-0)
-- [Chapter 1 - Networks](Chapter-01)
-- [Chapter 2 - View Source](Chapter-02)
-- [Chapter 3 - Critical Design](Chapter-03)
-- [Chapter 4 - On the Grid](Chapter-04)
-- [Chapter 5 - Usability & Forms](Chapter-05)
-- [Chapter 6 - Off the Grid](Chapter-06)
-- [Chapter 7 - Ethical Design](Chapter-07)
-- [Chapter 8 - Generative Design](Chapter-08)
-- [Chapter 9 - Data Tracking](Chapter-09)
+- [Chapter 01 - Networks](Chapter-01)
+- [Chapter 02 - View Source](Chapter-02)
+- [Chapter 03 - Critical Design](Chapter-03)
+- [Chapter 04 - On the Grid](Chapter-04)
+- [Chapter 05 - Usability & Forms](Chapter-05)
+- [Chapter 06 - Off the Grid](Chapter-06)
+- [Chapter 07 - Ethical Design](Chapter-07)
+- [Chapter 08 - Generative Design](Chapter-08)
+- [Chapter 09 - Data Tracking](Chapter-09)
 - [Chapter 10 - Design & Power](Chapter-10)
 - [Chapter 11 - Distribution](Chapter-11)
 
