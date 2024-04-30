@@ -19,5 +19,5 @@ Links, references, and footnotes from Chapter 4 - On the Grid
 
 ## Resources
 
-- [HTML & CSS](Resources.md#html-css)
-- [Javascript](Resources.md#javascript)
+- [HTML & CSS](Resources#html-css)
+- [Javascript](Resources#javascript)

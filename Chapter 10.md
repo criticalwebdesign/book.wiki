@@ -88,7 +88,7 @@ Examples that involve crowdsourced information, user contributions, or other sha
 
 ## SQLite Tips
 
-- [SQLite](Resources.md#json)
+- [SQLite](Resources#json)
 - Check a database file exists (in .data directory) `ls -la .data`
 - Delete (reset) a database `rm .data/sqlite.db` 
 - Dump a table `sqlite3 .data/sqlite.db "select * from People"`
@@ -98,8 +98,8 @@ Examples that involve crowdsourced information, user contributions, or other sha
 
 ## Resources
 
-- [HTML & CSS](Resources.md#html-css)
-- [Javascript](Resources.md#javascript)
-- [Node.js](Resources.md#javascript)
-- [JSON](Resources.md#json)
+- [HTML & CSS](Resources#html-css)
+- [Javascript](Resources#javascript)
+- [Node.js](Resources#javascript)
+- [JSON](Resources#json)
 

@@ -19,5 +19,5 @@ A list of manifestos by artists, designers, and engineers:
 
 ## Resources
 
-- [Git & Github](Resources.md#git)
-- [HTML & CSS](Resources.md#html-css)
+- [Git & Github](Resources#git)
+- [HTML & CSS](Resources#html-css)
