@@ -1,10 +1,10 @@
 
 
 
-## 8-Generative Design
 
 
-### Generative Art & Design
+
+## Generative Art & Design
 
 See these sites and texts for more inspiring examples of generative design: 
 
@@ -16,13 +16,13 @@ See these sites and texts for more inspiring examples of generative design:
 - Google Experiments https://experiments.withgoogle.com/ 
 
 
-### Creative Coding Tools
+## Creative Coding Tools
 
 - Two.js https://two.js.org (Jonathan "Jono" Brandel) is a two-dimensional drawing library for the web that also lets you output graphics to the page using SVG, HTML Canvas, and WebGL. See his [codepen](https://codepen.io/jonobr1/) for [inspiring examples](https://codepen.io/jonobr1/pen/MWaeWRr) [created using two.js](https://codepen.io/jonobr1/pen/qBONdKX)
 - Three.js https://threejs.org (Ricardo Cabello) is a 3D graphics library for the web using JS and WebGL. This framework, and Cabello's (“mrdoob”) personal work, is rooted in the early generative visualizations of the DemoScene and Flash. See his [work](https://mrdoob.com/#/117/fire) at https://mrdoob.com
 
 
-### Flash
+## Flash
 
 Macromedia’s Flash was a software tool that combined an animation timeline, a highly intuitive vector drawing and tweening tool, and a script editor which allowed creators to attach scripts to keyframes, objects, or events. Flash files could be exported in SWF format and then embedded in HTML. Flash was widespread, inspiring international conferences, and artists, designers, game developers across the web. Adobe, who purchased Macromedia, has mostly discontinued Flash today due to performance, accessibility, and security issues on mobile devices. While publishing Flash projects online is no longer possible one can still find evidence of its impact on generative design:
 
@@ -34,7 +34,7 @@ Macromedia’s Flash was a software tool that combined an animation timeline, a 
 
 
 
-### Electronic and Generative Literature
+## Electronic and Generative Literature
 
 If you are interested in computational, electronic, or generative literature/poetry, the following organizations, journals, prize, and school offer much inspiration:
 
@@ -47,7 +47,7 @@ If you are interested in computational, electronic, or generative literature/poe
 
 
 
-### Generative Design in Games
+## Generative Design in Games
 
 - https://gigl.scs.carleton.ca/sites/default/files/ling_xu/treemodelingwithguidingvectors.pdf
 - https://www.google.com/search?q=procedural+generation&tbm=isch
@@ -57,7 +57,7 @@ If you are interested in computational, electronic, or generative literature/poe
 - https://en.wikipedia.org/wiki/Boids
 
 
-### Demoscene
+## Demoscene
 
 Another important influence on the history and practice of generative art is the demoscene, a subculture of hackers, clubs, and competitions (a.k.a. demoparties) (Figure 8.x) that blended creativity, hacking, and hardware testing. Emerging in Europe during the 1980s, demos were small self-contained computer programs written to test computer hardware capabilities using the most intense algorithmically-generated graphics and audio effects of the time. Typical competition categories restricted the size of the demo's executable, the compiled code packaged into a single file, by overall size (e.g. 1k, 4k, or 64k), and platform (8-bit like Atari or Commodore 64 or 16 bit Amiga). While the results (like "[PC DOS Demoscene mix](https://www.youtube.com/watch?v=O4T7pIs--LA)" or "[Hologon by The Electronic Knights [Amiga 500]](https://www.youtube.com/watch?v=pYtleuGV7ok)") might appear simplistic today, their output can be appreciated for their technical and artistic constraints when considering the abundant limitations on their hardware and access to programming resources (Stinson, Liz. “[The Ever-Changing Art of the Screensaver.](https://eyeondesign.aiga.org/the-ever-changing-art-of-the-screensaver/)” in Eye on Design).  
 
@@ -68,7 +68,7 @@ Caption: Hackers gathered in an ice rink during the 2004 Assembly demoscene part
 
 
 
-### Generative Interfaces
+## Generative Interfaces
 
 Example generative art and design web interfaces
 
@@ -80,14 +80,14 @@ Example generative art and design web interfaces
 
 
 
-### P5.js
+## P5.js
 
 - https://p5js.org/
 - https://www.w3schools.com/graphics/canvas_intro.asp
 
 
 
-### SVG
+## SVG
 
 - https://www.w3schools.com/colors/default.asp
 - https://www.w3schools.com/graphics/svg_intro.asp
