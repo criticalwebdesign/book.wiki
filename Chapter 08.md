@@ -7,7 +7,7 @@ Links, references, and footnotes from Chapter 8 - Generative Design
 
 ## Generative Art & Design
 
-See these sites and texts for more inspiring examples of generative design: 
+More inspiring examples of generative design
 
 - A browser extension that shows curated generative works when you open a new tab https://arttab.xyz/ 
 - A selection of generative projects https://www.artblocks.io/ 
@@ -37,7 +37,7 @@ Macromedia’s Flash was a software tool that combined an animation timeline, a 
 
 ## Electronic and Generative Literature
 
-Examples related to computational, electronic, or generative literature/poetry:
+Examples related to computational, electronic, or generative literature/poetry
 
 - The Electronic Literature Archives https://eliterature.org/electronic-literature-archives/
 - The Electronic Literature Organization https://eliterature.org/
@@ -50,6 +50,8 @@ Examples related to computational, electronic, or generative literature/poetry:
 
 ## Generative Design in Games
 
+Related examples found in video games
+
 - https://gigl.scs.carleton.ca/sites/default/files/ling_xu/treemodelingwithguidingvectors.pdf
 - https://www.google.com/search?q=procedural+generation&tbm=isch
 - https://taper.badquar.to/2/tty.html
@@ -61,7 +63,6 @@ Examples related to computational, electronic, or generative literature/poetry:
 ## Demoscene
 
 Another important influence on the history and practice of generative art is the demoscene, a subculture of hackers, clubs, and competitions (a.k.a. demoparties) (Figure 8.x) that blended creativity, hacking, and hardware testing. Emerging in Europe during the 1980s, demos were small self-contained computer programs written to test computer hardware capabilities using the most intense algorithmically-generated graphics and audio effects of the time. Typical competition categories restricted the size of the demo's executable, the compiled code packaged into a single file, by overall size (e.g. 1k, 4k, or 64k), and platform (8-bit like Atari or Commodore 64 or 16 bit Amiga). While the results (like "[PC DOS Demoscene mix](https://www.youtube.com/watch?v=O4T7pIs--LA)" or "[Hologon by The Electronic Knights [Amiga 500]](https://www.youtube.com/watch?v=pYtleuGV7ok)") might appear simplistic today, their output can be appreciated for their technical and artistic constraints when considering the abundant limitations on their hardware and access to programming resources (Stinson, Liz. “[The Ever-Changing Art of the Screensaver.](https://eyeondesign.aiga.org/the-ever-changing-art-of-the-screensaver/)” in Eye on Design).  
-
 
 <a href="https://upload.wikimedia.org/wikipedia/commons/e/ea/Assembly2004-areena01.jpg" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/Assembly2004-areena01.jpg" width="600"></a>
 

@@ -1,5 +1,5 @@
 
-# Critical Web Design Resources
+<!-- # Critical Web Design Resources -->
 <!-- https://bit.ly/cwd-wiki -->
 <!-- https://bit.ly/cwd-wiki-9 -->
 <!-- https://bit.ly/cwd-wiki-9#data-privacy -->
@@ -7,7 +7,9 @@
 
 
 
-> Occassionally, we wanted to elaborate on a specific topic in the book or share other examples. The Wiki is where that content landed. 
+<!-- > Occassionally, we wanted to elaborate on a specific topic in the book or share other examples. The Wiki is where that content landed.  -->
+
+
 
 
 A collection of related content, references, and inspiration to accompany the book. 
