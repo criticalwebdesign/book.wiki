@@ -17,9 +17,6 @@ A collection of related content, references, and inspiration to accompany the bo
 
 
 
-<!-- /////////////////////////////////////////////// -->
-
-
 ## Chapters
 
 - [Chapter 0 - Introduction](Chapter-0)
@@ -28,37 +25,14 @@ A collection of related content, references, and inspiration to accompany the bo
 - [Chapter 3 - Critical Design](Chapter-03)
 - [Chapter 4 - On the Grid](Chapter-04)
 - [Chapter 5 - Usability & Forms](Chapter-05)
-
-
-
-
-
-# 6-Off the Grid
-
-👉 https://github.com/omundy/critical-web-design-book/wiki/Chapter-6
-
-# 7-Ethical Design
-
-👉 https://github.com/omundy/critical-web-design-book/wiki/Chapter-7
-
-# 8-Generative Design
-
-👉 https://github.com/omundy/critical-web-design-book/wiki/Chapter-8
-
-# 9-Data Tracking
-
-👉 https://github.com/omundy/critical-web-design-book/wiki/Chapter-9
-
-# 10-Design & Power
-
-👉 https://github.com/omundy/critical-web-design-book/wiki/Chapter-10
-
-# 11-Distribution
-
-👉 https://github.com/omundy/critical-web-design-book/wiki/Chapter-11
-
+- [Chapter 6 - Off the Grid](Chapter-06)
+- [Chapter 7 - Ethical Design](Chapter-07)
+- [Chapter 8 - Generative Design](Chapter-08)
+- [Chapter 9 - Data Tracking](Chapter-09)
+- [Chapter 10 - Design & Power](Chapter-10)
+- [Chapter 11 - Distribution](Chapter-11)
 
 
 ## All Resources
 
-👉 https://github.com/omundy/critical-web-design-book/wiki/Resources
+- [Resources for the whole book](Resources)
