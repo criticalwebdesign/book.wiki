@@ -1,5 +1,5 @@
 
-Links, references, and footnotes from CHapter 9 - Data Tracking.
+Links, references, and footnotes from Chapter 9 - Data Tracking
 
 
 

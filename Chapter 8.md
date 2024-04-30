@@ -36,7 +36,7 @@ Macromedia’s Flash was a software tool that combined an animation timeline, a 
 
 ## Electronic and Generative Literature
 
-If you are interested in computational, electronic, or generative literature/poetry, the following organizations, journals, prize, and school offer much inspiration:
+Examples related to computational, electronic, or generative literature/poetry:
 
 - The Electronic Literature Archives https://eliterature.org/electronic-literature-archives/
 - The Electronic Literature Organization https://eliterature.org/
