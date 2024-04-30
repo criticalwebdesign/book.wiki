@@ -113,7 +113,8 @@ node index.js
 
 ## Resources
 
+- [HTML & CSS](Resources.md#html-css)
+- [Javascript](Resources.md#javascript)
 - [Node.js](Resources.md#javascript)
 - [JSON](Resources.md#json)
-
 

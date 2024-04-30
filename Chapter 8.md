@@ -1,4 +1,5 @@
 
+Links, references, and footnotes from Chapter 8 - Generative Design
 
 
 
@@ -94,6 +95,8 @@ Example generative art and design web interfaces
 
 
 
-<!-- /////////////////////////////////////////////// -->
+## Resources
 
+- [HTML & CSS](Resources.md#html-css)
+- [Javascript](Resources.md#javascript)
 

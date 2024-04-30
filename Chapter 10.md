@@ -95,3 +95,11 @@ Examples that involve crowdsourced information, user contributions, or other sha
 - Dump a table into an html file `sqlite3 .data/sqlite.db "select * from People" > export.html`
 
 
+
+## Resources
+
+- [HTML & CSS](Resources.md#html-css)
+- [Javascript](Resources.md#javascript)
+- [Node.js](Resources.md#javascript)
+- [JSON](Resources.md#json)
+
