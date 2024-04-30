@@ -25,6 +25,10 @@ A collection of related content, references, and inspiration to accompany the bo
 
 ## 1-Networks
 
+
+- [Git & Github](Resources.md#git)
+
+
 ### Design Manifestos
 
 A list of manifestos by artists, designers, and engineers:
@@ -44,6 +48,8 @@ A list of manifestos by artists, designers, and engineers:
 
 ## 2-View Source
 
+- [HTML & CSS](Resources.md#html-css)
+
 
 
 
@@ -57,12 +63,27 @@ A list of manifestos by artists, designers, and engineers:
 
 
 
+
 <!-- /////////////////////////////////////////////// -->
 
 
 
 
 ## 4-On the Grid
+
+
+### UX Design
+
+- https://www.figma.com/resource-library/design-basics/
+- https://uxtools.co/challenges/
+- https://help.figma.com/hc/en-us
+
+
+
+### Bootstrap
+
+- https://getbootstrap.com/
+- https://www.w3schools.com/bootstrap5/index.php
 
 
 
@@ -84,12 +105,16 @@ A list of manifestos by artists, designers, and engineers:
 
 ## 6-Off the Grid
 
+- [Javascript](Resources.md#javascript)
+
+
 
 ### ch6 Inspiration
 
 - Murial Cooper [1](https://mitpress.mit.edu/university-press-week-throwback-thursday-featuring-muriel-cooper/)
 - Jacqueline Casey [1](https://issuu.com/sebastianchapman/docs/comd1200_chapmansebastian_designheroes_presentatio) [2](https://www.google.com/search?q=Jacqueline+Casey+designer&tbm=isch)
 - Daniel Temkin [esoteric.codes](https://esoteric.codes)
+
 
 
 
@@ -121,74 +146,7 @@ A list of accessibility testing tools that we found to be helpful and intuitive:
 
 ## 8-Generative Design
 
-
-### Generative Art & Design
-
-See these sites and texts for more inspiring examples of generative design: 
-
-- A browser extension that shows curated generative works when you open a new tab https://arttab.xyz/ 
-- A selection of generative projects https://www.artblocks.io/ 
-- Generative Design: Visualize, Program, and Create with JavaScript in p5.js, 2nd Edition (2018) https://generative-gestaltung.de
-- Form+Code in Design, Art, and Architecture (2010) https://formandcode.com 
-- Generative design tutorials and examples https://generativeartistry.com/ 
-- Google Experiments https://experiments.withgoogle.com/ 
-
-
-### Creative Coding Tools
-
-- Two.js https://two.js.org (Jonathan "Jono" Brandel) is a two-dimensional drawing library for the web that also lets you output graphics to the page using SVG, HTML Canvas, and WebGL. See his [codepen](https://codepen.io/jonobr1/) for [inspiring examples](https://codepen.io/jonobr1/pen/MWaeWRr) [created using two.js](https://codepen.io/jonobr1/pen/qBONdKX)
-- Three.js https://threejs.org (Ricardo Cabello) is a 3D graphics library for the web using JS and WebGL. This framework, and Cabello's (“mrdoob”) personal work, is rooted in the early generative visualizations of the DemoScene and Flash. See his [work](https://mrdoob.com/#/117/fire) at https://mrdoob.com
-
-
-### Flash
-👉 https://github.com/omundy/critical-web-design-book/wiki/Flash
-
-
-
-### Electronic and Generative Literature
-
-If you are interested in computational, electronic, or generative literature/poetry, the following organizations, journals, prize, and school offer much inspiration:
-
-- The Electronic Literature Archives https://eliterature.org/electronic-literature-archives/
-- The Electronic Literature Organization https://eliterature.org/
-- The New Media Writing Prize https://newmediawritingprize.co.uk/
-- The New River: A Journal of Digital Art & Literature https://thenewriver.us/
-- The School for Poetic Computation https://sfpc.study/
-- Taper https://taper.badquar.to/
-
-
-
-### Generative Design in Games
-
-- https://gigl.scs.carleton.ca/sites/default/files/ling_xu/treemodelingwithguidingvectors.pdf
-- https://www.google.com/search?q=procedural+generation&tbm=isch
-- https://taper.badquar.to/2/tty.html
-- https://en.wikipedia.org/wiki/Development_of_No_Man%27s_Sky
-- https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life
-- https://en.wikipedia.org/wiki/Boids
-
-
-### Demoscene
-👉 https://github.com/omundy/critical-web-design-book/wiki/Demoscene
-
-
-
-
-### Generative Interfaces
-
-Example generative art and design web interfaces
-
-- The NSynth Sound Maker (2017) by Yotam Mann https://experiments.withgoogle.com/sound-maker
-- Pixeldudesmaker by 0x72 https://0x72.itch.io/pixeldudesmaker
-- itch.io is popular for publishing indie games, but also showcases an impressive collection of procedural generators https://itch.io/tools/tag-procedural 
-- Pippen Barr https://pippinbarr.com/itisasifyouweredoingwork/
-
-
-
-
-<!-- /////////////////////////////////////////////// -->
-
-
+👉 https://github.com/omundy/critical-web-design-book/wiki/Chapter-8
 
 
 ## 9-Data Tracking
@@ -218,6 +176,13 @@ Example generative art and design web interfaces
 
 ### Install Node
 👉 https://github.com/omundy/critical-web-design-book/wiki/Install-Node
+
+
+- [Node.js](Resources.md#javascript)
+- [JSON](Resources.md#json)
+
+
+
 
 
 
@@ -311,19 +276,16 @@ Examples that involve crowdsourced information, user contributions, or other sha
 - "Hello Node/Express" https://glitch.com/edit/#!/hello-express 
 - "Hello Node/Express/SQLite" https://glitch.com/edit/#!/hello-sqlite  
 - https://blog.glitch.com/apps-we-love/
+- https://glitch.com/@storage
 
 
+### SQLite Tips
 
-### SQLite
-
+- [SQLite](Resources.md#json)
 - Check a database file exists (in .data directory) `ls -la .data`
 - Delete (reset) a database `rm .data/sqlite.db` 
 - Dump a table `sqlite3 .data/sqlite.db "select * from People"`
 - Dump a table into an html file `sqlite3 .data/sqlite.db "select * from People" > export.html`
-- More https://sqlitetutorial.net/sqlite-commands
-
-
-
 
 
 
