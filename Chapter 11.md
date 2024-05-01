@@ -2,8 +2,14 @@
 Links, references, and footnotes from Chapter 11 - Distribution
 
 
+## Platforms
 
-## Interactive Documentaries
+Glitch is unique, but there are other free full-stack platforms
+
+-
+
+
+## Interactive Documentary
 
 - https://docubase.mit.edu/
 - https://donottrack-doc.com/en/episodes/

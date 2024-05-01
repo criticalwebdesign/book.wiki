@@ -115,6 +115,6 @@ node index.js
 
 - [HTML & CSS](Resources#html-css)
 - [Javascript](Resources#javascript)
-- [Node.js](Resources#javascript)
+- [Node.js](Resources#nodejs)
 - [JSON](Resources#json)
 
