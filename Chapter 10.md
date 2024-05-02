@@ -30,6 +30,7 @@ Examples that involve crowdsourced information, user contributions, or other sha
 - Miranda July [Somebody](https://somebodyapp.com/)
 - Pip Shea [Any Cast](https://dev.themaninblue.com/anycast/)
 - Alex Fuller [On a Mountain Top](http://www.onamountaintop.com)
+- Jonathan Harris and Sep Kamvar http://wefeelfine.org/
 
 
 ## Map Inspiration

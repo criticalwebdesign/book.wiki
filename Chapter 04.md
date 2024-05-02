@@ -15,6 +15,8 @@ Links, references, and footnotes from Chapter 4 - On the Grid
 
 - https://getbootstrap.com/
 - https://www.w3schools.com/bootstrap5/index.php
+- https://getbootstrap.com/docs/5.3/customize/sass/#color-contrast
+
 
 
 ## Resources

@@ -15,6 +15,7 @@ More inspiring examples of generative design
 - Form+Code in Design, Art, and Architecture (2010) https://formandcode.com 
 - Generative design tutorials and examples https://generativeartistry.com/ 
 - Google Experiments https://experiments.withgoogle.com/ 
+- https://www.rightclicksave.com/article/an-interview-with-frieder-nake
 
 
 ## Creative Coding Tools
@@ -83,7 +84,7 @@ Example generative art and design web interfaces
 - Pixeldudesmaker by 0x72 https://0x72.itch.io/pixeldudesmaker
 - itch.io is popular for publishing indie games, but also showcases an impressive collection of procedural generators https://itch.io/tools/tag-procedural 
 - Pippen Barr https://pippinbarr.com/itisasifyouweredoingwork/
-
+- https://galaxykate0.tumblr.com/post/139774965871/so-you-want-to-build-a-generator
 
 
 
