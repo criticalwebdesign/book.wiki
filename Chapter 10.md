@@ -48,7 +48,8 @@ Examples that involve crowdsourced information, user contributions, or other sha
 
 ## Map Tileset Providers
 
-- https://alexurquhart.github.io/free-tiles/
+- https://omundy.github.io/free-tiles/
+- http://mc.bbbike.org/mc/
 - https://wiki.openstreetmap.org/wiki/Raster_tile_providers
 - https://leaflet-extras.github.io/leaflet-providers/preview/
 - https://maps.stamen.com/

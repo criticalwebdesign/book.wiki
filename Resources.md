@@ -1,21 +1,27 @@
 # Resources
 
 
+## Design
 
-### Git
+- https://designlab.com/figma-101-course/design-an-app-screen
+- https://digital.gov/topics/usability/
+
+
+
+## Git
 
 - https://www.w3schools.com/git/default.asp
 - https://www.codecademy.com/learn/learn-git
 
 
 
-### Web Development
+## Web Development
 
 - https://www.w3schools.com/whatis/default.asp
 
 
 
-### HTML CSS
+## HTML CSS
 
 - https://www.codecademy.com/catalog/language/html-css
 - https://www.w3schools.com/html/default.asp
@@ -24,28 +30,29 @@
 
 
 
-### Bootstrap
+## Bootstrap
 
 - https://getbootstrap.com/
 - https://www.w3schools.com/bootstrap5/index.php
 
 
 
-### Javascript
+## Javascript
 
 - https://www.w3schools.com/js/default.asp
 - https://www.codecademy.com/catalog/language/javascript
 - https://www.codecademy.com/learn/learn-intermediate-javascript
+- https://eloquentjavascript.net/
+- https://javascript.info/
 
 
 
-
-### JSON
+## JSON
 
 - https://www.w3schools.com/js/js_json_intro.asp
 
 
-### Node.js
+## Node.js
 
 - https://www.w3schools.com/nodejs/default.asp
 - https://www.codecademy.com/learn/learn-node-js
@@ -53,7 +60,7 @@
 
 
 
-### SQLite
+## SQLite
 
 - https://www.w3schools.com/sql/default.asp
 - https://www.codecademy.com/catalog/language/sql
@@ -62,10 +69,7 @@
 
 
 
-
-
-
-### Libraries
+## Libraries
 
 - https://getbootstrap.com/
 - https://get.foundation/
@@ -85,8 +89,24 @@
 - http://htmlpurifier.org/
 
 
-### Assets
+## Assets
 
 - https://saganipsum.com/
 - https://hipsum.co/
 - https://cupcakeipsum.com/
+- https://thenounproject.com/
+- https://fontawesome.com/search?m=free&o=r
+- https://patterns.helloyes.dev/
+
+
+## Color
+
+- https://coolors.co/palettes/trending
+- https://colorbrewer2.org/
+
+
+## Sound
+
+- https://tonejs.github.io/
+- https://github.com/Theodeus/tuna
+- https://beepjs.com/
