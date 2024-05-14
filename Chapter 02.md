@@ -3,6 +3,13 @@ Links, references, and footnotes from Chapter 2 - View Source
 
 
 
+
+## Related
+
+- https://www.objectiveexperience.com/eye-tracking-ux-research/
+
+
+
 ## Design Manifestos
 
 A list of manifestos by artists, designers, and engineers:

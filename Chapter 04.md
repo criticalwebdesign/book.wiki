@@ -9,6 +9,7 @@ Links, references, and footnotes from Chapter 4 - On the Grid
 - https://www.figma.com/resource-library/design-basics/
 - https://uxtools.co/challenges/
 - https://help.figma.com/hc/en-us
+- [Figma template](https://www.figma.com/community/file/1248375255495415511) for [Apple Design Resources for iOS 17 and iPadOS 17](https://developer.apple.com/design/resources/)
 
 
 ## Bootstrap
