@@ -1,0 +1,77 @@
+
+Links, references, and footnotes from Chapter 1 - Networks
+
+
+
+
+## How to use Git on the command line
+
+Most basic Git tasks can be performed using a GUI like Github Desktop. However, performing these operations using the command line offers advanced controls in addition to making the process of creating a new repository clear. 
+
+1. Open your command line application and perform the following commands.
+
+```bash
+# Navigate to your Sites folder
+cd ~/Sites
+
+# Create a project folder and change into it
+mkdir hello-website && cd hello-website
+
+# Display your path to confirm you are in the directory directory
+pwd
+#-> /Users/<username>/Sites/hello-website
+
+# Initialize Git inside this folder
+git init
+
+# Check the status to confirm git is now initialized
+git status  
+```
+
+2. In your Finder (or Explorer) drag the hello-website folder onto the VS Code icon in your Dock. This will open the whole project in the text editor. 
+3. Open index.html in VS Code. Add the following basic web page code and save your file.
+
+```html
+<html>
+<head></head>
+<body>
+Hello, World!
+</body>
+</html>
+```
+
+4. Back in the command line, run the following to commit the file.
+```bash
+# Stage the file
+git add index.html
+
+# See that the file is now ready to commit
+git status
+
+# Create your first commit 
+git commit -m "First commit from the command line"
+
+# Confirm there are no more changes
+git status
+```
+
+5. In VS Code change the text inside the body tag of index.html to: 
+```html
+<h1>Hello, World!</h1>
+```
+
+6. In command line, type `git diff` to see the modifications to this file. Those in green are additions, and red are deletions. Press “q” to exit and return to the prompt.
+
+7. Commit the file in the command line
+```bash
+# Create your first commit 
+git commit -m "First commit from the command line"
+```
+
+
+
+
+## Resources
+
+- [Git & Github](Resources#git)
+- [HTML & CSS](Resources#html-css)
