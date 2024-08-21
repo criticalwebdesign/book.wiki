@@ -71,7 +71,7 @@ git status
 git commit -m "Second commit from the command line"
 ```
 
-![git diff](https://github.com/omundy/critical-web-design-book/blob/main/assets/img/previews/01/01-24-git-diff.png)
+![git diff](https://github.com/omundy/critical-web-design-book/blob/main/assets/img/wiki/01-24-git-diff.png)
 The git diff command is a powerful feature that allows you to see what has changed in a file before or after you commit it to the repository.
 
 
