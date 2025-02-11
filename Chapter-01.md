@@ -92,20 +92,22 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
 <img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-14-helloWorld.png" alt="Screenshot of hello.html in the browser showing the complete file path.">
 <div><small>Preview hello.html from the Glitch interface. Be sure to amend the file path in the browser if you want to preview any files other than index.html.</small></div>
 
-<details>
-<summary>Glitch Tips</summary>
+<!-- <details>
+<summary>Glitch Tips</summary> -->
+
+## Glitch Tips
 
 <ul>
 <li>Each new project created in Glitch will have a randomly selected project name assigned to it. Choose Settings > Edit Project Details to rename it.</li>
 <li>Glitch automatically saves your files for you.</li>
 <li>Press the “Prettier” button at the top of the Glitch interface to automatically format your code to make it easy to read and organized.</li>
 <li>If the Glitch environment ever seems "glitchy" try refreshing the page to fix the issue. You can check the Glitch status at <a href="http://status.glitch.com">http://status.glitch.com</a></li>
-<li>Glitch organizes files differently than a regular website. You will see in our examples there is already a place for assets, and images are uploaded there. However, the styles.css and main.js files already exist in the project's root folder. You can add files to your Glitch project by pressing the plus icon (+) and adding a directory and file name such as <code>assets/css/styles.css</code> if you prefer to follow our exercise steps as they are written. Otherwise, be cautious regarding the file paths!</li>
+<li>Glitch organizes files differently than a regular website. You will see in our examples there is already a place for assets, and images are uploaded there. However, the styles.css and main.js files already exist in the project's root folder. You can add files to your Glitch project by pressing the plus icon (+) and adding a directory and file name such as <code>/assets/css/styles.css</code> if you prefer to follow our exercise steps as they are written. Otherwise, be cautious regarding the file paths!</li>
 <li>If you’re using Glitch, link to external stylesheets like so: <code>&lt;link rel="stylesheet" href="/styles.css" /&gt;</code></li>
-<li>When we create a new index page on Glitch, the starter file includes an image. The image is viewable when we click on the assets link. We noticed two important pieces of information about this image file. First, the link to the image’s file path in index.html looked like this:
-<code>https://cdn.glitch.global/8089e117-cfae-4f3f-b173-b5be4335806f/illustration.png?v=1705516038425</code> Here you can see the link to the image, “illustration.png” is saved on a site called glitch.global in a directory with a long string of numbers separated by dashes. It is being served by a content delivery network (the letters “cdn” tipped us off to this), which speeds the delivery of the image. Secondly, if you click into the Assets directory then click on an image, its details appear in a pop-up window. These details include the path to the file (the same one listed above) along with a button to make copying the path simple. You can use this area to copy and paste the file path of any images you upload to Glitch into your code.</li>
-<li>When building pages in the Glitch editor we recommend closing the built-in Preview Pane and choosing the Preview option, “Preview in a new window” so that you can see only the Console messages related to your page in the DevTools. We encourage readers to prioritize viewing their work where the people would normally access it (in the web browser).</li>
-<li>Remix any of these projects. Make sure you are logged in to Glitch or you may see an error message when you click on our Glitch templates!
+<li>Links to files uploaded to assets show they are stored in the cloud
+<code>https://cdn.glitch.global/8089e117-cfae-4f3f-b173-b5be4335806f/illustration.png?v=1705516038425</code> It is being served by a content delivery network (the letters “cdn” tipped us off to this), which speeds the delivery of the image. If you click into the Assets directory then click on an image, its details appear in a pop-up window. These details include the path to the file (the same one listed above) along with a button to make copying the path simple. You can use this area to copy and paste the file path of any images you upload to Glitch into your code.</li>
+<li>When building pages in the Glitch editor we recommend closing the built-in Preview Pane and choosing “Preview in a new window” so that you can see only the Console messages related to your page in the DevTools. We encourage readers to prioritize viewing their work where the people would normally access it (in the web browser).</li>
+<li>Remix any of our Glitch starter projects. Make sure you are logged in to Glitch or you may see an error message!
 <ul>
     <li><a href="https://glitch.com/edit/#!/cwd-chapter02">https://glitch.com/edit/#!/cwd-chapter02</a></li>
     <li><a href="https://glitch.com/edit/#!/cwd-chapter03">https://glitch.com/edit/#!/cwd-chapter03</a> - You will already have main.js</li>
@@ -118,7 +120,7 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
 </li>	
 </ul>
 
-</details>
+<!-- </details> -->
 
 ## Git on the command line
 
