@@ -1,23 +1,90 @@
-
 Links, references, and footnotes from Chapter 1 - Networks
 
+## Set Up a New Web Project on Glitch
 
+Glitch is user-friendly, free to use, and provides sample or starter code that is easy to modify. In the following steps you will explore the Glitch interface then create and preview a new file.
 
+1. Create a free account on Glitch at https://glitch.com.
 
+2. Once you are logged in, press the “New Project” button. Select the first project type, “Glitch-hello-website” from the list.
 
-![01-23-Gource-SRGB](https://github.com/user-attachments/assets/74b9f1c5-6456-4c02-8d15-a165ac3e4fd0)
+<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-12-glitchNewProject.png" alt="Screenshot of the New Project menu on Glitch." height="600">
+<div><small>Starter app options on Glitch.</small></div>
 
-Caption: The Gource project https://gource.io/ makes it possible to visualize the work performed in a Git repository over time. This screenshot is from a video (which you can find on their site) visualizing the history of the development of the Python language. 
-ALT Text: A still from a video visualizing the history of the development of the Python programming language.
+3. Notice the list of files on the left side panel. Read the contents of the first file you see, README.md, the common name used for a markdown (md) file that describes projects.
 
+4. Click on index.html to see the Glitch starter HTML file. There are more tags in this page than we have introduced in the chapter. Look for those we have already discussed, like the html, head, body, and p tags.
 
+5. Click the Preview button (located at the bottom of the browser window). While the preview pane in Glitch is handy, we recommend previewing the file in a new window which lets you drag the edges of the browser window to see how the page looks on different devices.
 
+6. Press the + icon next to the Files folder. Create a new file and name it hello.html then press the “Add This File” button.
 
+<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-13-glitch-newFileCOMP.png" alt="Screenshot showing how to add a new file to a project on Glitch." height="400">
 
+7. In the hello.html document, to write the most basic code that produces “hello, world” in the browser, we will begin by adding the opening html tag. Type the word "html" between two angle brackets like so:
+
+```html
+<html></html>
+```
+
+8. Did you notice that Glitch adds the closing tag for you? Glitch, like other text editors, will autocomplete your tag. If it didn’t, you will need to manually type your closing tag, as you will see in our code snippet below. Now add the head section, including a title for the page (ours is “hello!”) and watch as Glitch closes tags that you open. Your code should look like this:
+
+```html
+<html>
+	<head>
+		<title>Hello!</title>
+	</head>
+</html>
+```
+
+> <b>Watch out!</b><br> Glitch will autocomplete tags when the code is written from left-to-right. If, for instance, you type the opening and closing angle brackets before typing the tag in between you may not see autocomplete in action.
+
+9. Add the body section of the page. Your final code will look like this:
+
+```html
+<html>
+	<head>
+		<title>Hello!</title>
+	</head>
+	<body>
+		<h1>Hello, World!</h1>
+	</body>
+</html>
+```
+
+10. When you preview your work in the browser, Glitch will default to the index.html page. To see the page you just coded, add its file path to the end of the URL. Our file is named “hello.html” so we will add that after the slash at the end of our path (Figure 1.14).
+
+11. Back in the Glitch editor, add the following code below the h1 tag. Return to the preview page in the browser and refresh the page using the reload button or Command+r.
+
+```html
+<h1>Hello, World!</h1>
+<p>My first page</p>
+```
+
+> <b>Author’s Note: Code Block typography</b><br> Blocks of code we write in our exercise instructions will appear in monospace typeface throughout this book. When you see this typeface, we are instructing you to write code that matches ours in your editor. Code from previous steps is set in light gray to help you place the new code in the correct order.
+
+> <b>Pro Tip: Key Commands</b><br> As we noted in the introduction, we are writing this book using Mac OS. Thus, when we instruct readers to refresh with Command+r, Windows users will (usually) translate this instruction to Control+r. For more information, consult the Introduction.
+
+<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-14-helloWorld.png" alt="Screenshot of hello.html in the browser showing the complete file path." height="600">
+<div><small>Preview hello.html from the Glitch interface. Be sure to amend the file path in the browser if you want to preview any files other than index.html.</small></div>
+
+> <b>Glitch Tips</b><br>
+>
+> -   Each new project created in Glitch will have a randomly selected project name assigned to it. You can, and should, change this name to one that you write. Click “Settings” then “Edit Project Details” to rename it.
+> -   Glitch automatically saves your files for you.
+
+> -
+> -
+> -
+> -
+> -
+> -
+
+> <b>Pro tip: Format Your Code, “Prettier” </b><br>Press the “Prettier” button at the top of the Glitch coding interface and your code will automatically be formatted so it is easy to read and organized.
 
 ## How to use Git on the command line
 
-Most basic Git tasks can be performed using a GUI like Github Desktop. However, performing these operations using the command line offers advanced controls in addition to making the process of creating a new repository clear. 
+Most basic Git tasks can be performed using a GUI like Github Desktop. However, performing these operations using the command line offers advanced controls in addition to making the process of creating a new repository clear.
 
 1. Open your command line application and perform the following commands to create and initialize the project.
 
@@ -36,19 +103,19 @@ pwd
 git init
 
 # Check the status to confirm git is now initialized
-git status  
+git status
 ```
 
-2. In your Finder (or Explorer) drag the hello-website folder onto the VS Code icon in your Dock. This will open the whole project in the text editor. 
+2. In your Finder (or Explorer) drag the hello-website folder onto the VS Code icon in your Dock. This will open the whole project in the text editor.
 
 3. Open index.html in VS Code. Add the following basic web page code and save your file.
 
 ```html
 <html>
-<head></head>
-<body>
-Hello, World!
-</body>
+	<head></head>
+	<body>
+		Hello, World!
+	</body>
 </html>
 ```
 
@@ -61,14 +128,14 @@ git add index.html
 # See that the file is now ready to commit
 git status
 
-# Create your first commit 
+# Create your first commit
 git commit -m "First commit from the command line"
 
 # Confirm there are no more changes
 git status
 ```
 
-5. In VS Code change the text inside the `<body>` tag of index.html to: 
+5. In VS Code change the text inside the `<body>` tag of index.html to:
 
 ```html
 <h1>Hello, World!</h1>
@@ -82,11 +149,80 @@ git status
 git commit -m "Second commit from the command line"
 ```
 
-![git diff](https://github.com/omundy/critical-web-design-book/blob/main/assets/img/wiki/01-24-git-diff.png)
-The git diff command is a powerful feature that allows you to see what has changed in a file before or after you commit it to the repository.
+<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-24-git-diff.png" alt="A still from a video visualizing the history of the development of the Python programming language.">
+<div><small>The git diff command is a powerful feature that allows you to see what has changed in a file before or after you commit it to the repository.</small></div>
+
+## Version Control
+
+<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-23-Gource-SRGB.png" alt="A still from a video visualizing the history of the development of the Python programming language." height="600">
+<div><small>The Gource project https://gource.io/ makes it possible to visualize the work performed in a Git repository over time. This screenshot is from a video (which you can find on their site) visualizing the history of the development of the Python language.</small></div>
+
+## How to Install and Configure Git
+
+There are many ways to install Git, depending on your operating system. You should first make sure you don't already have it installed. On the command line, running `git --version` will tell you the current version installed if you do. You might be prompted to install Git when you do this, which you can, or you can follow our recommended instructions.
+
+### For MacOS
+
+1. Install the homebrew package manager using the install script at: https://brew.sh
+1. Then run: brew install git
+
+### For Windows
+
+1. Assuming you followed our instructions in the command line exercise, you installed Git when you installed Git Bash above. If not, you can download it here https://gitforwindows.org
+
+### Both Mac and Windows
+
+Once installed, configure Git on the command line using the following commands, replacing the sample information with your own:
+
+```text
+git config --global user.name "Jane Doe"
+git config --global user.email janedoe@example.com
+```
+
+While all Git tasks can be performed on the command line (see the tutorial in the wiki https://bit.ly/cwd-wiki-01), we will show you how to streamline the version control process using Github Desktop.
+
+## How to Install Github Desktop
+
+Github Desktop makes it easy to keep track and view information about your repositories, as well as list and push changes you make to your projects.
+
+1. Download and install Github Desktop https://desktop.github.com
+2. Create a Github account https://github.com/join and login to Github Desktop.
+
+## How to Set Up a New Web Project with Git
+
+This exercise establishes best practices for setting up a new website project, including the index.html page, and tracking and publishing with Git. While you are working through this book, you will create a new folder and repository for the prompt in each chapter. This allows you to publish individual projects with unique URLs and keep your files organized.
+
+1. In Github Desktop, choose File > New Repository.
+1. In the dialog box that appears: Name the repository `hello-world`. The default location (`~/Documents/Github`) is fine. Check "Initialize the project with a README".
+1. Click "Create Repository" This will create a new folder named hello-world inside `~/Sites` begin tracking it with Git.
+1. Open the project folder in VS Code by choosing Repository > Open in Visual Studio Code
+1. In VS Code, create a new file in the project and name it `index.html`
+1. Add the html, head, and body elements that define the structure of an HTML file. Notice that VS Code will add the closing tags by default. Your code should look like the following:
+
+```html
+<html>
+	<head>
+		<title>Hello, World!</title>
+	</head>
+	<body>
+		<h1>Hello, World!</h1>
+	</body>
+</html>
+```
+
+7. Save the file and preview your work in the web browser using any of these options:
+   - In VS Code, right click the file and choose Open in Default Browser…
+   - In Google Chrome, select File > Open File to locate the `index.html` file.
+   - In the Finder, double click the file to open it in Chrome.
+8. In Github Desktop, you can see the changes you've made to `index.html` highlighted in green with + signs to let you know they are additions to the file. Deletions will be highlighted in red and appear with a - sign.
+9. Create your first commit by adding a commit message explaining the basics of your changes. Press commit to main and your commit will be saved in the git history. You can verify this under the History tab.
+
+Congratulations! Not only have you created your first web page, you have also completed a basic Git workflow to edit and commit changes to a repository. In the next exercise you will post the repository on Github and set up Github Pages to publish this site to the WWW.
+
+> <b>Pro Tip: Track Existing Projects with Github Desktop</b><br> If you already have a project on your computer you want to start tracking with git and/or publish with Github Pages you can drag the project folder into Github Desktop which will prompt you to initialize a new repository in the project (Figure 1.22).
 
 
 ## Resources
 
-- [Git & Github](Resources#git)
-- [HTML & CSS](Resources#html-css)
+-   [Git & Github](Resources#git)
+-   [HTML & CSS](Resources#html-css)
