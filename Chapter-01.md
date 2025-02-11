@@ -4,6 +4,17 @@ Links, references, and footnotes from Chapter 1 - Networks
 
 
 
+
+![01-23-Gource-SRGB](https://github.com/user-attachments/assets/74b9f1c5-6456-4c02-8d15-a165ac3e4fd0)
+
+Caption: The Gource project https://gource.io/ makes it possible to visualize the work performed in a Git repository over time. This screenshot is from a video (which you can find on their site) visualizing the history of the development of the Python language. 
+ALT Text: A still from a video visualizing the history of the development of the Python programming language.
+
+
+
+
+
+
 ## How to use Git on the command line
 
 Most basic Git tasks can be performed using a GUI like Github Desktop. However, performing these operations using the command line offers advanced controls in addition to making the process of creating a new repository clear. 
