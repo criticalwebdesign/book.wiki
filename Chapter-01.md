@@ -37,7 +37,7 @@ ALT: HTML, CSS, and Javascript in a new codepen.
 	</figurecaption>
 </figure>
 
-## Set Up a Web Project with Glitch
+## Create a Website with Glitch
 
 Glitch is user-friendly, free to use, and provides sample or starter code that is easy to modify. In the following steps you will explore the Glitch interface then create and preview a new file.
 
@@ -219,7 +219,7 @@ Github Desktop makes it easy to keep track and view information about your repos
 1. Download and install Github Desktop https://desktop.github.com
 2. Create a Github account https://github.com/join and login to Github Desktop.
 
-## Set Up a Web Project with Git
+## Create a Website with Git
 
 This exercise establishes best practices for setting up a new website project, including the index.html page, and tracking and publishing with Git. While you are working through this book, you will create a new folder and repository for the prompt in each chapter. This allows you to publish individual projects with unique URLs and keep your files organized.
 
