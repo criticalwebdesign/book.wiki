@@ -161,16 +161,16 @@ git commit -m "Second commit from the command line"
 
 There are many ways to install Git, depending on your operating system. You should first make sure you don't already have it installed. On the command line, running `git --version` will tell you the current version installed if you do. You might be prompted to install Git when you do this, which you can, or you can follow our recommended instructions.
 
-<h4>For MacOS</h4>
+<b>For MacOS</b>
 
 1. Install the homebrew package manager using the install script at: https://brew.sh
 1. Then run: brew install git
 
-### For Windows
+<b>For Windows</b>
 
 1. Assuming you followed our instructions in the command line exercise, you installed Git when you installed Git Bash above. If not, you can download it here https://gitforwindows.org
 
-### Both Mac and Windows
+<b>Both Mac and Windows</b>
 
 Once installed, configure Git on the command line using the following commands, replacing the sample information with your own:
 
@@ -181,14 +181,14 @@ git config --global user.email janedoe@example.com
 
 While all Git tasks can be performed on the command line (see the tutorial in the wiki https://bit.ly/cwd-wiki-01), we will show you how to streamline the version control process using Github Desktop.
 
-## How to Install Github Desktop
+## Install Github Desktop
 
 Github Desktop makes it easy to keep track and view information about your repositories, as well as list and push changes you make to your projects.
 
 1. Download and install Github Desktop https://desktop.github.com
 2. Create a Github account https://github.com/join and login to Github Desktop.
 
-## How to Set Up a New Web Project with Git
+## Set Up a Web Project with Git
 
 This exercise establishes best practices for setting up a new website project, including the index.html page, and tracking and publishing with Git. While you are working through this book, you will create a new folder and repository for the prompt in each chapter. This allows you to publish individual projects with unique URLs and keep your files organized.
 
