@@ -1,8 +1,14 @@
 Links, references, and footnotes from Chapter 1 - Networks
 
+
+
+
+<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/00-02-code-playground.png" alt="HTML, CSS, and Javascript in a new codepen.">
+<div><small>See a slightly more advanced "Hello, World!" at <a href="https://bit.ly/cwd-codepen-hello-world" target="_blank">bit.ly/cwd-codepen-hello-world</a> </small></div>
+
 ## Hello, World! with Codepen
 
-Code playgrounds like https://codepen.io or https://glitch.com make it easy to test and share HTML, CSS, and Javascript in a “web environment.”
+Code playgrounds like https://github.dev, https://codepen.io, or https://glitch.com make it easy to test and share HTML, CSS, and Javascript in a “web environment.”
 
 1. In Chrome, go to https://codepen.io
 1. Click “Start Coding.” You will see an area where you can type HTML, CSS, and Javascript, as well as a preview window containing the outcome of your work.
@@ -31,8 +37,7 @@ console.log("Hello, World!");
 
 
 
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/00-02-code-playground.png" alt="HTML, CSS, and Javascript in a new codepen.">
-<div><small>See a slightly more advanced "Hello, World!" at <a href="https://bit.ly/cwd-codepen-hello-world" target="_blank">bit.ly/cwd-codepen-hello-world</a> </small></div>
+
 
 
 ## Create a Website with Glitch
