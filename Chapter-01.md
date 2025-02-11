@@ -1,22 +1,55 @@
 Links, references, and footnotes from Chapter 1 - Networks
 
-## How to Use Glitch
+## Hello, World! with Codepen
+
+Code playgrounds like https://codepen.io or https://glitch.com make it easy to test and share HTML, CSS, and Javascript in a “web environment.”
+
+1. In Chrome, go to https://codepen.io
+1. Click “Start Coding.” You will see an area where you can type HTML, CSS, and Javascript, as well as a preview window containing the outcome of your work.
+1. Type the following code into the HTML section. Codepen will automatically refresh the preview window to show your updates. HTML is the language that structures the content of web pages.
+
+```html
+<h1>Hello, World!</h1>
+```
+
+4. Type the following code into the CSS section. As you can see, CSS is the language that controls the presentation of web pages.
+
+```css
+h1 {
+	color: hotpink;
+}
+```
+
+5. Type the following code into the Javascript section. Javascript is the language used to control the behavior of web pages. You can see in our screenshot in Figure 0.2 you will need to click the console button to see the output from console.log().
+
+```js
+console.log("Hello, World!");
+```
+
+6. We will be using codepen.io throughout this book. Feel free to continue experimenting or look through their examples. It might also be a good idea to create a free account to save your work.
+
+ALT: HTML, CSS, and Javascript in a new codepen.
+
+<figure>
+	<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/00-02-code-playground.png" alt="Codepen.io" height="600">
+	<figurecaption>
+	We added HTML, CSS, and Javascript to a new codepen. You can also see a slightly more advanced "Hello, World!" at https://bit.ly/cwd-codepen-hello-world 
+	</figurecaption>
+</figure>
+
+## Set Up a Web Project with Glitch
 
 Glitch is user-friendly, free to use, and provides sample or starter code that is easy to modify. In the following steps you will explore the Glitch interface then create and preview a new file.
 
 1. Create a free account on Glitch at https://glitch.com.
-
 2. Once you are logged in, press the “New Project” button. Select the first project type, “Glitch-hello-website” from the list.
 
 <img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-12-glitchNewProject.png" alt="Screenshot of the New Project menu on Glitch." height="600">
 <div><small>Starter app options on Glitch.</small></div>
 
 3. Notice the list of files on the left side panel. Read the contents of the first file you see, README.md, the common name used for a markdown (md) file that describes projects.
-
 4. Click on index.html to see the Glitch starter HTML file. There are more tags in this page than we have introduced in the chapter. Look for those we have already discussed, like the html, head, body, and p tags.
-
 5. Click the Preview button (located at the bottom of the browser window). While the preview pane in Glitch is handy, we recommend previewing the file in a new window which lets you drag the edges of the browser window to see how the page looks on different devices.
-
 6. Press the + icon next to the Files folder. Create a new file and name it hello.html then press the “Add This File” button.
 
 <img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-13-glitch-newFileCOMP.png" alt="Screenshot showing how to add a new file to a project on Glitch." height="400">
@@ -60,8 +93,6 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
 <h1>Hello, World!</h1>
 <p>My first page</p>
 ```
-
-> <b>Author’s Note: Code Block typography</b><br> Blocks of code we write in our exercise instructions will appear in monospace typeface throughout this book. When you see this typeface, we are instructing you to write code that matches ours in your editor. Code from previous steps is set in light gray to help you place the new code in the correct order.
 
 > <b>Pro Tip: Key Commands</b><br> As we noted in the introduction, we are writing this book using Mac OS. Thus, when we instruct readers to refresh with Command+r, Windows users will (usually) translate this instruction to Control+r. For more information, consult the Introduction.
 
