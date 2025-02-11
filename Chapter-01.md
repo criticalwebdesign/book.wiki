@@ -28,10 +28,10 @@ console.log("Hello, World!");
 
 6. We will be using codepen.io throughout this book. Feel free to continue experimenting or look through their examples. It might also be a good idea to create a free account to save your work.
 
-ALT: HTML, CSS, and Javascript in a new codepen.
+
 
 <figure>
-	<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/00-02-code-playground.png" alt="Codepen.io" height="600">
+	<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/00-02-code-playground.png" alt="HTML, CSS, and Javascript in a new codepen." width="600">
 	<figurecaption>
 	We added HTML, CSS, and Javascript to a new codepen. You can also see a slightly more advanced "Hello, World!" at https://bit.ly/cwd-codepen-hello-world 
 	</figurecaption>
@@ -90,8 +90,7 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
 11. Back in the Glitch editor, add the following code below the h1 tag. Return to the preview page in the browser and refresh the page using the reload button or Command+r.
 
 ```html
-<h1>Hello, World!</h1>
-<p>My first page</p>
+<h1>Hello, World!</h1> <p>My first page</p>
 ```
 
 > <b>Pro Tip: Key Commands</b><br> As we noted in the introduction, we are writing this book using Mac OS. Thus, when we instruct readers to refresh with Command+r, Windows users will (usually) translate this instruction to Control+r. For more information, consult the Introduction.
