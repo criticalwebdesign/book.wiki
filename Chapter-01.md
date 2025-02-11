@@ -30,12 +30,10 @@ console.log("Hello, World!");
 
 
 
-<figure>
-	<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/00-02-code-playground.png" alt="HTML, CSS, and Javascript in a new codepen." width="600">
-	<figurecaption>
-	We added HTML, CSS, and Javascript to a new codepen. You can also see a slightly more advanced "Hello, World!" at https://bit.ly/cwd-codepen-hello-world 
-	</figurecaption>
-</figure>
+
+<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/00-02-code-playground.png" alt="HTML, CSS, and Javascript in a new codepen.">
+<div><small>See a slightly more advanced "Hello, World!" at <a href="https://bit.ly/cwd-codepen-hello-world" target="_blank">bit.ly/cwd-codepen-hello-world</a> </small></div>
+
 
 ## Create a Website with Glitch
 
