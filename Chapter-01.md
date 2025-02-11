@@ -1,6 +1,6 @@
 Links, references, and footnotes from Chapter 1 - Networks
 
-## Set Up a New Web Project on Glitch
+## How to Use Glitch
 
 Glitch is user-friendly, free to use, and provides sample or starter code that is easy to modify. In the following steps you will explore the Glitch interface then create and preview a new file.
 
@@ -65,7 +65,7 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
 
 > <b>Pro Tip: Key Commands</b><br> As we noted in the introduction, we are writing this book using Mac OS. Thus, when we instruct readers to refresh with Command+r, Windows users will (usually) translate this instruction to Control+r. For more information, consult the Introduction.
 
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-14-helloWorld.png" alt="Screenshot of hello.html in the browser showing the complete file path." height="600">
+<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-14-helloWorld.png" alt="Screenshot of hello.html in the browser showing the complete file path." width="600">
 <div><small>Preview hello.html from the Glitch interface. Be sure to amend the file path in the browser if you want to preview any files other than index.html.</small></div>
 
 > <b>Glitch Tips</b><br>
@@ -82,7 +82,7 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
 
 > <b>Pro tip: Format Your Code, “Prettier” </b><br>Press the “Prettier” button at the top of the Glitch coding interface and your code will automatically be formatted so it is easy to read and organized.
 
-## How to use Git on the command line
+## Git on the command line
 
 Most basic Git tasks can be performed using a GUI like Github Desktop. However, performing these operations using the command line offers advanced controls in addition to making the process of creating a new repository clear.
 
@@ -149,7 +149,7 @@ git status
 git commit -m "Second commit from the command line"
 ```
 
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-24-git-diff.png" alt="A still from a video visualizing the history of the development of the Python programming language.">
+<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-24-git-diff.png" alt="Terminal screenshot">
 <div><small>The git diff command is a powerful feature that allows you to see what has changed in a file before or after you commit it to the repository.</small></div>
 
 ## Version Control
@@ -157,11 +157,11 @@ git commit -m "Second commit from the command line"
 <img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-23-Gource-SRGB.png" alt="A still from a video visualizing the history of the development of the Python programming language." height="600">
 <div><small>The Gource project https://gource.io/ makes it possible to visualize the work performed in a Git repository over time. This screenshot is from a video (which you can find on their site) visualizing the history of the development of the Python language.</small></div>
 
-## How to Install and Configure Git
+## Install and Configure Git
 
 There are many ways to install Git, depending on your operating system. You should first make sure you don't already have it installed. On the command line, running `git --version` will tell you the current version installed if you do. You might be prompted to install Git when you do this, which you can, or you can follow our recommended instructions.
 
-### For MacOS
+<h4>For MacOS</h4>
 
 1. Install the homebrew package manager using the install script at: https://brew.sh
 1. Then run: brew install git
@@ -211,9 +211,9 @@ This exercise establishes best practices for setting up a new website project, i
 ```
 
 7. Save the file and preview your work in the web browser using any of these options:
-   - In VS Code, right click the file and choose Open in Default Browser…
-   - In Google Chrome, select File > Open File to locate the `index.html` file.
-   - In the Finder, double click the file to open it in Chrome.
+    - In VS Code, right click the file and choose Open in Default Browser…
+    - In Google Chrome, select File > Open File to locate the `index.html` file.
+    - In the Finder, double click the file to open it in Chrome.
 8. In Github Desktop, you can see the changes you've made to `index.html` highlighted in green with + signs to let you know they are additions to the file. Deletions will be highlighted in red and appear with a - sign.
 9. Create your first commit by adding a commit message explaining the basics of your changes. Press commit to main and your commit will be saved in the git history. You can verify this under the History tab.
 
@@ -221,6 +221,10 @@ Congratulations! Not only have you created your first web page, you have also co
 
 > <b>Pro Tip: Track Existing Projects with Github Desktop</b><br> If you already have a project on your computer you want to start tracking with git and/or publish with Github Pages you can drag the project folder into Github Desktop which will prompt you to initialize a new repository in the project (Figure 1.22).
 
+<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-23-github-desktop-first-commit.png" alt="">
+<div><small>
+Figure 1.22 Github Desktop with changes to the index.html file
+</small></div>
 
 ## Resources
 
