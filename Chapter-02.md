@@ -23,6 +23,10 @@ Github Codespaces, like https://github.dev or https://vscode.dev/ lets you edit 
 
 > Verified [students](https://docs.github.com/en/education/manage-coursework-with-github-classroom/integrate-github-classroom-with-an-ide/using-github-codespaces-with-github-classroom) get free use of GitHub Codespaces, up to 180 core hours per month. 
 
+> Note: It is also possible [to run an HTTP server](https://stackoverflow.com/a/75497415/441878) with Codespaces. 
+
+
+
 
 
 
