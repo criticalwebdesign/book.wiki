@@ -21,7 +21,7 @@ Github Codespaces, like https://github.dev or https://vscode.dev/ lets you edit 
 8. Back on the Explorer tab, right click on a file you want to preview and choose **Open with Live Server** to open a preview page in a new tab.
 
 
-
+> Verified [students](https://docs.github.com/en/education/manage-coursework-with-github-classroom/integrate-github-classroom-with-an-ide/using-github-codespaces-with-github-classroom) get free use of GitHub Codespaces, up to 180 core hours per month. 
 
 
 
