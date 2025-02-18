@@ -21,6 +21,8 @@ Github Codespaces, like https://github.dev or https://vscode.dev/ lets you edit 
 8. Back on the Explorer tab, right click on a file you want to preview and choose **Open with Live Server** to open a preview page in a new tab.
 
 
+Note: It is also possible [to run an HTTP server](https://stackoverflow.com/a/75497415/441878) with Codespaces. 
+
 
 
 
