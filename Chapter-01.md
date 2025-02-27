@@ -1,6 +1,6 @@
 Links, references, and footnotes from Chapter 1 - Networks
 
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/00-02-code-playground.png" alt="HTML, CSS, and Javascript in a new codepen.">
+<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/00/00-02-code-playground.png" alt="HTML, CSS, and Javascript in a new codepen.">
 <div><small>See a slightly more advanced "Hello, World!" at <a href="https://bit.ly/cwd-codepen-hello-world" target="_blank">bit.ly/cwd-codepen-hello-world</a> </small></div>
 
 ## Create a Web Page with Codepen
@@ -38,7 +38,7 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
 1. Create a free account on Glitch at https://glitch.com.
 2. Once you are logged in, press the “New Project” button. Select the first project type, “Glitch-hello-website” from the list.
 
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-12-glitchNewProject.png" alt="Screenshot of the New Project menu on Glitch.">
+<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01/01-12-glitchNewProject.png" alt="Screenshot of the New Project menu on Glitch.">
 <div><small>Starter app options on Glitch.</small></div>
 
 3. Notice the list of files on the left side panel. Read the contents of the first file you see, README.md, the common name used for a markdown (md) file that describes projects.
@@ -46,7 +46,7 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
 5. Click the Preview button (located at the bottom of the browser window). While the preview pane in Glitch is handy, we recommend previewing the file in a new window which lets you drag the edges of the browser window to see how the page looks on different devices.
 6. Press the + icon next to the Files folder. Create a new file and name it hello.html then press the “Add This File” button.
 
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-13-glitch-newFileCOMP.png" alt="Screenshot showing how to add a new file to a project on Glitch.">
+<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01/01-13-glitch-newFileCOMP.png" alt="Screenshot showing how to add a new file to a project on Glitch.">
 
 7. In the hello.html document, to write the most basic code that produces “hello, world” in the browser, we will begin by adding the opening html tag. Type the word "html" between two angle brackets like so:
 
@@ -89,7 +89,7 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
 
 > <b>Pro Tip: Key Commands</b><br> As we noted in the introduction, we are writing this book using Mac OS. Thus, when we instruct readers to refresh with Command+r, Windows users will (usually) translate this instruction to Control+r. For more information, consult the Introduction.
 
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-14-helloWorld.png" alt="Screenshot of hello.html in the browser showing the complete file path.">
+<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01/01-14-helloWorld.png" alt="Screenshot of hello.html in the browser showing the complete file path.">
 <div><small>Preview hello.html from the Glitch interface. Be sure to amend the file path in the browser if you want to preview any files other than index.html.</small></div>
 
 <!-- <details>
@@ -189,12 +189,12 @@ git status
 git commit -m "Second commit from the command line"
 ```
 
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-24-git-diff.png" alt="Terminal screenshot">
+<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01/01-24-git-diff.png" alt="Terminal screenshot">
 <div><small>The git diff command is a powerful feature that allows you to see what has changed in a file before or after you commit it to the repository.</small></div>
 
 ## Version Control
 
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-23-Gource-SRGB.png" alt="A still from a video visualizing the history of the development of the Python programming language.">
+<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01/01-23-Gource-SRGB.png" alt="A still from a video visualizing the history of the development of the Python programming language.">
 <div><small>The Gource project https://gource.io/ makes it possible to visualize the work performed in a Git repository over time. This screenshot is from a video (which you can find on their site) visualizing the history of the development of the Python language.</small></div>
 
 ## Install and Configure Git
@@ -261,7 +261,7 @@ Congratulations! Not only have you created your first web page, you have also co
 
 > <b>Pro Tip: Track Existing Projects with Github Desktop</b><br> If you already have a project on your computer you want to start tracking with git and/or publish with Github Pages you can drag the project folder into Github Desktop which will prompt you to initialize a new repository in the project (Figure 1.22).
 
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01-23-github-desktop-first-commit.png" alt="">
+<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01/01-23-github-desktop-first-commit.png" alt="">
 <div><small>
 Github Desktop with changes to the index.html file
 </small></div>
