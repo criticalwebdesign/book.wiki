@@ -1,102 +1,8 @@
 Links, references, and footnotes from Chapter 1 - Networks
 
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/00/00-02-code-playground.png" alt="HTML, CSS, and Javascript in a new codepen.">
-<div><small>See a slightly more advanced "Hello, World!" at <a href="https://bit.ly/cwd-codepen-hello-world" target="_blank">bit.ly/cwd-codepen-hello-world</a> </small></div>
 
 
 
-
-
-## Create a Website with Glitch
-
-Glitch is user-friendly, free to use, and provides sample or starter code that is easy to modify. In the following steps you will explore the Glitch interface then create and preview a new file.
-
-1. Create a free account on Glitch at https://glitch.com.
-2. Once you are logged in, press the “New Project” button. Select the first project type, “Glitch-hello-website” from the list.
-
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01/01-12-glitchNewProject.png" alt="Screenshot of the New Project menu on Glitch.">
-<div><small>Starter app options on Glitch.</small></div>
-
-3. Notice the list of files on the left side panel. Read the contents of the first file you see, README.md, the common name used for a markdown (md) file that describes projects.
-4. Click on index.html to see the Glitch starter HTML file. There are more tags in this page than we have introduced in the chapter. Look for those we have already discussed, like the html, head, body, and p tags.
-5. Click the Preview button (located at the bottom of the browser window). While the preview pane in Glitch is handy, we recommend previewing the file in a new window which lets you drag the edges of the browser window to see how the page looks on different devices.
-6. Press the + icon next to the Files folder. Create a new file and name it hello.html then press the “Add This File” button.
-
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01/01-13-glitch-newFileCOMP.png" alt="Screenshot showing how to add a new file to a project on Glitch.">
-
-7. In the hello.html document, to write the most basic code that produces “hello, world” in the browser, we will begin by adding the opening html tag. Type the word "html" between two angle brackets like so:
-
-```html
-<html></html>
-```
-
-8. Did you notice that Glitch adds the closing tag for you? Glitch, like other text editors, will autocomplete your tag. If it didn’t, you will need to manually type your closing tag, as you will see in our code snippet below. Now add the head section, including a title for the page (ours is “hello!”) and watch as Glitch closes tags that you open. Your code should look like this:
-
-```html
-<html>
-	<head>
-		<title>Hello!</title>
-	</head>
-</html>
-```
-
-> <b>Watch out!</b><br> Glitch will autocomplete tags when the code is written from left-to-right. If, for instance, you type the opening and closing angle brackets before typing the tag in between you may not see autocomplete in action.
-
-9. Add the body section of the page. Your final code will look like this:
-
-```html
-<html>
-	<head>
-		<title>Hello!</title>
-	</head>
-	<body>
-		<h1>Hello, World!</h1>
-	</body>
-</html>
-```
-
-10. When you preview your work in the browser, Glitch will default to the index.html page. To see the page you just coded, add its file path to the end of the URL. Our file is named “hello.html” so we will add that after the slash at the end of our path (Figure 1.14).
-
-11. Back in the Glitch editor, add the following code below the h1 tag. Return to the preview page in the browser and refresh the page using the reload button or Command+r.
-
-```html
-<h1>Hello, World!</h1> <p>My first page</p>
-```
-
-> <b>Pro Tip: Key Commands</b><br> As we noted in the introduction, we are writing this book using Mac OS. Thus, when we instruct readers to refresh with Command+r, Windows users will (usually) translate this instruction to Control+r. For more information, consult the Introduction.
-
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01/01-14-helloWorld.png" alt="Screenshot of hello.html in the browser showing the complete file path.">
-<div><small>Preview hello.html from the Glitch interface. Be sure to amend the file path in the browser if you want to preview any files other than index.html.</small></div>
-
-<!-- <details>
-<summary>Glitch Tips</summary> -->
-
-## Glitch Tips
-
-<ul>
-<li>Each new project created in Glitch will have a randomly selected project name assigned to it. Choose Settings > Edit Project Details to rename it.</li>
-<li>Glitch automatically saves your files for you.</li>
-<li>Press the “Prettier” button at the top of the Glitch interface to automatically format your code to make it easy to read and organized.</li>
-<li>If the Glitch environment ever seems "glitchy" try refreshing the page to fix the issue. You can check the Glitch status at <a href="http://status.glitch.com">http://status.glitch.com</a></li>
-<li>Glitch organizes files differently than a regular website. You will see in our examples there is already a place for assets, and images are uploaded there. However, the styles.css and main.js files already exist in the project's root folder. You can add files to your Glitch project by pressing the plus icon (+) and adding a directory and file name such as <code>/assets/css/styles.css</code> if you prefer to follow our exercise steps as they are written. Otherwise, be cautious regarding the file paths!</li>
-<li>If you’re using Glitch, link to external stylesheets like so: <code>&lt;link rel="stylesheet" href="/styles.css" /&gt;</code></li>
-<li>Links to files uploaded to assets show they are stored in the cloud
-<code>https://cdn.glitch.global/8089e117-cfae-4f3f-b173-b5be4335806f/illustration.png?v=1705516038425</code> It is being served by a content delivery network (the letters “cdn” tipped us off to this), which speeds the delivery of the image. If you click into the Assets directory then click on an image, its details appear in a pop-up window. These details include the path to the file (the same one listed above) along with a button to make copying the path simple. You can use this area to copy and paste the file path of any images you upload to Glitch into your code.</li>
-<li>When building pages in the Glitch editor we recommend closing the built-in Preview Pane and choosing “Preview in a new window” so that you can see only the Console messages related to your page in the DevTools. We encourage readers to prioritize viewing their work where the people would normally access it (in the web browser).</li>
-<li>Remix any of our Glitch starter projects. Make sure you are logged in to Glitch or you may see an error message!
-<ul>
-    <li><a href="https://glitch.com/edit/#!/cwd-chapter02">https://glitch.com/edit/#!/cwd-chapter02</a></li>
-    <li><a href="https://glitch.com/edit/#!/cwd-chapter03">https://glitch.com/edit/#!/cwd-chapter03</a> - You will already have main.js</li>
-    <li><a href="https://glitch.com/edit/#!/cwd-chapter04">https://glitch.com/edit/#!/cwd-chapter04</a> - You will already have all cat images in your assets folder, you simply need to insert the path to the image (go to Assets > click the image icon and copy its link)</li>
-    <li><a href="https://glitch.com/edit/#!/cwd-chapter05">https://glitch.com/edit/#!/cwd-chapter05</a></li>
-    <li><a href="https://glitch.com/edit/#!/cwd-chapter06">https://glitch.com/edit/#!/cwd-chapter06</a> - The index page only contains a heading labeling it a blank starter page. The code you will write is exemplified in the haiku.html file you will find in the example folder.</li>
-    <li><a href="https://glitch.com/edit/#!/cwd-chapter07">https://glitch.com/edit/#!/cwd-chapter07</a></li>
-    <li><a href="https://glitch.com/edit/#!/cwd-chapter08">https://glitch.com/edit/#!/cwd-chapter08</a> - To show our work for Module 8.1 separate from the results in Module 8.2, we created separate HTML and JS files in our Glitch project at <a href="https://cwd-chapter08.glitch.me/module02.html">https://cwd-chapter08.glitch.me/module02.html</a></li>
-</ul>
-</li>	
-</ul>
-
-<!-- </details> -->
 
 ## Git on the command line
 
@@ -165,12 +71,12 @@ git status
 git commit -m "Second commit from the command line"
 ```
 
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01/01-24-git-diff.png" alt="Terminal screenshot">
+<img src="images/01/01-24-git-diff.png" alt="Terminal screenshot">
 <div><small>The git diff command is a powerful feature that allows you to see what has changed in a file before or after you commit it to the repository.</small></div>
 
 ## Version Control
 
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01/01-23-Gource-SRGB.png" alt="A still from a video visualizing the history of the development of the Python programming language.">
+<img src="images/01/01-23-Gource-SRGB.png" alt="A still from a video visualizing the history of the development of the Python programming language.">
 <div><small>The Gource project https://gource.io/ makes it possible to visualize the work performed in a Git repository over time. This screenshot is from a video (which you can find on their site) visualizing the history of the development of the Python language.</small></div>
 
 ## Install and Configure Git
@@ -237,7 +143,7 @@ Congratulations! Not only have you created your first web page, you have also co
 
 > <b>Pro Tip: Track Existing Projects with Github Desktop</b><br> If you already have a project on your computer you want to start tracking with git and/or publish with Github Pages you can drag the project folder into Github Desktop which will prompt you to initialize a new repository in the project (Figure 1.22).
 
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/01/01-23-github-desktop-first-commit.png" alt="">
+<img src="images/01/01-23-github-desktop-first-commit.png" alt="">
 <div><small>
 Github Desktop with changes to the index.html file
 </small></div>
@@ -246,3 +152,174 @@ Github Desktop with changes to the index.html file
 
 -   [Git & Github](Resources#git)
 -   [HTML & CSS](Resources#html-css)
+
+
+
+
+
+
+
+
+
+## Create a Website with Glitch
+
+Glitch is user-friendly, free to use, and provides sample or starter code that is easy to modify. In the following steps you will explore the Glitch interface then create and preview a new file.
+
+1. Create a free account on Glitch at https://glitch.com.
+2. Once you are logged in, press the “New Project” button. Select the first project type, “Glitch-hello-website” from the list.
+
+<img src="images/01/01-12-glitchNewProject.png" alt="Screenshot of the New Project menu on Glitch.">
+<div><small>Starter app options on Glitch.</small></div>
+
+3. Notice the list of files on the left side panel. Read the contents of the first file you see, README.md, the common name used for a markdown (md) file that describes projects.
+4. Click on index.html to see the Glitch starter HTML file. There are more tags in this page than we have introduced in the chapter. Look for those we have already discussed, like the html, head, body, and p tags.
+5. Click the Preview button (located at the bottom of the browser window). While the preview pane in Glitch is handy, we recommend previewing the file in a new window which lets you drag the edges of the browser window to see how the page looks on different devices.
+6. Press the + icon next to the Files folder. Create a new file and name it hello.html then press the “Add This File” button.
+
+<img src="images/01/01-13-glitch-newFileCOMP.png" alt="Screenshot showing how to add a new file to a project on Glitch.">
+
+7. In the hello.html document, to write the most basic code that produces “hello, world” in the browser, we will begin by adding the opening html tag. Type the word "html" between two angle brackets like so:
+
+```html
+<html></html>
+```
+
+8. Did you notice that Glitch adds the closing tag for you? Glitch, like other text editors, will autocomplete your tag. If it didn’t, you will need to manually type your closing tag, as you will see in our code snippet below. Now add the head section, including a title for the page (ours is “hello!”) and watch as Glitch closes tags that you open. Your code should look like this:
+
+```html
+<html>
+	<head>
+		<title>Hello!</title>
+	</head>
+</html>
+```
+
+> <b>Watch out!</b><br> Glitch will autocomplete tags when the code is written from left-to-right. If, for instance, you type the opening and closing angle brackets before typing the tag in between you may not see autocomplete in action.
+
+9. Add the body section of the page. Your final code will look like this:
+
+```html
+<html>
+	<head>
+		<title>Hello!</title>
+	</head>
+	<body>
+		<h1>Hello, World!</h1>
+	</body>
+</html>
+```
+
+10. When you preview your work in the browser, Glitch will default to the index.html page. To see the page you just coded, add its file path to the end of the URL. Our file is named “hello.html” so we will add that after the slash at the end of our path (Figure 1.14).
+
+11. Back in the Glitch editor, add the following code below the h1 tag. Return to the preview page in the browser and refresh the page using the reload button or Command+r.
+
+```html
+<h1>Hello, World!</h1> <p>My first page</p>
+```
+
+> <b>Pro Tip: Key Commands</b><br> As we noted in the introduction, we are writing this book using Mac OS. Thus, when we instruct readers to refresh with Command+r, Windows users will (usually) translate this instruction to Control+r. For more information, consult the Introduction.
+
+<img src="images/01/01-14-helloWorld.png" alt="Screenshot of hello.html in the browser showing the complete file path.">
+<div><small>Preview hello.html from the Glitch interface. Be sure to amend the file path in the browser if you want to preview any files other than index.html.</small></div>
+
+
+
+
+
+
+
+<!-- <details>
+<summary>Glitch Tips</summary> -->
+
+## Glitch Tips
+
+<ul>
+<li>Each new project created in Glitch will have a randomly selected project name assigned to it. Choose Settings > Edit Project Details to rename it.</li>
+<li>Glitch automatically saves your files for you.</li>
+<li>Press the “Prettier” button at the top of the Glitch interface to automatically format your code to make it easy to read and organized.</li>
+<li>If the Glitch environment ever seems "glitchy" try refreshing the page to fix the issue. You can check the Glitch status at <a href="http://status.glitch.com">http://status.glitch.com</a></li>
+<li>Glitch organizes files differently than a regular website. You will see in our examples there is already a place for assets, and images are uploaded there. However, the styles.css and main.js files already exist in the project's root folder. You can add files to your Glitch project by pressing the plus icon (+) and adding a directory and file name such as <code>/assets/css/styles.css</code> if you prefer to follow our exercise steps as they are written. Otherwise, be cautious regarding the file paths!</li>
+<li>If you’re using Glitch, link to external stylesheets like so: <code>&lt;link rel="stylesheet" href="/styles.css" /&gt;</code></li>
+<li>Links to files uploaded to assets show they are stored in the cloud
+<code>https://cdn.glitch.global/8089e117-cfae-4f3f-b173-b5be4335806f/illustration.png?v=1705516038425</code> It is being served by a content delivery network (the letters “cdn” tipped us off to this), which speeds the delivery of the image. If you click into the Assets directory then click on an image, its details appear in a pop-up window. These details include the path to the file (the same one listed above) along with a button to make copying the path simple. You can use this area to copy and paste the file path of any images you upload to Glitch into your code.</li>
+<li>When building pages in the Glitch editor we recommend closing the built-in Preview Pane and choosing “Preview in a new window” so that you can see only the Console messages related to your page in the DevTools. We encourage readers to prioritize viewing their work where the people would normally access it (in the web browser).</li>
+<li>Remix any of our Glitch starter projects. Make sure you are logged in to Glitch or you may see an error message!
+<ul>
+    <li><a href="https://glitch.com/edit/#!/cwd-chapter02">https://glitch.com/edit/#!/cwd-chapter02</a></li>
+    <li><a href="https://glitch.com/edit/#!/cwd-chapter03">https://glitch.com/edit/#!/cwd-chapter03</a> - You will already have main.js</li>
+    <li><a href="https://glitch.com/edit/#!/cwd-chapter04">https://glitch.com/edit/#!/cwd-chapter04</a> - You will already have all cat images in your assets folder, you simply need to insert the path to the image (go to Assets > click the image icon and copy its link)</li>
+    <li><a href="https://glitch.com/edit/#!/cwd-chapter05">https://glitch.com/edit/#!/cwd-chapter05</a></li>
+    <li><a href="https://glitch.com/edit/#!/cwd-chapter06">https://glitch.com/edit/#!/cwd-chapter06</a> - The index page only contains a heading labeling it a blank starter page. The code you will write is exemplified in the haiku.html file you will find in the example folder.</li>
+    <li><a href="https://glitch.com/edit/#!/cwd-chapter07">https://glitch.com/edit/#!/cwd-chapter07</a></li>
+    <li><a href="https://glitch.com/edit/#!/cwd-chapter08">https://glitch.com/edit/#!/cwd-chapter08</a> - To show our work for Module 8.1 separate from the results in Module 8.2, we created separate HTML and JS files in our Glitch project at <a href="https://cwd-chapter08.glitch.me/module02.html">https://cwd-chapter08.glitch.me/module02.html</a></li>
+</ul>
+</li>	
+</ul>
+
+<!-- </details> -->
+
+
+
+
+
+
+
+## Chapter Images
+
+
+![networks](images/01/01-01-network-types.png)
+Visual representations of centralized, decentralized, and distributed networks.
+
+![“Arpanet](images/01/01-02-arpanetSketch-1972.png) 
+“Arpanet 1972 Map” by UCLA and BBN
+
+![packet switching](images/01/01-03-network-packets.png) 
+A diagram showing how packet switching technology allows data to break apart and come together. 
+
+![CDN](images/01/01-04-traceroute.png) 
+Content Delivery Network (CDN) - The online tool at https://tools.keycdn.com/traceroute shows the paths and response time (in milliseconds) taken to retrieve data from Amazon.com, starting from different locations around the world. A Content Delivery Network (CDN) consists of several servers located around the world which each have a copy of the same data. When you visit amazon.com, the network will retrieve the web page from the server that is physically closest to speed the time it takes to load the data.
+
+
+
+![text](images/01/01-05-sample-content-moderator-comp.png) 
+Mark Sample, Content Moderator Sim, Version 2, August 29, 2020. https://samplereality.itch.io/content-moderator-sim 
+
+![text](images/01/01-07-Markdown.png) 
+Sample markdown code (on the left) showing basic text formatting (on the right). 
+
+![text](images/01/01-08-XML.png) 
+XML (eXtensible Markup Language) is a customizable markup language. It contains no formatting, but provides access to the data it contains through its named elements and hierarchical structure. 
+
+
+
+![text](images/01/01-09-html-element.pdf) 
+This diagram shows the structure of an HTML element, including the opening tag, content contained within, and the closing tag. Tags use predefined names between a less than and greater than sign. 
+
+![text](images/01/01-10-HTML.png)
+HTML code and its corresponding text formatting when viewed with a web browser. This page is displayed using only vanilla HTML so its elements appear using the default format of the browser, as no CSS has been applied to change the presentation.
+
+![alt text](images/01/01-11-git-branches.png) 
+
+[alt text](images/01/01-11-html-doc-structure.pdf) 
+This diagram shows the required structure of an HTML document.
+
+
+
+[alt text](images/01/01-15-html-nesting.pdf) 
+The first line shows incorrect nesting (the <a> tag is closed before the <h2>). The second line shows the proper structure. The third shows how to use whitespace with nesting to make the code readable and easier to see if there are nesting problems.
+
+[alt text](images/01/01-16-html-attribute.pdf) 
+An anchor tag with an href attribute. The attribute value can be wrapped in single or double quotes.
+
+
+![alt text](images/01/01-17-mac-home-1-comp.png) 
+![alt text](images/01/01-19-glitch-terminal.png) 
+![alt text](images/01/01-20-Terminal-whoami-SRGB.png) 
+[alt text](images/01/01-21-version-control-issues.pdf) 
+[alt text](images/01/01-22-git-branches.pdf)
+
+![alt text](images/01/01-22-git-branches.png) 
+
+
+
+![alt text](images/01/01-25-deployPage.png)

@@ -4,8 +4,9 @@ Links, references, and footnotes from Chapter 0 - Introduction
 
 
 
-<img src="images/00/00-02-code-playground.png" alt="HTML, CSS, and Javascript in a new codepen.">
-<div><small>Code playgrounds like <a href="https://codepen.io/" target="_blank">codepen.io</a> or <a href="https://glitch.com/" target="_blank">glitch.com</a> make it easy to test and share HTML, CSS, and Javascript in a “web environment.”</small></div>
+
+![HTML, CSS, and Javascript in a new codepen.](images/00/00-02-code-playground.png)
+Code playgrounds like https://codepen.io or https://glitch.com make it easy to test and share HTML, CSS, and Javascript in a “web environment.”
 
 
 
@@ -39,9 +40,30 @@ console.log("Hello, World!");
 
 6. We will be using codepen.io throughout this book. Feel free to continue experimenting or look through their examples. It might also be a good idea to create a free account to save your work.
 
-7. Explore other examples on Codepen
+7. Explore other examples to see the range of things one can do with a code playground.
 	1. https://bit.ly/cwd-codepen-hello-world 
 	1. https://codepen.io/sfi0zy/pen/GRwEQjd 
 	1. https://codepen.io/Str3lla/pen/yLQLyzY 
 	1. https://codepen.io/isladjan/pen/abdyPBw 
 	1. https://codepen.io/tholman/pen/kvxQmA
+
+
+
+
+
+## Chapter Images
+
+![alt text](images/00/00-01-clickclickclick.png) 
+The website https://clickclickclick.click presents a simple button when it loads. Then a recorded voice and text in the interface slowly informs the user that their actions are not only being recorded, but measured, scored, and represented as achievements. 
+ALT: A screenshot of clickclickclick.click
+
+
+![alt text](images/00/00-03-agents-202307-compare-pie.png) 
+[Wikimedia Foundation User Agent Breakdown](https://analytics.wikimedia.org/dashboards/browsers) by desktop (left) and mobile (right)
+
+![Statcounter graph showing Chrome in the lead.](./images/00/00-04-agents-202307-statcounter.png)
+Statcounter Browser Market Share Worldwide Jan 2009 - June 2023” 
+
+
+![A twitter post naming several essential but fake web development tools](./images/00/00-05-popular-frameworks.png)
+A tongue in cheek post on the plethora of and speed at which web frameworks change https://twitter.com/johnnemann/status/1512034789313945604 
