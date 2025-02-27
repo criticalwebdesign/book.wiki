@@ -21,7 +21,7 @@ A collection of related content, references, and inspiration to accompany the bo
 
 ## Chapters
 
-- [Chapter 00 - Introduction](Chapter-0)
+- [Chapter 00 - Introduction](Chapter-00)
 - [Chapter 01 - Networks](Chapter-01)
 - [Chapter 02 - View Source](Chapter-02)
 - [Chapter 03 - Critical Design](Chapter-03)
