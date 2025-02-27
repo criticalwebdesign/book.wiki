@@ -306,7 +306,7 @@ This diagram shows the required structure of an HTML document.
 
 
 [alt text](images/01/01-15-html-nesting.pdf) 
-The first line shows incorrect nesting (the <a> tag is closed before the <h2>). The second line shows the proper structure. The third shows how to use whitespace with nesting to make the code readable and easier to see if there are nesting problems.
+The first line shows incorrect nesting (the <a> tag is closed before the heading). The second line shows the proper structure. The third shows how to use whitespace with nesting to make the code readable and easier to see if there are nesting problems.
 
 [alt text](images/01/01-16-html-attribute.pdf) 
 An anchor tag with an href attribute. The attribute value can be wrapped in single or double quotes.
