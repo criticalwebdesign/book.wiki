@@ -4,22 +4,14 @@ Links, references, and footnotes from Chapter 0 - Introduction
 
 
 
-<img src="https://omundy.github.io/critical-web-design-book/assets/img/wiki/00/00-02-code-playground.png" alt="HTML, CSS, and Javascript in a new codepen.">
-<div><small>See a slightly more advanced "Hello, World!" at <a href="https://bit.ly/cwd-codepen-hello-world" target="_blank">bit.ly/cwd-codepen-hello-world</a> </small></div>
+<img src="images/00/00-02-code-playground.png" alt="HTML, CSS, and Javascript in a new codepen.">
+<div><small>Code playgrounds like <a href="https://codepen.io/" target="_blank">codepen.io</a> or <a href="https://glitch.com/" target="_blank">glitch.com</a> make it easy to test and share HTML, CSS, and Javascript in a “web environment.”</small></div>
 
 
 
 
 
-## Code Playgrounds
-
-- Code playgrounds like https://codepen.io/ or https://glitch.com/ make it easy to test and share HTML, CSS, and Javascript in a “web environment.”
-- A slightly more advanced "Hello, World!": https://bit.ly/cwd-codepen-hello-world 
-
-
-
-
-## Create a Web Page with Codepen
+## 👉 Create a Web Page with Codepen
 
 Code playgrounds like https://github.dev, https://codepen.io, or https://glitch.com make it easy to test and share HTML, CSS, and Javascript in a “web environment.”
 
@@ -46,3 +38,10 @@ console.log("Hello, World!");
 ```
 
 6. We will be using codepen.io throughout this book. Feel free to continue experimenting or look through their examples. It might also be a good idea to create a free account to save your work.
+
+7. Explore other examples on Codepen
+	1. https://bit.ly/cwd-codepen-hello-world 
+	1. https://codepen.io/sfi0zy/pen/GRwEQjd 
+	1. https://codepen.io/Str3lla/pen/yLQLyzY 
+	1. https://codepen.io/isladjan/pen/abdyPBw 
+	1. https://codepen.io/tholman/pen/kvxQmA
