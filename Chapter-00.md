@@ -6,7 +6,7 @@ Links, references, and footnotes from Chapter 0 - Introduction
 The website, clickclickclick.click is an example of critical web design.
 
 ## BONUS EXERCISES
-## 👉 Create a Web Page with Codepen
+### 👉 Create a Web Page with Codepen
 
 Code playgrounds like https://github.dev, https://codepen.io, or https://glitch.com make it easy to test and share HTML, CSS, and Javascript in a “web environment.”
 
