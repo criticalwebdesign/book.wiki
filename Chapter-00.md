@@ -1,8 +1,8 @@
 
 Links, references, and footnotes from Chapter 0 - Introduction
 
-
-
+## 👉 [ClickClickClick.click] (https://clickclickclick.click)
+The website, clickclickclick.click is an example of critical web design.
 
 
 ![HTML, CSS, and Javascript in a new codepen.](images/00/00-02-code-playground.png)
