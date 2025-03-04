@@ -1,9 +1,27 @@
 
 Links, references, and footnotes from Chapter 0 - Introduction
 
+
+
 ## LINKS
-[ClickClickClick.click](https://clickclickclick.click)
-The website, clickclickclick.click is an example of critical web design.
+
+### 0-0
+
+-  The website, [clickclickclick.click](https://clickclickclick.click) is an example of critical web design.
+
+### 0-2
+
+- VS Code editor: https://visualstudio.microsoft.com/downloads
+- Chrome Web browser: https://www.google.com/chrome
+- Create a Figma account and install the desktop app https://figma.com 
+
+### 0-3
+
+- You can find all our examples and exercise assets in the Critical Web Design book repository https://github.com/criticalwebdesign/book on Github. This includes...
+- An Errata https://bit.ly/cwd-errata with information about and submitting errors
+- A Wiki https://bit.ly/cwd-wiki with additional resources
+- Discussions https://bit.ly/cwd-discussions where you can share your work and see what other readers have created. 
+
 
 ## ADDITIONAL EXERCISES
 ### 👉 Create a Web Page with Codepen
