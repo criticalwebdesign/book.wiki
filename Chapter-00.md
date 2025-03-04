@@ -5,14 +5,13 @@ Links, references, and footnotes from Chapter 0 - Introduction
 [ClickClickClick.click](https://clickclickclick.click)
 The website, clickclickclick.click is an example of critical web design.
 
+## 👉 Create a Web Page with Codepen
+
+Code playgrounds like https://github.dev, https://codepen.io, or https://glitch.com make it easy to test and share HTML, CSS, and Javascript in a “web environment.”
 
 ![HTML, CSS, and Javascript in a new codepen.](images/00/00-02-code-playground.png)
 Code playgrounds like https://codepen.io or https://glitch.com make it easy to test and share HTML, CSS, and Javascript in a “web environment.”
 
-
-## 👉 Create a Web Page with Codepen
-
-Code playgrounds like https://github.dev, https://codepen.io, or https://glitch.com make it easy to test and share HTML, CSS, and Javascript in a “web environment.”
 
 1. In Chrome, go to https://codepen.io
 1. Click “Start Coding.” You will see an area where you can type HTML, CSS, and Javascript, as well as a preview window containing the outcome of your work.
