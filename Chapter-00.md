@@ -49,7 +49,7 @@ console.log("Hello, World!");
 
 
 
-## Chapter Images
+## CHAPTER IMAGES
 
 ![alt text](images/00/00-01-clickclickclick.png) 
 The website https://clickclickclick.click presents a simple button when it loads. Then a recorded voice and text in the interface slowly informs the user that their actions are not only being recorded, but measured, scored, and represented as achievements. 
