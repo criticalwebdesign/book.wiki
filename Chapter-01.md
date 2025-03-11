@@ -4,6 +4,45 @@ Links, references, and footnotes from Chapter 1 - Networks
 
 
 
+
+
+
+## Exercise 1.2.3 Perform Basic Commands on the Command Line
+
+With your command line application open (Terminal or Git Bash) you should see a prompt — the $ % or # symbol — which designates where you will type commands (Figure 1.19).
+
+<insert figure 1.19 here>
+Figure 1.19 A screenshot of the MacOS Terminal showing output from the whoami and pwd commands.
+ALT TEXT: A screenshot of the MacOS Terminal.
+
+Run each of the commands in Table 1.2.1 by typing them, one at a time, at the prompt, followed by pressing the return (Enter on Windows) key. Type them in the order in which they appear. For readers using Glitch, at the time of writing, most of the prompts were successful in the Terminal. 
+If you make a mistake press backspace to change your input. At any time you can use Ctl+c (the two keys at the same time) to cancel a command.
+
+Command | Description
+--- | ---
+`whoami` | Display [the username of the current user](https://en.wikipedia.org/wiki/Whoami). From this point on we will use the term `<username>` to let you know to replace it with your username.
+`cd ~/` | Change to your home directory. CD is short for change directory and ~/ (tilda with a forward slash) is a reference to your home directory. Use this command any time "go home".
+`pwd` | Display the full path of your current folder, or [working directory](https://en.wikipedia.org/wiki/Pwd). By default your terminal should open in your home directory and (on Mac) will look like this: `/Users/<username>/`
+`ls` | [List the files](https://en.wikipedia.org/wiki/Ls) in your current directory. 
+`cd Sites` | Change into the new Sites directory you created above. Pro tip: press the tab key after the first few characters of a file or folder name to have the OS autocomplete the name.
+`pwd` | Now that you have created these directories and changed to them, this command will show (on a Mac) the following path: `/Users/<username>/Sites`
+`touch test.html` | [Create a new file](https://en.wikipedia.org/wiki/Touch_(command)) called test.html
+`ls` | List files to confirm the new file was created
+`echo "hello world" > test.html` | Write some text in the new file. If you want to see your changes you will have to look in the file itself. On the command line it will seem as though nothing happened!
+`cat test.html` | View contents of new file (as in "[concat](https://en.wikipedia.org/wiki/Cat_(Unix))")
+ | Search the web to find the command modifier to instruct the ls command to [list files with their modified date](https://en.wikipedia.org/wiki/Ls). 
+ | Search the web for the command modifier that lists all files, including hidden files.
+
+
+
+
+
+
+
+
+
+
+
 ## Git on the command line
 
 Most basic Git tasks can be performed using a GUI like Github Desktop. However, performing these operations using the command line offers advanced controls in addition to making the process of creating a new repository clear.
@@ -73,6 +112,19 @@ git commit -m "Second commit from the command line"
 
 <img src="images/01/01-24-git-diff.png" alt="Terminal screenshot">
 <div><small>The git diff command is a powerful feature that allows you to see what has changed in a file before or after you commit it to the repository.</small></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Version Control
 

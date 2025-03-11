@@ -23,7 +23,14 @@ Links, references, and footnotes from Chapter 0 - Introduction
 - Discussions https://bit.ly/cwd-discussions where you can share your work and see what other readers have created. 
 
 
+
+
+
 ## ADDITIONAL EXERCISES
+
+
+
+
 ### 👉 Create a Web Page with Codepen
 
 Code playgrounds like https://github.dev, https://codepen.io, or https://glitch.com make it easy to test and share HTML, CSS, and Javascript in a “web environment.”
