@@ -2,6 +2,11 @@
 Links, references, and footnotes from Chapter 3 - Critical Design
 
 
+## Context - Critical Design
+
+Chapter 3 includes a contextual discussion of critical design and culture jamming to initiate a prompt for readers to create their own subversive logo redesign. The resulting web page allows viewers to hover over an image in the page and watch it change to its subversive form. Modules show how to use custom fonts via Google Fonts and incorporate additional styling through CSS. 
+
+
 ## Related
 
 - https://news.artnet.com/art-world/yes-men-new-york-time-special-edition-brooklyn-museum-490466

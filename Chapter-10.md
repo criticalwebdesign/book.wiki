@@ -4,6 +4,15 @@ Links, references, and footnotes from Chapter 10 - Design & Power
 
 
 
+## Context - Design & Power
+
+Chapter 10 discusses the power designers have to evoke participation and collective experiences. The modules show readers how to use tools to create a participatory experience combining interactive maps with a database. 
+
+
+
+
+
+
 ## Organizations
 
 Groups who encourage technology companies to consider the public good over profit:

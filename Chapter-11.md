@@ -4,6 +4,15 @@ Links, references, and footnotes from Chapter 11 - Distribution
 
 
 
+## Context - Distribution
+
+Chapter 11 is the coda to this text. We offer readers places where they might exhibit or showcase works made using the skills they have learned throughout the book, as well as resources and advice for the labor market.
+
+
+
+
+
+
 
 ## Keep Playing
 

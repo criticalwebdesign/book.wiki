@@ -4,6 +4,15 @@ Links, references, and footnotes from Chapter 9 - Data Tracking
 
 
 
+## Context - Data Tracking
+
+Chapter 9 focuses on data as part of the networked landscape that is surveilled, bought, and sold, including a discussion of cookies, browser fingerprinting, and advertising business models. The modules guide readers to create a “Bad Password API” using Node.js and Fastify on Glitch.
+
+
+
+
+
+
 ## Data Privacy
 
 - Jamie Wilkinson and Greg Leuch (fffff.at) [Google Alarm extension](https://fffff.at/google-alarm/) 

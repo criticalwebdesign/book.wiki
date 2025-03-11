@@ -2,8 +2,87 @@ Links, references, and footnotes from Chapter 1 - Networks
 
 
 
+## Context - Networks
 
-## Exercise 1.2.1 Create the Sites Folder
+Chapter 1 begins with the origins of the internet, factors in the rise of the information age, and how the various impacts of networked computers can be understood by looking at other media revolutions. Likewise, we introduce the foundational components for making websites, the command line, Git version control, and publishing a simple web page on the internet.
+
+
+![networks](images/01/01-01-network-types.png)
+Visual representations of centralized, decentralized, and distributed networks.
+
+![“Arpanet](images/01/01-02-arpanetSketch-1972.png) 
+“Arpanet 1972 Map” by UCLA and BBN
+
+![packet switching](images/01/01-03-network-packets.png) 
+A diagram showing how packet switching technology allows data to break apart and come together. 
+
+![CDN](images/01/01-04-traceroute.png) 
+Content Delivery Network (CDN) - The online tool at https://tools.keycdn.com/traceroute shows the paths and response time (in milliseconds) taken to retrieve data from Amazon.com, starting from different locations around the world. A Content Delivery Network (CDN) consists of several servers located around the world which each have a copy of the same data. When you visit amazon.com, the network will retrieve the web page from the server that is physically closest to speed the time it takes to load the data.
+
+
+
+
+## Module 1.1 - Introducing HTML 
+
+
+
+### 👉 Create a Web Page with Codepen
+
+Code playgrounds like https://github.dev, https://codepen.io, or https://glitch.com make it easy to test and share HTML, CSS, and Javascript in a “web environment.”
+
+![HTML, CSS, and Javascript in a new codepen.](images/00/00-02-code-playground.png)
+Code playgrounds like https://codepen.io or https://glitch.com make it easy to test and share HTML, CSS, and Javascript in a “web environment.”
+
+
+1. In Chrome, go to https://codepen.io
+1. Click “Start Coding.” You will see an area where you can type HTML, CSS, and Javascript, as well as a preview window containing the outcome of your work.
+1. Type the following code into the HTML section. Codepen will automatically refresh the preview window to show your updates. HTML is the language that structures the content of web pages.
+
+```html
+<h1>Hello, World!</h1>
+```
+
+4. Type the following code into the CSS section. As you can see, CSS is the language that controls the presentation of web pages.
+
+```css
+h1 {
+	color: hotpink;
+}
+```
+
+5. Type the following code into the Javascript section. Javascript is the language used to control the behavior of web pages. You can see in our screenshot in Figure 0.2 you will need to click the console button to see the output from console.log().
+
+```js
+console.log("Hello, World!");
+```
+
+6. We will be using codepen.io throughout this book. Feel free to continue experimenting or look through their examples. It might also be a good idea to create a free account to save your work.
+
+7. Explore other examples to see the range of things one can do with a code playground.
+	1. https://bit.ly/cwd-codepen-hello-world 
+	1. https://codepen.io/sfi0zy/pen/GRwEQjd 
+	1. https://codepen.io/Str3lla/pen/yLQLyzY 
+	1. https://codepen.io/isladjan/pen/abdyPBw 
+	1. https://codepen.io/tholman/pen/kvxQmA
+
+
+
+
+
+
+## Module 1.2 - Version Control
+
+
+
+
+### Command Line 
+
+If you have never used the command line before, it may appear daunting. You probably have experience with software like Microsoft Word that lets you use an interface to create, modify, and save your files to your computer. Your operating system makes this possible through a graphical user interface (GUI). Using the GUI you can also create, move, or delete files on your computer by interacting with icons presented on a “desktop” by moving a computer mouse. 
+The command line likewise allows you to explore your computer and edit files, by typing and running commands using only a text interface. Depending on the context, the command line might be referred to as a shell, terminal, or console. While you will spend most of your time designing for the web using a GUI, knowing how to use the command line will enable you to quickly explore files stored on your computer, troubleshoot network issues, and investigate network records. 
+
+
+
+### Create the Sites Folder
 
 <!-- the more I teach different languages and tools via Github the more I realize that the default location ~/Documents/Github/ is perfectly acceptable. And, it's cross platform. We should discuss modifying this. -->
 
@@ -13,7 +92,7 @@ Web pages are composed of many different files, so it is essential to keep your 
 > Author’s Note
 File paths on the Web are case sensitive, so this will be the only time we ask you to create a file or folder starting with an uppercase character.
 
-### For MacOS 
+For MacOS 
 
 1. Go to the Finder (click the picture of the blue face in your Dock).
 1. From the **Finder Menu** (the top menu bar) choose File > New Finder Window. 
@@ -22,10 +101,7 @@ File paths on the Web are case sensitive, so this will be the only time we ask y
 1. Show the file path to the folder you created by choosing View > Show Path Bar (Figure 1.18). Knowing a file's path makes it easier to navigate to your files in the Finder, on the command line, and ultimately, online.
 
 
-![A screenshot of the Finder on MacOS.](images/01/01-17-mac-home-1-comp.png) 
-Figure 1.17 A mac Finder window displayed as columns to see the file hierarchy. The Sites folder is created in the user’s home directory. Previous versions of MacOS included this folder, and will still display it with a special icon if you add a folder with this name. Display the path (at the bottom) by choosing View > Show Path Bar from the Finder top menu or by selecting the Sites folder and pressing Command+i to view an information window (left). 
-
-### For Windows
+For Windows
 
 1. Open a new File Explorer window.
 1. Go to your home directory using one of the these options:
@@ -35,6 +111,8 @@ Figure 1.17 A mac Finder window displayed as columns to see the file hierarchy. 
 1. In this folder, create a new folder called “Sites.” This will be where you save all your files as you work on exercises throughout this book. It's a good idea to pin this new Sites folder to your bookmarks so you can access it easily.
 
 
+![A screenshot of the Finder on MacOS.](images/01/01-17-mac-home-1-comp.png) 
+Figure 1.17 A mac Finder window displayed as columns to see the file hierarchy. The Sites folder is created in the user’s home directory. Previous versions of MacOS included this folder, and will still display it with a special icon if you add a folder with this name. Display the path (at the bottom) by choosing View > Show Path Bar from the Finder top menu or by selecting the Sites folder and pressing Command+i to view an information window (left). 
 
 
 
@@ -43,7 +121,8 @@ Figure 1.17 A mac Finder window displayed as columns to see the file hierarchy. 
 
 
 
-## Exercise 1.2.2 Install a Command Line Application
+
+### Install a Command Line Application
 
 To perform basic commands you may need to install an application, depending on your operating system. Install and/or open the terminal as described below:
 Mac: The Terminal application is already installed. Use Spotlight (Cmd+Space) to open.
@@ -62,7 +141,7 @@ Linux: [LXTerminal](https://www.raspberrypi.org/documentation/usage/terminal/) i
 
 
 
-## Exercise 1.2.3 Perform Basic Commands on the Command Line
+### Command Line Basics
 
 With your command line application open (Terminal or Git Bash) you should see a prompt — the $ % or # symbol — which designates where you will type commands (Figure 1.19).
 
@@ -96,7 +175,7 @@ Command | Description
 
 
 
-## Exercise 1.2.4 Run Network Commands
+### Run Network Commands
 
 An **IP address** is a numerical label used to identify and connect devices to the internet. Assigned by your wifi router or Internet Service Provider (ISP), it is required before your device can send data through the network. For example, if you open Chrome and search “[what is my ip](https://www.google.com/search?q=what+is+my+IP)” the result will be a number that looks like this: 24.224.66.226. 
 
@@ -112,7 +191,8 @@ While easier to recall than the numbers in an IP address, domain names must be r
 1. The browser then requests website files using the server's IP.
 
 
-## Exercise 1.2.5 Reveal Information About Network Status with the Command Line
+
+### Network Status with the Command Line
 
 You can find more information about a DNS entry with the following commands. Open your command line interface (Terminal, for instance) and type the following commands after the prompt. Remember to press the `return` key to run the command:
 
@@ -133,7 +213,7 @@ Now that you are comfortable using the command line to explore your hard drive, 
 
 
 
-## Git on the command line
+### Git on the Command Line
 
 Most basic Git tasks can be performed using a GUI like Github Desktop. However, performing these operations using the command line offers advanced controls in addition to making the process of creating a new repository clear.
 
@@ -215,13 +295,7 @@ git commit -m "Second commit from the command line"
 
 
 
-
-## Version Control
-
-<img src="images/01/01-23-Gource-SRGB.png" alt="A still from a video visualizing the history of the development of the Python programming language.">
-<div><small>The Gource project https://gource.io/ makes it possible to visualize the work performed in a Git repository over time. This screenshot is from a video (which you can find on their site) visualizing the history of the development of the Python language.</small></div>
-
-## Install and Configure Git
+### Install and Configure Git
 
 There are many ways to install Git, depending on your operating system. You should first make sure you don't already have it installed. On the command line, running `git --version` will tell you the current version installed if you do. You might be prompted to install Git when you do this, which you can, or you can follow our recommended instructions.
 
@@ -245,14 +319,26 @@ git config --global user.email janedoe@example.com
 
 While all Git tasks can be performed on the command line (see the tutorial in the wiki https://bit.ly/cwd-wiki-01), we will show you how to streamline the version control process using Github Desktop.
 
-## Install Github Desktop
+
+<img src="images/01/01-23-Gource-SRGB.png" alt="A still from a video visualizing the history of the development of the Python programming language.">
+<div><small>The Gource project https://gource.io/ makes it possible to visualize the work performed in a Git repository over time. This screenshot is from a video (which you can find on their site) visualizing the history of the development of the Python language.</small></div>
+
+
+
+
+
+### Install Github Desktop
 
 Github Desktop makes it easy to keep track and view information about your repositories, as well as list and push changes you make to your projects.
 
 1. Download and install Github Desktop https://desktop.github.com
 2. Create a Github account https://github.com/join and login to Github Desktop.
 
-## Create a Website with Git
+
+
+
+
+### Create a Website with Git
 
 This exercise establishes best practices for setting up a new website project, including the index.html page, and tracking and publishing with Git. While you are working through this book, you will create a new folder and repository for the prompt in each chapter. This allows you to publish individual projects with unique URLs and keep your files organized.
 
@@ -290,6 +376,14 @@ Congratulations! Not only have you created your first web page, you have also co
 Github Desktop with changes to the index.html file
 </small></div>
 
+
+
+
+
+
+
+
+
 ## Resources
 
 -   [Git & Github](Resources#git)
@@ -303,7 +397,7 @@ Github Desktop with changes to the index.html file
 
 
 
-## Create a Website with Glitch
+### Create a Website with Glitch
 
 Glitch is user-friendly, free to use, and provides sample or starter code that is easy to modify. In the following steps you will explore the Glitch interface then create and preview a new file.
 
@@ -373,30 +467,26 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
 <!-- <details>
 <summary>Glitch Tips</summary> -->
 
-## Glitch Tips
+### Glitch Tips
 
-<ul>
-<li>Each new project created in Glitch will have a randomly selected project name assigned to it. Choose Settings > Edit Project Details to rename it.</li>
-<li>Glitch automatically saves your files for you.</li>
-<li>Press the “Prettier” button at the top of the Glitch interface to automatically format your code to make it easy to read and organized.</li>
-<li>If the Glitch environment ever seems "glitchy" try refreshing the page to fix the issue. You can check the Glitch status at <a href="http://status.glitch.com">http://status.glitch.com</a></li>
-<li>Glitch organizes files differently than a regular website. You will see in our examples there is already a place for assets, and images are uploaded there. However, the styles.css and main.js files already exist in the project's root folder. You can add files to your Glitch project by pressing the plus icon (+) and adding a directory and file name such as <code>/assets/css/styles.css</code> if you prefer to follow our exercise steps as they are written. Otherwise, be cautious regarding the file paths!</li>
-<li>If you’re using Glitch, link to external stylesheets like so: <code>&lt;link rel="stylesheet" href="/styles.css" /&gt;</code></li>
-<li>Links to files uploaded to assets show they are stored in the cloud
-<code>https://cdn.glitch.global/8089e117-cfae-4f3f-b173-b5be4335806f/illustration.png?v=1705516038425</code> It is being served by a content delivery network (the letters “cdn” tipped us off to this), which speeds the delivery of the image. If you click into the Assets directory then click on an image, its details appear in a pop-up window. These details include the path to the file (the same one listed above) along with a button to make copying the path simple. You can use this area to copy and paste the file path of any images you upload to Glitch into your code.</li>
-<li>When building pages in the Glitch editor we recommend closing the built-in Preview Pane and choosing “Preview in a new window” so that you can see only the Console messages related to your page in the DevTools. We encourage readers to prioritize viewing their work where the people would normally access it (in the web browser).</li>
-<li>Remix any of our Glitch starter projects. Make sure you are logged in to Glitch or you may see an error message!
-<ul>
-    <li><a href="https://glitch.com/edit/#!/cwd-chapter02">https://glitch.com/edit/#!/cwd-chapter02</a></li>
-    <li><a href="https://glitch.com/edit/#!/cwd-chapter03">https://glitch.com/edit/#!/cwd-chapter03</a> - You will already have main.js</li>
-    <li><a href="https://glitch.com/edit/#!/cwd-chapter04">https://glitch.com/edit/#!/cwd-chapter04</a> - You will already have all cat images in your assets folder, you simply need to insert the path to the image (go to Assets > click the image icon and copy its link)</li>
-    <li><a href="https://glitch.com/edit/#!/cwd-chapter05">https://glitch.com/edit/#!/cwd-chapter05</a></li>
-    <li><a href="https://glitch.com/edit/#!/cwd-chapter06">https://glitch.com/edit/#!/cwd-chapter06</a> - The index page only contains a heading labeling it a blank starter page. The code you will write is exemplified in the haiku.html file you will find in the example folder.</li>
-    <li><a href="https://glitch.com/edit/#!/cwd-chapter07">https://glitch.com/edit/#!/cwd-chapter07</a></li>
-    <li><a href="https://glitch.com/edit/#!/cwd-chapter08">https://glitch.com/edit/#!/cwd-chapter08</a> - To show our work for Module 8.1 separate from the results in Module 8.2, we created separate HTML and JS files in our Glitch project at <a href="https://cwd-chapter08.glitch.me/module02.html">https://cwd-chapter08.glitch.me/module02.html</a></li>
-</ul>
-</li>	
-</ul>
+- Each new project created in Glitch will have a randomly selected project name assigned to it. **Choose Settings > Edit Project Details** to rename it.
+- Glitch automatically saves your files for you.
+- Press the “Prettier” button at the top of the Glitch interface to automatically format your code to make it easy to read and organized.
+- If the Glitch environment ever seems "glitchy" try refreshing the page to fix the issue. You can check the Glitch status at http://status.glitch.com
+- Glitch organizes files differently than a regular website. 
+	- Link to files in your project like so: `<link rel="stylesheet" href="/styles.css">`
+	- Add assets to your Glitch project by pressing the plus icon (+) 
+	- Assets are stored in the cloud so they have a special URL. Click Assets then click on an image to get the path to a file, like `https://cdn.glitch.global/8089e117-cfae-4f3f-b173-b5be4335806f/illustration.png?v=1705516038425`, which you can use to reference images in your code.
+- When building pages in the Glitch editor we recommend closing the built-in Preview Pane and choosing “Preview in a new window” so that you can see only the Console messages related to your page in the DevTools. We encourage readers to prioritize viewing their work where the people would normally access it (in the web browser).
+- Remix any of our Glitch starter projects. Make sure you are logged in to Glitch or you may see an error message!
+	- <a href="https://glitch.com/edit/#!/cwd-chapter02">cwd-chapter02</a>
+    - <a href="https://glitch.com/edit/#!/cwd-chapter03">cwd-chapter03</a> - You will already have main.js
+    - <a href="https://glitch.com/edit/#!/cwd-chapter04">cwd-chapter04</a> - You will already have all cat images in your assets folder, you simply need to insert the path to the image (go to Assets > click the image icon and copy its link)
+    - <a href="https://glitch.com/edit/#!/cwd-chapter05">cwd-chapter05</a>
+    - <a href="https://glitch.com/edit/#!/cwd-chapter06">cwd-chapter06</a> - The index page only contains a heading labeling it a blank starter page. The code you will write is exemplified in the haiku.html file you will find in the example folder.
+    - <a href="https://glitch.com/edit/#!/cwd-chapter07">cwd-chapter07</a>
+    - <a href="https://glitch.com/edit/#!/cwd-chapter08">cwd-chapter08</a> (Module 8.1) and <a href="https://cwd-chapter08.glitch.me/module02.html">Module 8.2</a>
+
 
 <!-- </details> -->
 
@@ -408,18 +498,6 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
 
 ## Chapter Images
 
-
-![networks](images/01/01-01-network-types.png)
-Visual representations of centralized, decentralized, and distributed networks.
-
-![“Arpanet](images/01/01-02-arpanetSketch-1972.png) 
-“Arpanet 1972 Map” by UCLA and BBN
-
-![packet switching](images/01/01-03-network-packets.png) 
-A diagram showing how packet switching technology allows data to break apart and come together. 
-
-![CDN](images/01/01-04-traceroute.png) 
-Content Delivery Network (CDN) - The online tool at https://tools.keycdn.com/traceroute shows the paths and response time (in milliseconds) taken to retrieve data from Amazon.com, starting from different locations around the world. A Content Delivery Network (CDN) consists of several servers located around the world which each have a copy of the same data. When you visit amazon.com, the network will retrieve the web page from the server that is physically closest to speed the time it takes to load the data.
 
 
 

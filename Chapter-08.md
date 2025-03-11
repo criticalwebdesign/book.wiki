@@ -4,6 +4,15 @@ Links, references, and footnotes from Chapter 8 - Generative Design
 
 
 
+## Context - Generative Design
+
+In Chapter 8 we explore generative design, looking at the loop as a computational construct that evades the human condition. That is, the loop allows a viewer a never-ending and no-way-out experience. Works by Amy Alexander, Allison Parrish, and Lauren Lee McCarthy  influence exercises in the modules as readers create a playful “Geneartive Arp” website, riffing on a series of paintings by DADA artist Jean Arp.
+
+
+
+
+
+
 
 ## Generative Art and Design
 

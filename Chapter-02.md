@@ -3,7 +3,9 @@ Links, references, and footnotes from Chapter 2 - View Source
 
 
 
+## Context - View Source
 
+In Chapter 2 readers will learn about copyleft practices and concrete poetry while reimagining a quote from a design manifesto for the browser using HTML, CSS, and Javascript. Following the prompts in Chapter 2, readers will choose a license for their manifesto/concrete poem and cite their source in the console. 
 
 
 

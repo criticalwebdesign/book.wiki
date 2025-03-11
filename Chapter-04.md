@@ -3,6 +3,9 @@ Links, references, and footnotes from Chapter 4 - On the Grid
 
 
 
+## Context - On the Grid
+
+Chapter 4 introduces readers to grid-based design, starting with a historical overview of the use of grids in printing with moveable type and concluding with grids for responsive design. The modules put this context into practice, introducing frames and layout grids for desktop, tablet, and mobile devices in Figma, discussing content hierarchy using display and body type, and coding a simple responsive layout with the Bootstrap framework using lorem ipsum placeholder text to work across all devices.
 
 
 
