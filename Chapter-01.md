@@ -5,6 +5,8 @@ Links, references, and footnotes from Chapter 1 - Networks
 
 ## Exercise 1.2.1 Create the Sites Folder
 
+<!-- the more I teach different languages and tools via Github the more I realize that the default location ~/Documents/Github/ is perfectly acceptable. And, it's cross platform. We should discuss modifying this. -->
+
 Web pages are composed of many different files, so it is essential to keep your web projects organized. Maintaining a similar folder structure also keeps your file paths consistent.  To keep your file paths organized and make it easier to follow the book, you should keep all your websites in one location that you will create on your hard drive now. 
 
 
@@ -48,13 +50,11 @@ Mac: The Terminal application is already installed. Use Spotlight (Cmd+Space) to
 Windows: Install and then open Git Bash [gitforwindows.org](https://gitforwindows.org) We recommend using the default settings during the installation when prompted.
 Linux: [LXTerminal](https://www.raspberrypi.org/documentation/usage/terminal/) is already installed. Locate and open LXTerminal.
 
-
-<Production please add a Callout
 > Glitch Tip: A Terminal Alternative
-If you cannot install a terminal application (maybe you are in a university classroom where downloading applications is prohibitive), you can run the commands we discuss below in the Glitch terminal (Figure 1.18). Note, your username and home directory will be “app”.
+> If you cannot install a terminal application (maybe you are in a university classroom where downloading applications is prohibitive), you can run the commands we discuss below in the Glitch terminal (Figure 1.18). Note, your username and home directory will be “app”.
 > ![Screenshot of Terminal on Glitch](images/01/01-19-glitch-terminal.png) 
-Figure 1.18 Access the command line from the Terminal in Glitch using the button on the bottom panel. 
->>
+> Figure 1.18 Access the command line from the Terminal in Glitch using the button on the bottom panel. 
+
 
 
 
@@ -275,7 +275,7 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
 1. Create a free account on Glitch at https://glitch.com.
 2. Once you are logged in, press the “New Project” button. Select the first project type, “Glitch-hello-website” from the list.
 
-<img src="images/01/01-12-glitchNewProject.png" alt="Screenshot of the New Project menu on Glitch.">
+<img src="images/01/01-12-glitchNewProject.png" alt="Screenshot of the New Project menu on Glitch." width="400">
 <div><small>Starter app options on Glitch.</small></div>
 
 3. Notice the list of files on the left side panel. Read the contents of the first file you see, README.md, the common name used for a markdown (md) file that describes projects.
@@ -283,7 +283,7 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
 5. Click the Preview button (located at the bottom of the browser window). While the preview pane in Glitch is handy, we recommend previewing the file in a new window which lets you drag the edges of the browser window to see how the page looks on different devices.
 6. Press the + icon next to the Files folder. Create a new file and name it hello.html then press the “Add This File” button.
 
-<img src="images/01/01-13-glitch-newFileCOMP.png" alt="Screenshot showing how to add a new file to a project on Glitch.">
+<img src="images/01/01-13-glitch-newFileCOMP.png" alt="Screenshot showing how to add a new file to a project on Glitch." width="500">
 
 7. In the hello.html document, to write the most basic code that produces “hello, world” in the browser, we will begin by adding the opening html tag. Type the word "html" between two angle brackets like so:
 
