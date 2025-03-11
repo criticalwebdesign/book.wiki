@@ -3,6 +3,61 @@ Links, references, and footnotes from Chapter 1 - Networks
 
 
 
+## Exercise 1.2.1 Create the Sites Folder
+
+Web pages are composed of many different files, so it is essential to keep your web projects organized. Maintaining a similar folder structure also keeps your file paths consistent.  To keep your file paths organized and make it easier to follow the book, you should keep all your websites in one location that you will create on your hard drive now. 
+
+
+> Author’s Note
+File paths on the Web are case sensitive, so this will be the only time we ask you to create a file or folder starting with an uppercase character.
+
+### For MacOS 
+
+1. Go to the Finder (click the picture of the blue face in your Dock).
+1. From the **Finder Menu** (the top menu bar) choose File > New Finder Window. 
+1. From the Finder Menu, select Go > Home. You are looking at your user **home directory**. It should include folders such as “Applications, Desktop, Documents” and more. 
+1. In the Home folder, create a new folder and call it “Sites.” This will be where you save all your files as you work on exercises throughout this book.
+1. Show the file path to the folder you created by choosing View > Show Path Bar (Figure 1.18). Knowing a file's path makes it easier to navigate to your files in the Finder, on the command line, and ultimately, online.
+
+
+![A screenshot of the Finder on MacOS.](images/01/01-17-mac-home-1-comp.png) 
+Figure 1.17 A mac Finder window displayed as columns to see the file hierarchy. The Sites folder is created in the user’s home directory. Previous versions of MacOS included this folder, and will still display it with a special icon if you add a folder with this name. Display the path (at the bottom) by choosing View > Show Path Bar from the Finder top menu or by selecting the Sites folder and pressing Command+i to view an information window (left). 
+
+### For Windows
+
+1. Open a new File Explorer window.
+1. Go to your home directory using one of the these options:
+	1. Press the Windows key + R to open the Run program, type **%HOMEPATH%** and press OK.
+	1. Or, at the top of the File Explorer window, click in the path bar and type **C:\Users** and press return, then double click the folder with your username.
+1. You are now looking at your user home directory. 
+1. In this folder, create a new folder called “Sites.” This will be where you save all your files as you work on exercises throughout this book. It's a good idea to pin this new Sites folder to your bookmarks so you can access it easily.
+
+
+
+
+
+
+
+
+
+
+## Exercise 1.2.2 Install a Command Line Application
+
+To perform basic commands you may need to install an application, depending on your operating system. Install and/or open the terminal as described below:
+Mac: The Terminal application is already installed. Use Spotlight (Cmd+Space) to open.
+Windows: Install and then open Git Bash [gitforwindows.org](https://gitforwindows.org) We recommend using the default settings during the installation when prompted.
+Linux: [LXTerminal](https://www.raspberrypi.org/documentation/usage/terminal/) is already installed. Locate and open LXTerminal.
+
+
+<Production please add a Callout
+> Glitch Tip: A Terminal Alternative
+If you cannot install a terminal application (maybe you are in a university classroom where downloading applications is prohibitive), you can run the commands we discuss below in the Glitch terminal (Figure 1.18). Note, your username and home directory will be “app”.
+> ![Screenshot of Terminal on Glitch](images/01/01-19-glitch-terminal.png) 
+Figure 1.18 Access the command line from the Terminal in Glitch using the button on the bottom panel. 
+>>
+
+
+
 
 
 
@@ -11,9 +66,9 @@ Links, references, and footnotes from Chapter 1 - Networks
 
 With your command line application open (Terminal or Git Bash) you should see a prompt — the $ % or # symbol — which designates where you will type commands (Figure 1.19).
 
-<insert figure 1.19 here>
+![A screenshot of the MacOS Terminal.](images/01/01-20-Terminal-whoami-SRGB.png) 
 Figure 1.19 A screenshot of the MacOS Terminal showing output from the whoami and pwd commands.
-ALT TEXT: A screenshot of the MacOS Terminal.
+
 
 Run each of the commands in Table 1.2.1 by typing them, one at a time, at the prompt, followed by pressing the return (Enter on Windows) key. Type them in the order in which they appear. For readers using Glitch, at the time of writing, most of the prompts were successful in the Terminal. 
 If you make a mistake press backspace to change your input. At any time you can use Ctl+c (the two keys at the same time) to cancel a command.
@@ -364,9 +419,9 @@ The first line shows incorrect nesting (the <a> tag is closed before the heading
 An anchor tag with an href attribute. The attribute value can be wrapped in single or double quotes.
 
 
-![alt text](images/01/01-17-mac-home-1-comp.png) 
-![alt text](images/01/01-19-glitch-terminal.png) 
-![alt text](images/01/01-20-Terminal-whoami-SRGB.png) 
+
+
+
 [alt text](images/01/01-21-version-control-issues.pdf) 
 [alt text](images/01/01-22-git-branches.pdf)
 
