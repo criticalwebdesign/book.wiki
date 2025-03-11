@@ -9,6 +9,22 @@ Chapter 4 introduces readers to grid-based design, starting with a historical ov
 
 
 
+
+## Module 4.1
+
+## Module 4.2
+
+## Module 4.3
+
+
+
+
+
+
+
+
+
+
 ## 4.2 The DRY Principle
 
 One reason responsive CSS frameworks like Bootstrap are so widely used is that they help you adhere to a software principle called **DRY**. DRY, or “don't repeat yourself,” is aimed at reducing repetition to make writing and managing code easier. You have already been practicing DRY in this book:

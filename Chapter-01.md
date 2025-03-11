@@ -16,13 +16,71 @@ Visual representations of centralized, decentralized, and distributed networks.
 ![packet switching](images/01/01-03-network-packets.png) 
 A diagram showing how packet switching technology allows data to break apart and come together. 
 
+
+You can use the website https://tools.keycdn.com/traceroute to see the path that data takes as it moves across the internet (see callout). The packet switching process occurs at each internet switch, or router (like the one in your home) to connect sub-networks to the internet. Finally, TCP/IP is the packet-switching Transmission Control Protocol (TCP) + Internet Protocol (IP). These standards are the rules that govern how computers connect to the internet.
+
 ![CDN](images/01/01-04-traceroute.png) 
 Content Delivery Network (CDN) - The online tool at https://tools.keycdn.com/traceroute shows the paths and response time (in milliseconds) taken to retrieve data from Amazon.com, starting from different locations around the world. A Content Delivery Network (CDN) consists of several servers located around the world which each have a copy of the same data. When you visit amazon.com, the network will retrieve the web page from the server that is physically closest to speed the time it takes to load the data.
 
 
+![text](images/01/01-05-sample-content-moderator-comp.png) 
+Mark Sample, Content Moderator Sim, Version 2, August 29, 2020. https://samplereality.itch.io/content-moderator-sim 
+
+![text](images/01/01-07-Markdown.png) 
+Sample markdown code (on the left) showing basic text formatting (on the right). 
+
+![text](images/01/01-08-XML.png) 
+XML (eXtensible Markup Language) is a customizable markup language. It contains no formatting, but provides access to the data it contains through its named elements and hierarchical structure. 
 
 
-## Module 1.1 - Introducing HTML 
+
+
+
+
+
+
+
+## Module 1.1 Introducing HTML 
+
+### Markdown example
+
+https://github.com/criticalwebdesign/book/blob/main/01-networks/examples/example.md
+
+```markdown
+# H1
+## H2
+### H3
+
+> blockquote
+
+**bold text**
+
+*italicized text*
+
+## Ordered List
+
+1. First item
+2. Second item
+3. Third item
+
+## Unordered List
+
+- First item
+- Second item
+- Third item
+
+`a code sample`
+
+[link](https://www.markdownguide.org)
+
+![cat](https://omundy.github.io/dig245-hello-world/assets/img/cat.jpg)
+```
+
+
+
+
+
+
 
 
 
@@ -69,16 +127,48 @@ console.log("Hello, World!");
 
 
 
+![text](images/01/01-17-html-element.png) 
+This diagram shows the structure of an HTML element, including the opening tag, content contained within, and the closing tag. Tags use predefined names between a less than and greater than sign. 
+
+![text](images/01/01-10-HTML.png)
+HTML code and its corresponding text formatting when viewed with a web browser. This page is displayed using only vanilla HTML so its elements appear using the default format of the browser, as no CSS has been applied to change the presentation.
+
+
+![alt text](images/01/01-19-html-doc-structure.png) 
+This diagram shows the required structure of an HTML document.
+
+
+
+
+
+
 
 ## Module 1.2 - Version Control
 
 
 
 
+
+
+
 ### Command Line 
 
-If you have never used the command line before, it may appear daunting. You probably have experience with software like Microsoft Word that lets you use an interface to create, modify, and save your files to your computer. Your operating system makes this possible through a graphical user interface (GUI). Using the GUI you can also create, move, or delete files on your computer by interacting with icons presented on a “desktop” by moving a computer mouse. 
-The command line likewise allows you to explore your computer and edit files, by typing and running commands using only a text interface. Depending on the context, the command line might be referred to as a shell, terminal, or console. While you will spend most of your time designing for the web using a GUI, knowing how to use the command line will enable you to quickly explore files stored on your computer, troubleshoot network issues, and investigate network records. 
+If you have never used the command line before, it may appear daunting. You probably have experience with software like Microsoft Word that lets you use an interface to create, modify, and save your files to your computer. Your operating system makes this possible through a **graphical user interface (GUI)**. Using the GUI you can also create, move, or delete files on your computer by interacting with icons presented on a “desktop” by moving a computer mouse. 
+
+The **command line** likewise allows you to explore your computer and edit files, by typing and running commands using only a text interface. Depending on the context, the command line might be referred to as a **shell**, **terminal**, or **console**. While you will spend most of your time designing for the web using a GUI, knowing how to use the command line will enable you to quickly explore files stored on your computer, troubleshoot network issues, and investigate network records. 
+
+
+
+## Explore Your Development Work Space
+
+Starting with the next exercise, you will create a folder for projects in this book and then use the command line to navigate your hard drive.
+
+Before we begin, it is important to establish your digital work space. Throughout this book you will be editing and testing local copies of your files and then uploading them (essentially mirroring your local copy) to share them on the internet. One of the first things you should know is that a **folder** and **directory** are the same thing. When working with web servers you may see one name more than the other, but these terms are interchangeable. 
+
+When we refer to anything **local** we are speaking about files stored on your own computer. Whereas **remote** indicates files stored on a web server and must be accessed across a network. Usually, local files are not accessible to anyone but you, while remote files are **hosted**, or **live**, and publicly accessible so that others can see them.
+
+The files you create while completing exercises in this book will each have a specific **file path**, or address, to describe the location where they are stored on your computer. A path consists of the names of all the containing folders, separated by forward slashes, until the name of the file itself. 
+
 
 
 
@@ -205,9 +295,13 @@ Now that you are comfortable using the command line to explore your hard drive, 
 
 
 
+### Why use version control?
+
+![alt text](images/01/01-21-version-control-issues.png) 
 
 
 
+![alt text](images/01/01-22-git-branches.png) 
 
 
 
@@ -284,6 +378,7 @@ git commit -m "Second commit from the command line"
 <div><small>The git diff command is a powerful feature that allows you to see what has changed in a file before or after you commit it to the repository.</small></div>
 
 
+> For local development we suggest using [Visual Studio Code (VS Code)](https://visualstudio.microsoft.com/downloads/), which is free, popular, and will likely exist for many years. The list of editors we have tried includes Dreamweaver, TextWrangler, Coda, Sublime, and Atom; and we are certain that in some future moment we will use a new or different editor, too. If you are a student working with peers in a classroom, you may want to choose the same editor  so you can help each other as you are learning. Consider also that there are many benefits to trying new and unfamiliar tools, especially since adaptability and "learning to learn" is essential for developing and incorporating the changing technologies for the web.
 
 
 
@@ -364,6 +459,12 @@ This exercise establishes best practices for setting up a new website project, i
     - In VS Code, right click the file and choose Open in Default Browser…
     - In Google Chrome, select File > Open File to locate the `index.html` file.
     - In the Finder, double click the file to open it in Chrome.
+
+<img src="images/01/01-23-github-desktop-first-commit.png" alt="">
+<div><small>
+Github Desktop with changes to the index.html file
+</small></div>
+
 8. In Github Desktop, you can see the changes you've made to `index.html` highlighted in green with + signs to let you know they are additions to the file. Deletions will be highlighted in red and appear with a - sign.
 9. Create your first commit by adding a commit message explaining the basics of your changes. Press commit to main and your commit will be saved in the git history. You can verify this under the History tab.
 
@@ -371,10 +472,36 @@ Congratulations! Not only have you created your first web page, you have also co
 
 > <b>Pro Tip: Track Existing Projects with Github Desktop</b><br> If you already have a project on your computer you want to start tracking with git and/or publish with Github Pages you can drag the project folder into Github Desktop which will prompt you to initialize a new repository in the project (Figure 1.22).
 
-<img src="images/01/01-23-github-desktop-first-commit.png" alt="">
-<div><small>
-Github Desktop with changes to the index.html file
-</small></div>
+
+
+
+
+
+
+### Publish your Repo on Github
+
+Since you created this project on your computer's hard drive, it only exists “locally.” In this exercise you will push files in your repo to create a remote copy on github.com.
+
+1. At the top of Github Desktop, click the button to “Publish this repository to Github”. This opens a dialogue to create a remote copy for this repo on Github.com with the same name. Deselect "keep this code private" and click Publish Repository.
+1. After Github uploads your code, choose Repository > View on Github to open the remote copy. Now you are viewing your repo in the web browser, where you can see the history of commits as you did in Github Desktop. 
+1. Test that your local and remote copy are synced by going to Github Desktop and choosing Fetch origin.  
+
+> Pro Tip: Create commits in your editor 
+> You can also make commits and push/pull your work to Github using VS Code. Choose View > Source Control to open and use the sidebar.
+
+
+![alt text](images/01/01-25-deployPage.png)
+
+
+
+
+
+
+[alt text](images/01/01-20-html-nesting.png) 
+The first line shows incorrect nesting (the <a> tag is closed before the heading). The second line shows the proper structure. The third shows how to use whitespace with nesting to make the code readable and easier to see if there are nesting problems.
+
+!![alt text](images/01/01-21-html-attribute.png) 
+An anchor tag with an href attribute. The attribute value can be wrapped in single or double quotes.
 
 
 
@@ -384,12 +511,10 @@ Github Desktop with changes to the index.html file
 
 
 
-## Resources
-
--   [Git & Github](Resources#git)
--   [HTML & CSS](Resources#html-css)
 
 
+
+## Footnotes
 
 
 
@@ -493,53 +618,33 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
 
 
 
+## Preview your changes with Github Codespaces
+
+Github Codespaces, like https://github.dev or https://vscode.dev/ lets you edit your project in a web browser. But Codespaces lets you see changes immediately thanks to a virtual host it runs in the background. 
+
+1. Go to https://github.com/codespaces
+2. Click **New codespace**
+3. On the page that opens, **Select a Repository** from the dropdown. 
+4. Leave **Branch**, **Region**, and **Machine type** and click **Create codespace**
+5. A new window will open with a VS Code-like editor. It looks like github.dev but thanks to a virtual machine running in the background you can install extensions and preview your work.
+6. Select the Extension button (on the left) and search for Live Server. We installed [this one](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) with 60 million installs
+7. Click **Install** and **Trust Publisher**
+8. Back on the Explorer tab, right click on a file you want to preview and choose **Open with Live Server** to open a preview page in a new tab.
 
 
+> Verified [students](https://docs.github.com/en/education/manage-coursework-with-github-classroom/integrate-github-classroom-with-an-ide/using-github-codespaces-with-github-classroom) get free use of GitHub Codespaces, up to 180 core hours per month. 
 
-## Chapter Images
-
-
-
-
-![text](images/01/01-05-sample-content-moderator-comp.png) 
-Mark Sample, Content Moderator Sim, Version 2, August 29, 2020. https://samplereality.itch.io/content-moderator-sim 
-
-![text](images/01/01-07-Markdown.png) 
-Sample markdown code (on the left) showing basic text formatting (on the right). 
-
-![text](images/01/01-08-XML.png) 
-XML (eXtensible Markup Language) is a customizable markup language. It contains no formatting, but provides access to the data it contains through its named elements and hierarchical structure. 
-
-
-
-![text](images/01/01-09-html-element.pdf) 
-This diagram shows the structure of an HTML element, including the opening tag, content contained within, and the closing tag. Tags use predefined names between a less than and greater than sign. 
-
-![text](images/01/01-10-HTML.png)
-HTML code and its corresponding text formatting when viewed with a web browser. This page is displayed using only vanilla HTML so its elements appear using the default format of the browser, as no CSS has been applied to change the presentation.
-
-![alt text](images/01/01-11-git-branches.png) 
-
-[alt text](images/01/01-11-html-doc-structure.pdf) 
-This diagram shows the required structure of an HTML document.
-
-
-
-[alt text](images/01/01-15-html-nesting.pdf) 
-The first line shows incorrect nesting (the <a> tag is closed before the heading). The second line shows the proper structure. The third shows how to use whitespace with nesting to make the code readable and easier to see if there are nesting problems.
-
-[alt text](images/01/01-16-html-attribute.pdf) 
-An anchor tag with an href attribute. The attribute value can be wrapped in single or double quotes.
+> Note: It is also possible [to run an HTTP server](https://stackoverflow.com/a/75497415/441878) with Codespaces. 
 
 
 
 
 
-[alt text](images/01/01-21-version-control-issues.pdf) 
-[alt text](images/01/01-22-git-branches.pdf)
-
-![alt text](images/01/01-22-git-branches.png) 
 
 
 
-![alt text](images/01/01-25-deployPage.png)
+
+
+
+
+

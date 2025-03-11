@@ -12,6 +12,17 @@ In Chapter 8 we explore generative design, looking at the loop as a computationa
 
 
 
+## Module 8.1
+
+## Module 8.2
+
+## Module 8.3
+
+
+
+
+
+
 
 
 ## Generative Art and Design

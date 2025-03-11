@@ -9,6 +9,22 @@ In Chapter 5 we introduce foundational design principles for usability, includin
 
 
 
+
+
+## Module 5.1
+
+## Module 5.2
+
+## Module 5.3
+
+
+
+
+
+
+
+
+
 ## Inspiration
 
 Ksenia Kondrashova [Rube Goldberg HTML form](https://codepen.io/ksenia-k/pen/xxoqXbJ)
