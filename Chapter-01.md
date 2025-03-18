@@ -23,13 +23,13 @@ You can use the website https://tools.keycdn.com/traceroute to see the path that
 Content Delivery Network (CDN) - The online tool at https://tools.keycdn.com/traceroute shows the paths and response time (in milliseconds) taken to retrieve data from Amazon.com, starting from different locations around the world. A Content Delivery Network (CDN) consists of several servers located around the world which each have a copy of the same data. When you visit amazon.com, the network will retrieve the web page from the server that is physically closest to speed the time it takes to load the data.
 
 
-![text](images/01/01-05-sample-content-moderator-comp.png) 
+![Content Moderator Sim](images/01/01-05-sample-content-moderator-comp.png) 
 Mark Sample, Content Moderator Sim, Version 2, August 29, 2020. https://samplereality.itch.io/content-moderator-sim 
 
-![text](images/01/01-07-Markdown.png) 
+![markdown](images/01/01-07-Markdown.png) 
 Sample markdown code (on the left) showing basic text formatting (on the right). 
 
-![text](images/01/01-08-XML.png) 
+![XML](images/01/01-08-XML.png) 
 XML (eXtensible Markup Language) is a customizable markup language. It contains no formatting, but provides access to the data it contains through its named elements and hierarchical structure. 
 
 
@@ -117,7 +117,7 @@ console.log("Hello, World!");
 6. We will be using codepen.io throughout this book. Feel free to continue experimenting or look through their examples. It might also be a good idea to create a free account to save your work.
 
 7. Explore other examples to see the range of things one can do with a code playground.
-	1. https://bit.ly/cwd-codepen-hello-world 
+	1. https://codepen.io/owenmundy/pen/QWzJKVz
 	1. https://codepen.io/sfi0zy/pen/GRwEQjd 
 	1. https://codepen.io/Str3lla/pen/yLQLyzY 
 	1. https://codepen.io/isladjan/pen/abdyPBw 
@@ -412,7 +412,7 @@ git config --global user.name "Jane Doe"
 git config --global user.email janedoe@example.com
 ```
 
-While all Git tasks can be performed on the command line (see the tutorial in the wiki https://bit.ly/cwd-wiki-01), we will show you how to streamline the version control process using Github Desktop.
+While all Git tasks can be performed on the command line (see the tutorial in the wiki https://github.com/criticalwebdesign/book/wiki/Chapter-01), we will show you how to streamline the version control process using Github Desktop.
 
 
 <img src="images/01/01-23-Gource-SRGB.png" alt="A still from a video visualizing the history of the development of the Python programming language.">

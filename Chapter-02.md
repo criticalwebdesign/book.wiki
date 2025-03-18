@@ -37,7 +37,7 @@ A list of manifestos by artists, designers, and engineers:
 
 
 ![Screenshot of Molleindustria’s BIG DATA.](images/02/02-04-BIG-DATA.png)
-Figure 2.5 BIG DATA is a manifesto written and designed by Molleindustria https://molleindustria.org/files/BIG-DATA.html that mimics Tristan Tzara’s 1921 Dadaist manifesto design. See Tzara’s DADA soulève tout in the Museum of Modern Art’s online collection, https://www.moma.org/collection/works/184054. See these other websites that offer manifestos for artists, designers, and engineers: https://bit.ly/cwd-wiki-02#design-manifestos  
+Figure 2.5 BIG DATA is a manifesto written and designed by Molleindustria https://molleindustria.org/files/BIG-DATA.html that mimics Tristan Tzara’s 1921 Dadaist manifesto design. See Tzara’s DADA soulève tout in the Museum of Modern Art’s online collection, https://www.moma.org/collection/works/184054. See these other websites that offer manifestos for artists, designers, and engineers: https://github.com/criticalwebdesign/book/wiki/Chapter-02#design-manifestos
 
 
 
@@ -86,7 +86,7 @@ ALT: Wireframes boxes acting as placeholders in a grid design.
 
 
 ![wireframe](images/02/02-10-dont-be-evil-sketch.png)
-Figure 2.11 The wireframe Owen made for the example he designed for this chapter was created with pencil on graph paper. See the result at https://bit.ly/cwd-dont-be-evil 
+Figure 2.11 The wireframe Owen made for the example he designed for this chapter was created with pencil on graph paper. See the result at https://criticalwebdesign.github.io/book/02-view-source/examples/poem-evil.html 
 
 
 
@@ -221,13 +221,13 @@ Figure 2.28 VS Code and other editors use color to let you know when your code s
 
 
 ![outcome](images/02/ch2-Poem-Think-code.png)
-Figure 2.29 This outcome https://bit.ly/cwd-poem-think is based on Apple’s “Different” manifesto/campaign. It employs inline and block styles as well as some negative values for margins to emphasize repetition and contrast in scale, value, and form (rotation). 
+Figure 2.29 This outcome https://criticalwebdesign.github.io/book/02-view-source/examples/poem-think.html is based on Apple’s “Different” manifesto/campaign. It employs inline and block styles as well as some negative values for margins to emphasize repetition and contrast in scale, value, and form (rotation). 
 
 
 
 
 ![outcome](images/02//ch2-Poem-Chaos-code.png)
-Figure 2.30 This outcome https://bit.ly/cwd-poem-chaos uses Javascript to update the CSS of the page to create an animated rendition of Rachel Greene's description of the possibilities and "chaos" of the WWW from her book, Internet Art. 
+Figure 2.30 This outcome https://criticalwebdesign.github.io/book/02-view-source/examples/poem-chaos.html uses Javascript to update the CSS of the page to create an animated rendition of Rachel Greene's description of the possibilities and "chaos" of the WWW from her book, Internet Art. 
 
 
 

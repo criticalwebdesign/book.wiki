@@ -8,6 +8,7 @@ Chapter 3 includes a contextual discussion of critical design and culture jammin
 
 
 
+![xxxxx](images/02)
 
 ## Module 3.1
 

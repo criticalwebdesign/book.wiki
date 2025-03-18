@@ -34,9 +34,9 @@ Statcounter Browser Market Share Worldwide Jan 2009 - June 2023”
 ## Module 0.3 Conventions & Resources
 
 - You can find all our examples and exercise assets in the Critical Web Design book repository https://github.com/criticalwebdesign/book on Github. This includes...
-- An Errata https://bit.ly/cwd-errata with information about and submitting errors
-- A Wiki https://bit.ly/cwd-wiki with additional resources
-- Discussions https://bit.ly/cwd-discussions where you can share your work and see what other readers have created. 
+- An Errata https://github.com/criticalwebdesign/book/blob/main/errata.md with information about and submitting errors
+- A Wiki https://github.com/criticalwebdesign/book/wiki with additional resources
+- Discussions https://github.com/criticalwebdesign/book/discussions where you can share your work and see what other readers have created. 
 
 ![A twitter post naming several essential but fake web development tools](./images/00/00-05-popular-frameworks.png)
 A tongue in cheek post on the plethora of and speed at which web frameworks change https://twitter.com/johnnemann/status/1512034789313945604 
