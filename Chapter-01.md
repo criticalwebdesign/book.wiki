@@ -159,7 +159,7 @@ The **command line** likewise allows you to explore your computer and edit files
 
 
 
-## Explore Your Development Work Space
+### Folder vs. Directory, etc.
 
 Starting with the next exercise, you will create a folder for projects in this book and then use the command line to navigate your hard drive.
 
