@@ -506,6 +506,9 @@ Since you created this project on your computer's hard drive, it only exists “
 
 
 
+> Pro Tip: Track Existing Projects with Github Desktop
+> If you already have a project on your computer you want to start tracking with Git and/or publish with Github Pages you can drag the project folder into Github Desktop which will prompt you to initialize a new repository in the project.
+
 
 
 
