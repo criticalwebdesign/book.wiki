@@ -54,6 +54,13 @@ Figure 3.6 Two still images from Paula Scher’s 2008 talk, “Great Design is S
 
 
 
+![A t-shirt with the word “branding” in HTML close tag syntax next to a dark canvas-style shoe with a white circle where the brand’s logo would typically appear.](images/03/03-07-branding.jpg)
+Figure 3.7 Examples of un-branding from Adbusters include Owen’s t-shirt (left) and one of xtine’s Blackspot Unswoosher shoes (right).
+
+
+
+
+
 
 <table>
 <tr>
@@ -97,8 +104,6 @@ CAPTION
 
 
 
-
-![xxxxx](images/03)
 
 
 
