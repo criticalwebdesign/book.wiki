@@ -49,6 +49,11 @@ Figure 3.5 Dunne & Raby’s A/B, 2009 and ongoing. See https://dunneandraby.co.u
 
 
 
+[![Great design is serious, not solemn]https://img.youtube.com/vi/atn22-bmTPU/hqdefault.jpg)](https://youtu.be/atn22-bmTPU)
+
+
+
+
 <div style="max-width:1024px"><div style="position:relative;height:0;padding-bottom:56.25%"><iframe src="https://embed.ted.com/talks/paula_scher_great_design_is_serious_not_solemn" width="1024px" height="576px" title="Great design is serious, not solemn" style="position:absolute;left:0;top:0;width:100%;height:100%"  frameborder="0" scrolling="no" allowfullscreen onload="window.parent.postMessage('iframeLoaded', 'https://embed.ted.com')"></iframe></div></div>
 
 <table>
