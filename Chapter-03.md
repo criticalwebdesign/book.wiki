@@ -26,10 +26,14 @@ Figure 3.1 The Adbusters Corporate American Flag transforms the stars and stripe
 Figure 3.2 This spoof cigarette ad from Adbusters Magazine reinterprets the Marlboro Man as a wistful cowboy who shares nostalgia and regretful longing for his healthy lung.  
 -->
 
+<style>
+table, td, th {
+   border: none!important;
+}
+</style>
 
 
-
-<table style="width: 100%; border: none;">
+<table border="none">
 <tr>
 <td valign="top"><a href="images/03/03-03-NYTimes-SE.png"><img src="images/03/03-03-NYTimes-SE.png" alt="ALT"></a><br>
 Figure 3.3 The Yes Men, Steve Lambert, Les Liens Invisibles, along with 30 writers, 50 advisors, approximately 1000 volunteer distributors, CODEPINK, May First/People Link, Evil Twin, Improv Everywhere and Not An Alternative produced and/or distributed the <a href="image/03/03-03-NYTimes-SE.pdf">New York Times Special Edition</a> (2008).
