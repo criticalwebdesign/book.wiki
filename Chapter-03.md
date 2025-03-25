@@ -17,13 +17,14 @@ Figure 3.2 This spoof cigarette ad from Adbusters Magazine reinterprets the Marl
 </tr>
 </table>
 
-
+<!-- 
 ![Adbusters Corporate American Flag](images/03/03-01-NEW_Corporate%20American%20Flag%202022_2X3ft.png)
 Figure 3.1 The Adbusters Corporate American Flag transforms the stars and stripes into a symbol of patriotism for a field of corporations. In money we trust. Search online to see many variations and updates to the corporate logos over the years.
 
 
 ![spoof cigarette ad from Adbusters Magazine](images/03/03-02-marlboro.png)
 Figure 3.2 This spoof cigarette ad from Adbusters Magazine reinterprets the Marlboro Man as a wistful cowboy who shares nostalgia and regretful longing for his healthy lung.  
+-->
 
 
 
@@ -42,6 +43,28 @@ Figure 3.4 Binky by Dan Kurtz is a real, fake mobile app that lets users, like o
 
 
 
+
+![Dunne & Raby’s A/B](images/03/03-05-dunne-raby-ab.png)
+Figure 3.5 Dunne & Raby’s A/B, 2009 and ongoing. See https://dunneandraby.co.uk/content/projects/476/0 
+
+
+
+<div style="max-width:1024px"><div style="position:relative;height:0;padding-bottom:56.25%"><iframe src="https://embed.ted.com/talks/paula_scher_great_design_is_serious_not_solemn" width="1024px" height="576px" title="Great design is serious, not solemn" style="position:absolute;left:0;top:0;width:100%;height:100%"  frameborder="0" scrolling="no" allowfullscreen onload="window.parent.postMessage('iframeLoaded', 'https://embed.ted.com')"></iframe></div></div>
+
+<table>
+<tr>
+<td valign="top"><a href="images/03"><img src="images/03" alt="ALT"></a><br>
+Figure 3.6 Two still images from Paula Scher’s 2008 talk (viewable on Ted.com). 
+</td>
+<td valign="top"><a href="images/03"><img src="images/03" alt="ALT"></a><br>
+CAPTION
+</td>
+</tr>
+</table>
+
+
+
+
 <table>
 <tr>
 <td valign="top"><a href="images/03"><img src="images/03" alt="ALT"></a><br>
@@ -56,8 +79,17 @@ CAPTION
 
 
 
+<table>
+<tr>
+<td valign="top"><a href="images/03"><img src="images/03" alt="ALT"></a><br>
+CAPTION
+</td>
+<td valign="top"><a href="images/03"><img src="images/03" alt="ALT"></a><br>
+CAPTION
+</td>
+</tr>
+</table>
 
-![xxxxx](images/03)
 
 
 
