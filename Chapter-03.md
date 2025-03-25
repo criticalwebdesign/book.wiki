@@ -49,12 +49,11 @@ Figure 3.5 Dunne & Raby’s A/B, 2009 and ongoing. See https://dunneandraby.co.u
 
 
 
-[![Great design is serious, not solemn]https://img.youtube.com/vi/atn22-bmTPU/hqdefault.jpg)](https://youtu.be/atn22-bmTPU)
+[![Great design is serious, not solemn](images/03/03-06-tedTalk-orig.jpg)](https://youtu.be/atn22-bmTPU)
+Figure 3.6 Two still images from Paula Scher’s 2008 talk, “Great Design is Serious, Not Solemn,” TED Talk, 2008, accessed August 16, 2023, https://www.ted.com/talks/paula_scher_great_design_is_serious_not_solemn 
 
 
 
-
-<div style="max-width:1024px"><div style="position:relative;height:0;padding-bottom:56.25%"><iframe src="https://embed.ted.com/talks/paula_scher_great_design_is_serious_not_solemn" width="1024px" height="576px" title="Great design is serious, not solemn" style="position:absolute;left:0;top:0;width:100%;height:100%"  frameborder="0" scrolling="no" allowfullscreen onload="window.parent.postMessage('iframeLoaded', 'https://embed.ted.com')"></iframe></div></div>
 
 <table>
 <tr>
