@@ -10,9 +10,9 @@ Chapter 3 includes a contextual discussion of critical design and culture jammin
 
 <table>
 <tr>
-<td><a href="images/03/03-01-NEW_Corporate%20American%20Flag%202022_2X3ft.png"><img src="images/03/03-01-NEW_Corporate%20American%20Flag%202022_2X3ft.png"></a><br>
+<td valign="top"><a href="images/03/03-01-NEW_Corporate%20American%20Flag%202022_2X3ft.png"><img src="images/03/03-01-NEW_Corporate%20American%20Flag%202022_2X3ft.png" alt="Adbusters Corporate American Flag"></a><br>
 Figure 3.1 The Adbusters Corporate American Flag transforms the stars and stripes into a symbol of patriotism for a field of corporations. In money we trust. Search online to see many variations and updates to the corporate logos over the years.</td>
-<td><a href="images/03/03-02-marlboro.png"><img src="images/03/03-02-marlboro.png"></a><br>
+<td valign="top"><a href="images/03/03-02-marlboro.png"><img src="images/03/03-02-marlboro.png" alt="spoof cigarette ad from Adbusters Magazine"></a><br>
 Figure 3.2 This spoof cigarette ad from Adbusters Magazine reinterprets the Marlboro Man as a wistful cowboy who shares nostalgia and regretful longing for his healthy lung.  </td>
 </tr>
 </table>
@@ -26,7 +26,39 @@ Figure 3.1 The Adbusters Corporate American Flag transforms the stars and stripe
 Figure 3.2 This spoof cigarette ad from Adbusters Magazine reinterprets the Marlboro Man as a wistful cowboy who shares nostalgia and regretful longing for his healthy lung.  
 
 
+
+
+<table style="width: 100%; border: none;">
+<tr>
+<td valign="top"><a href="images/03/03-03-NYTimes-SE.png"><img src="images/03/03-03-NYTimes-SE.png" alt="ALT"></a><br>
+Figure 3.3 The Yes Men, Steve Lambert, Les Liens Invisibles, along with 30 writers, 50 advisors, approximately 1000 volunteer distributors, CODEPINK, May First/People Link, Evil Twin, Improv Everywhere and Not An Alternative produced and/or distributed the <a href="image/03/03-03-NYTimes-SE.pdf">New York Times Special Edition</a> (2008).
+ALT The fake New York Times cover page by The Yes Men and others
+</td>
+<td valign="top"><a href="images/03/03-04-binky-comp.png"><img src="images/03/03-04-binky-comp.png" alt="Screenshots of the real, fake Binky app"></a><br>
+Figure 3.4 Binky by Dan Kurtz is a real, fake mobile app that lets users, like other social media apps, scroll, like, and comment on posts. Like an infant’s binky (or pacifier), it satisfies the need to use social media, except it doesn't allow users to upload or save files, and it will not monetize your data. See https://www.binky.rocks/
+</td>
+</tr>
+</table>
+
+
+
+<table>
+<tr>
+<td valign="top"><a href="images/03"><img src="images/03" alt="ALT"></a><br>
+CAPTION
+</td>
+<td valign="top"><a href="images/03"><img src="images/03" alt="ALT"></a><br>
+CAPTION
+</td>
+</tr>
+</table>
+
+
+
+
+
 ![xxxxx](images/03)
+
 
 
 
