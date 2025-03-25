@@ -8,7 +8,61 @@ Chapter 3 includes a contextual discussion of critical design and culture jammin
 
 
 
-![xxxxx](images/02)
+<table>
+<tr>
+<td><a href="images/03/03-01-NEW_Corporate%20American%20Flag%202022_2X3ft.png"><img src="images/03/03-01-NEW_Corporate%20American%20Flag%202022_2X3ft.png"></a><br>
+Figure 3.1 The Adbusters Corporate American Flag transforms the stars and stripes into a symbol of patriotism for a field of corporations. In money we trust. Search online to see many variations and updates to the corporate logos over the years.</td>
+<td><a href="images/03/03-02-marlboro.png"><img src="images/03/03-02-marlboro.png"></a><br>
+Figure 3.2 This spoof cigarette ad from Adbusters Magazine reinterprets the Marlboro Man as a wistful cowboy who shares nostalgia and regretful longing for his healthy lung.  </td>
+</tr>
+</table>
+
+
+![Adbusters Corporate American Flag](images/03/03-01-NEW_Corporate%20American%20Flag%202022_2X3ft.png)
+Figure 3.1 The Adbusters Corporate American Flag transforms the stars and stripes into a symbol of patriotism for a field of corporations. In money we trust. Search online to see many variations and updates to the corporate logos over the years.
+
+
+![spoof cigarette ad from Adbusters Magazine](images/03/03-02-marlboro.png)
+Figure 3.2 This spoof cigarette ad from Adbusters Magazine reinterprets the Marlboro Man as a wistful cowboy who shares nostalgia and regretful longing for his healthy lung.  
+
+
+![xxxxx](images/03)
+
+
+
+![xxxxx](images/03)
+
+
+
+![xxxxx](images/03)
+
+
+
+![xxxxx](images/03)
+
+
+
+![xxxxx](images/03)
+
+
+
+![xxxxx](images/03)
+
+
+
+![xxxxx](images/03)
+
+
+
+![xxxxx](images/03)
+
+
+
+![xxxxx](images/03)
+
+
+
+
 
 ## Module 3.1
 
