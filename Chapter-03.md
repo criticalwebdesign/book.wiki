@@ -35,7 +35,7 @@ table, td, th {
 
 <table border="none">
 <tr>
-<td valign="top"><a href="images/03/03-03-NYTimes-SE.png"><img src="images/03/03-03-NYTimes-SE.png" alt="ALT"></a><br>
+<td border="none" valign="top"><a href="images/03/03-03-NYTimes-SE.png"><img src="images/03/03-03-NYTimes-SE.png" alt="ALT"></a><br>
 Figure 3.3 The Yes Men, Steve Lambert, Les Liens Invisibles, along with 30 writers, 50 advisors, approximately 1000 volunteer distributors, CODEPINK, May First/People Link, Evil Twin, Improv Everywhere and Not An Alternative produced and/or distributed the <a href="image/03/03-03-NYTimes-SE.pdf">New York Times Special Edition</a> (2008).
 ALT The fake New York Times cover page by The Yes Men and others
 </td>
