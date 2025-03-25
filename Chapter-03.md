@@ -54,24 +54,20 @@ Figure 3.6 Two still images from Paula Scher’s 2008 talk, “Great Design is S
 
 
 
+
+## Module 3.1
+
 ![A t-shirt with the word “branding” in HTML close tag syntax next to a dark canvas-style shoe with a white circle where the brand’s logo would typically appear.](images/03/03-07-branding.jpg)
 Figure 3.7 Examples of un-branding from Adbusters include Owen’s t-shirt (left) and one of xtine’s Blackspot Unswoosher shoes (right).
 
 
+![Graphic showing examples of Ben & Jerry's logo, wordmark, and other graphics.](images/03/03-08-BenJerry-marks.png)
+Figure 3.8 Ben & Jerry's uses several graphics to express their identity including 1) the simple “Arch” logo; 2) the U.S. “Arch” logo with “flavor cloud;” 3) a wordmark, “for when the ‘Arch’ cannot be used;” 4) a stacked wordmark; and 5) an icon to represent their brand on social media.
 
+![Delocator.net logo variations ](images/03/03-09-delocator-logos.png)
+Figure 3.9 Delocator.net logo variations (2005, 2009) include the distressed type reference to Starbucks, and in later versions stars to emphasize wayfinding.
+ 
 
-
-
-<table>
-<tr>
-<td valign="top"><a href="images/03"><img src="images/03" alt="ALT"></a><br>
-Figure 3.6 Two still images from Paula Scher’s 2008 talk (viewable on Ted.com). 
-</td>
-<td valign="top"><a href="images/03"><img src="images/03" alt="ALT"></a><br>
-CAPTION
-</td>
-</tr>
-</table>
 
 
 
@@ -107,20 +103,16 @@ CAPTION
 
 
 
-![xxxxx](images/03)
 
 
 
-![xxxxx](images/03)
 
 
 
-![xxxxx](images/03)
 
 
-
-![xxxxx](images/03)
-
+![xxxxx](images/03/03-10-color-models.png)
+Figure 3.10 Color values expressed in RGB, Hex, and CSS. Each rule in the CSS column will create the same color in the browser.
 
 
 ![xxxxx](images/03)
@@ -135,9 +127,13 @@ CAPTION
 
 
 
+![xxxxx](images/03)
 
 
-## Module 3.1
+
+
+
+
 
 ## Module 3.2
 
