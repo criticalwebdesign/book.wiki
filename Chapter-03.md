@@ -32,7 +32,7 @@ Figure 3.2 This spoof cigarette ad from Adbusters Magazine reinterprets the Marl
 <table>
 <tr>
 <td valign="top"><a href="images/03/03-03-NYTimes-SE.png"><img src="images/03/03-03-NYTimes-SE.png" alt="ALT"></a><br>
-Figure 3.3 The Yes Men, Steve Lambert, Les Liens Invisibles, along with 30 writers, 50 advisors, approximately 1000 volunteer distributors, CODEPINK, May First/People Link, Evil Twin, Improv Everywhere and Not An Alternative produced and/or distributed the <a href="image/03/03-03-NYTimes-SE.pdf">New York Times Special Edition</a> (2008).
+Figure 3.3 The Yes Men, Steve Lambert, Les Liens Invisibles, along with 30 writers, 50 advisors, approximately 1000 volunteer distributors, CODEPINK, May First/People Link, Evil Twin, Improv Everywhere and Not An Alternative produced and/or distributed the <a href="image/03/03-03-NYTimes-SE.pdf">New York Times Special Edition</a> (2008). <a href="https://news.artnet.com/art-world/yes-men-new-york-time-special-edition-brooklyn-museum-490466">Ref</a>
 ALT The fake New York Times cover page by The Yes Men and others
 </td>
 <td valign="top"><a href="images/03/03-04-binky-comp.png"><img src="images/03/03-04-binky-comp.png" alt="Screenshots of the real, fake Binky app"></a><br>
@@ -55,7 +55,7 @@ Figure 3.6 Two still images from Paula Scher’s 2008 talk, “Great Design is S
 
 
 
-## Module 3.1
+## Module 3.1 - Design with Figma
 
 ![A t-shirt with the word “branding” in HTML close tag syntax next to a dark canvas-style shoe with a white circle where the brand’s logo would typically appear.](images/03/03-07-branding.jpg)
 Figure 3.7 Examples of un-branding from Adbusters include Owen’s t-shirt (left) and one of xtine’s Blackspot Unswoosher shoes (right).
@@ -65,69 +65,12 @@ Figure 3.7 Examples of un-branding from Adbusters include Owen’s t-shirt (left
 Figure 3.8 Ben & Jerry's uses several graphics to express their identity including 1) the simple “Arch” logo; 2) the U.S. “Arch” logo with “flavor cloud;” 3) a wordmark, “for when the ‘Arch’ cannot be used;” 4) a stacked wordmark; and 5) an icon to represent their brand on social media.
 
 ![Delocator.net logo variations ](images/03/03-09-delocator-logos.png)
-Figure 3.9 Delocator.net logo variations (2005, 2009) include the distressed type reference to Starbucks, and in later versions stars to emphasize wayfinding.
- 
-
-
-
-
-
-<table>
-<tr>
-<td valign="top"><a href="images/03"><img src="images/03" alt="ALT"></a><br>
-CAPTION
-</td>
-<td valign="top"><a href="images/03"><img src="images/03" alt="ALT"></a><br>
-CAPTION
-</td>
-</tr>
-</table>
-
-
-
-
-<table>
-<tr>
-<td valign="top"><a href="images/03"><img src="images/03" alt="ALT"></a><br>
-CAPTION
-</td>
-<td valign="top"><a href="images/03"><img src="images/03" alt="ALT"></a><br>
-CAPTION
-</td>
-</tr>
-</table>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Figure 3.9 Delocator.net logo variations (2005, 2009) include the distressed type reference to Starbucks, and in later versions stars to emphasize wayfinding. https://web.archive.org/web/20050408030457/http://delocator.net/
 
 ![xxxxx](images/03/03-10-color-models.png)
 Figure 3.10 Color values expressed in RGB, Hex, and CSS. Each rule in the CSS column will create the same color in the browser.
 
 
-![xxxxx](images/03)
-
-
-
-![xxxxx](images/03)
-
-
-
-![xxxxx](images/03)
-
-
-
-![xxxxx](images/03)
 
 
 
@@ -135,9 +78,213 @@ Figure 3.10 Color values expressed in RGB, Hex, and CSS. Each rule in the CSS co
 
 
 
-## Module 3.2
+### Exercise 3.1.2 Figma Basics
 
-## Module 3.3
+Create a free Figma account before starting this exercise. As software tools like Figma can change often, we encourage you to explore their onboarding tutorials to learn the basics. Below are the essential steps and concepts for beginning a layout design in Figma.
+
+1. Open and login to Figma either in a web browser https://figma.com or by downloading and installing their client. 
+2. Create a new Figma file. Figma organizes files inside projects, which are further organized under teams. Figma is cloud-based (files are stored on their server), which allows you to collaborate by adding other users to your team. 
+3. You will see a blank Canvas. This is the backdrop where you will add frames containing your designs.
+4. Explore the options in the File menu at the top left of the window. Select the Frame tool. Create a new Frame by selecting the Desktop (1440x1024) preset (among others for mobile, tablet, and even paper sizes) from the menu on the right. Like Artboards in Photoshop or Illustrator, Frames in Figma organize and define the dimensions for each composition you create.
+5. We are creating a spoof of an IKEA advertisement in this example, so we will sample colors from their website. Create a screenshot from https://ikea.com and place the image file in your Figma composition by navigating to the Main Menu > File > Place Image. Alternatively, you can copy and paste or drag the image to your Figma canvas. 
+6. Set the background color of the frame to match the yellow in the company’s brand. Select the frame and click on the color chip in the Fill area of the right side panel. Use the eyedropper to select the yellow color in the IKEA logo (Figure 3.11). It is simple to copy the hexadecimal or RGB color values from Figma to your CSS file. 
+
+![A screenshot showing how to use the eyedropper tool to select a color in a graphic.](images/03/03-11-sampleIkeaYellowFigma.png)
+Figure 3.11 Use the eyedropper to find the CSS, RGB, or Hex values of colors in Figma. 
+
+7. Select the Rectangle tool from the Shapes drop down (Figure 3.12) and draw a box to hold space for the image on the page. Our design only includes one image that changes on mouse interaction. For this mock-up we simply need to suggest roughly where that image should appear on the page (Figure 3.13).
+
+![The Rectangle tool selected in Figma.](images/03/03-12-Figma%20shape%20menu.png)
+Figure 3.12 The Figma Shapes menu.
+
+
+![Screenshot of our Figma file with a yellow background and a gray square.](images/03/03-13-addImagePlaceholder.png)
+Figure 3.13 Continue to build a mock-up that loosely shows where elements are placed in the composition. We used the Rectangle tool to draw a placeholder for the image that appears towards the top center of the web page.
+
+
+8. Figma, like other design applications, uses standard key commands for essential operations. Explore the key commands in the menus like undo (Cmd+Z), redo (Cmd+Shift+Z), copy (Cmd+c), and paste (Cmd+v) while experimenting as needed. 
+9. Notice that you can see the image of your rectangle on the canvas as well as the layer for your new vector shape in the vertical panel on the left side of the screen. As you add more shapes you can organize these layers by dragging them above or below each other in the panel, or select multiple layers by holding the Shift key. Layers can be grouped together by pressing Cmd+G.
+10. Press the “v” key to switch to the Move tool and click once to select your rectangle. In the Design panel (on the right) you can now see the properties of the object you selected. Experiment with this panel by changing the shape’s color, stroke, and other properties. 
+11. Use the Type tool to position type on the page. Pay attention to the weight of the font (Regular, semi-bold, bold, and so on) and color of the typography, but don’t think too much about the typeface yet. For now, select Arial or any sans serif font from the list. You will learn more about typography in the next section of this module. Remember, you are constructing a mock-up and not a final design (Figure 3.14). 
+
+
+
+![screenshot of our Figma file](images/03/03-14-EverythingYouNeedMockup.png)
+Figure 3.14 This screenshot of our Figma file shows a rough sketch of the web page we will construct in the next modules. The image is not yet selected or made, nor has the typeface has not yet been selected. However, you can begin to see the colors included in the design, the placement of design elements on the page, and how the eye might move across the compositional space. 
+
+
+
+
+![Screenshot of mockup design](images/03/03-15-ikeaMockups.png)
+Figure 3.15 This layout shows a screenshot of an original advertisement (left) with mock-up images showing how the company name and graphics might change when the user interacts with the page. Notice that the typeface for the company does not match the original (we’ll discuss that in the next section), but the background color and overall layout helps convey the similarities between the original and its transformation. 
+
+
+![Examples of variations in the type family Roboto examples showing display versus body fonts.](images/03/03-16-typography-display-fonts.png)
+Figure 3.16 At top, a typeface (also called a type family) is a collection of related fonts, while a font is any variation in weight, width, or style of the characters in the typeface. Below, Which paragraph is easier to read? Which heading grabs your attention? These examples illustrate proper and improper use of display and body fonts. For more explore the typeface categories at fonts.google.com
+
+
+
+![A diagram showing defining characteristics of a typeface.](images/03/03-18-typography-anatomy.png)
+Figure 3.18 An overview of aspects of a typeface, including the names given to those parts in print (e.g. KERNING) and the CSS property names of their online counterparts (e.g. letter-spacing).
+
+
+
+
+![Design iterations showing Owen's subversion of the Adobe logo](images/03/03-19-logo-variations.png)
+Figure 3.19 Owen tried several sans serif font faces before selecting one for his subversion of the Adobe logo.
+
+
+
+
+## Module 3.2 - File Paths, Images, & Pseudo-classes
+
+
+
+![xxxxx](images/03/03-21-raster-vs-vector.png)
+Figure 3.21 Vector graphics contain points and line art defined mathematically. Raster graphics are created using a matrix of square pixels.
+ALT: Graphic showing difference between vector and raster graphics.
+
+
+
+
+<table>
+<tr>
+<td valign="top"><a href="images/03/03-20-paths-hierarchy.png"><img src="images/03/03-20-paths-hierarchy.png" alt="Diagram of a relative path to the stylesheet from the index.html file."></a><br>
+Figure 3.20 This graphic shows two relative paths. The light blue line indicates the path that index.html would use to reference styles.css and the purple line shows the path to get from styles.css to cat.jpg.
+</td>
+<td valign="top"><a href="images/03/03-22-figma-image-export.png"><img src="images/03/03-22-figma-image-export.png" alt="Screenshot of Figma interface."></a><br>
+Figure 3.22 Image export options in Figma.
+</td>
+</tr>
+</table>
+
+
+
+
+
+
+
+
+
+![xxxxx](images/03/03-23-img-commented.png)
+Figure 3.23 We commented-out the image source tag that we implemented in the previous exercise. Using comments like this is a common practice and lets you save code snippets to reference later but disables them in the browser.
+ALT: Screenshot with the image source tag commented out in HTML.
+
+
+![xxxxx](images/03/03-24-everythingYouNeed.png)
+Figure 3.24 This screenshot shows the results of Exercise 3.2.3 in the web browser.
+ALT Screenshot showing the wrench centered in the browser with the tagline, “Everything You Need” below it and two blue links. 
+
+
+![xxxxx](images/03/03-25-figma-crop-image.png)
+Figure 3.25 Cropping an image in Figma 
+ALT The Figma crop interface.
+
+
+
+
+
+
+
+
+
+## Module 3.3 - Web Fonts & Javascript Events
+
+
+### Exercise 3.3.1 Use @font-face to Add Custom Fonts
+
+In this exercise you will use @font-face to style text on your page using a custom typeface. The font that we are using is called Futura Press, which we found online with a search for “font used in IKEA logo.” In your own work, you might use a Google Web Font or another custom font that you will download and possibly convert to WOFF format. 
+
+1. Open the index page, critical-design/index.html (or preview the index file in a new page from Glitch) in Chrome and use DevTools to inspect the text on the page. 
+1. Find the CSS rule for the body element and examine the font-family declaration. Notice it sets the font to Helvetica, then “falls back” to Arial, and finally defaults to any sans-serif font. Helvetica requires a fee to license so you likely do not have it installed on your system (the sidebar explains how to see installed fonts), so you are actually viewing Arial (which looks very similar). 
+1. To add a CSS rule to change the font for the word “TIME” to the Futura Press typeface identified above you will need to add the font file to your project and link it from the CSS file. Download the TTF (TrueType font) file from https://www.wfonts.com/font/futura-press and add this file as an asset. If you’re using VS Code, place it next to your CSS file in: critical-design/assets/css/ (Glitch users can upload the file in the Assets area.)
+1. To ensure the font can be viewed on every device it is best to add a WOFF or WOFF2 format. You can convert it using one of many online tools like https://cloudconvert.com/ttf-to-woff and save the converted file next to the TTF file.
+1. Add the following @font-face rule to your stylesheet right before the h2 rule. Adjust the filename as needed. Browsers will choose the first supported font from the prioritized list in the src declaration. 
+
+```css
+@font-face {
+font-family: "Futura Press";
+src: url(FUTURAPR.woff) format("woff"),
+     url(FUTURAPR.ttf)  format("truetype");
+}
+```
+
+6. Now that the font is referenced and available, update the h2 CSS rule to use it. Notice we also list Helvetica, Arial, and sans-serif as fall-back fonts.
+
+```css
+h2 {
+font-family: "Futura Press", Helvetica, Arial, sans-serif;
+}
+```
+
+7. You may need to use a “hard refresh” before you see the font change (see the Best Practices sidebar).
+
+
+
+
+![Screenshot of the Google Fonts web page.](images/03/03-26-google-fonts.png)
+Figure 3.26 Select and use custom typefaces in your design with Google Fonts.
+
+
+
+![Diagram of a Javascript variable declaration. ](images/03/03-27-javascript-variable.pdf)
+Figure 3.27 This code creates a new variable called greeting, and assigns a string of text as the value. 
+
+
+![Javascript event listener diagram shows the path from user to event to listener to handler.](images/03/03-28-JS-event-handlers.png)
+Figure 3.28 An event can be initiated by a user (e.g. click, keypress, mouseover, mouseout, scroll, etc.) or something happening on the web page (like when it finishes loading or catches an error). An event listener “listens” for the event to happen, then calls an event handler which runs code in response to the event. Much of the time “listener” and “handler” are interchangeable, since they need to work together to respond to events.
+
+
+
+
+<!-- missing image -->
+<!-- ![xxxxx](images/03)
+Figure 3.29 DevTools will highlight a target element if you hover over the line in the Console. This can be handy for debugging when you need to confirm that a selector is working.
+ALT: Screenshot of DevTools highlighting a target element when the mouse is hovering over the line in the Console. -->
+
+
+
+```js
+let targetElement = document.querySelector("h2");
+
+targetElement.addEventListener("mouseover", function(){
+		console.log("Hello!");
+	}
+);
+```
+
+![xxxxx](images/03/03-30-js-eventlistener-anatomy.png)
+Figure 3.30 This code shows how to add a click event listener in Javascript. Line 1 creates a new variable to store a reference to the target element. Line 3 attaches an event listener to the target element, designating "mouseover" as the name of the event to listen for. Line 4 is the event handler function that wraps code to run when the event occurs. Note that sometimes the format may be different, since Javascript doesn’t care about whitespace as long as the syntax is correct.
+ALT: A screenshot of the basic anatomy of an event listener.
+
+
+![xxxxx](images/03/03-30-js-eventlistener-mouseout.png)
+Variation with mouseout
+
+![xxxxx](images/03/03-30-js-eventlistener-mouseover.png)
+Variation with mouseover
+
+![xxxxx](images/03/ch3-unbrand-comp-ikea.png)
+Figure 3.31 This outcome https://bit.ly/cwd-ikea-time uses the CSS :hover pseudoclass to swap the image of the allen wrench with a graphic of an alarm clock. The TIME wordmark is an unbrand of the IKEA logo. 
+
+
+![xxxxx](images/03/ch3-unbrand-comp-adobe.png)
+Figure 3.32 This outcome https://bit.ly/cwd-adobe-monopoly uses Javascript to replace the Adobe logo with an unbranded version. The long list below details all the companies they have purchased since 1990.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -145,8 +292,7 @@ Figure 3.10 Color values expressed in RGB, Hex, and CSS. Each rule in the CSS co
 
 ## Related
 
-- https://news.artnet.com/art-world/yes-men-new-york-time-special-edition-brooklyn-museum-490466
-- https://web.archive.org/web/20050408030457/http://delocator.net/
+
 - https://www.theverge.com/2023/12/18/24005996/adobe-figma-acquisition-abandoned-termination-fee
 
 

@@ -40,7 +40,7 @@ XML (eXtensible Markup Language) is a customizable markup language. It contains 
 
 
 
-## Module 1.1 Introducing HTML 
+## Module 1.1 - Introducing HTML 
 
 ### Markdown example
 
@@ -431,6 +431,7 @@ While all Git tasks can be performed on the command line (see the tutorial in th
 
 
 
+## Module 1.3 - Github
 
 
 ### Install Github Desktop
