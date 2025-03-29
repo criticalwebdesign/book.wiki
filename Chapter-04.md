@@ -38,10 +38,6 @@ So, what is the answer to the question presented above? If there is one solid pr
 
 
 
-![xxxxx](images/04/04-02-kerntype.png)
-Figure 4.2 Kern Type challenges players to adjust the kerning between letters so that the negative space between them is consistent. See https://type.method.ac 
-ALT: Screenshot of the online game Kern Type.
-
 
 ![A screenshot of Apple's design template for iOS 17 published on Figma](images/04/04-03-appleHomeScreens.png)
 ![A screenshot of Apple's design template published on Figma](images/04/04-03-apple-template.png)
@@ -50,8 +46,8 @@ Figure 4.3 A Figma design template published in the Apple Design Resources for i
 
 <table>
 <tr>
-<td valign="top"><a href="images/04/04-04-nasastandards.jpg"><img src="images/04/04-04-nasastandards.jpg" alt="A spread from the NASA Graphics Standards Manual (1976) showing how to use their identity in a consistent manner. "></a><br>
-Figure 4.4 The NASA Graphics Standards Manual (1976) shows how to produce consistent designs across everything that represents this iconic organization. ©Danne & Blackburn / NASA, Standards Manual.
+<td valign="top"><a href="images/04/04-02-kerntype.png"><img src="images/04/04-02-kerntype.png" alt="Screenshot of the online game Kern Type."></a><br>
+Figure 4.2 Kern Type challenges players to adjust the kerning between letters so that the negative space between them is consistent. See https://type.method.ac 
 </td>
 <td valign="top"><a href="images/04/04-05-Gutenburg.png"><img src="images/04/04-05-Gutenburg.png" alt="A four-column spread across two pages with illustrative flourishes in the gutter and margins on parchment."></a><br>
 Figure 4.5 A spread from the Gutenberg Bible, c.1450s.
@@ -60,18 +56,60 @@ Figure 4.5 A spread from the Gutenberg Bible, c.1450s.
 </table>
 
 
+### Exercise 4.0.2 Explore Style Guides
+Explore style guides of organizations to see how they plan for design consistency.
+
+![xxxxx](images/04/04-04-nasastandards.png)
+Figure 4.4 The NASA Graphics Standards Manual (1976) shows how to produce consistent designs across everything that represents this iconic organization. ©Danne & Blackburn / NASA, Standards Manual.
+
+1. In the 220 page [NASA Graphics Standards Manual](https://standardsmanual.com/products/nasa-graphics-standards-manual) (1976), Richard Danne and Bruce Blackburn show how the NASA logo, U.S. flag, and classic Helvetica typeface should be used on vans, confidential documents, and even the space shuttle (Figure 4.4).
+2. The [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/charts) explains best practices across all their content. For example on the Charts page inside Content, they remind readers to "Establish a consistent visual hierarchy [to] help communicate the relative importance of various chart elements.
+3. Continue exploring the above examples and find one more contemporary or past example using a search engine. Make notes about the system, including things that might not be evident at first glance.
+	- [Firefox](https://acorn.firefox.com/)
+	- [Uber](https://brand.uber.com/)
+	- [Design Systems and How to Learn (and Steal) From Them](https://designerup.co/blog/10-best-design-systems-and-how-to-learn-and-steal-from-them/)
 
 
-![xxxxx](images/04)
 
 
-![xxxxx](images/04)
 
 
-![xxxxx](images/04)
 
 
-![xxxxx](images/04)
+![xxxxx](images/04/04-06-scrollbars-screenshot-win-win98.jpeg)
+Figure 4.6 Internet artists have long embraced the grid as a defining feature for commentary and aesthetic disturbances. Jan Robert Leegte, Scrollbar Composition, 2000 website collection Stedelijk Museum Amsterdam http://www.scrollbarcomposition.com/ 
+
+![xxxxx](images/04/04-07-alignment.png)
+Figure 4.7 Left aligned text has a straight edge and each line starts at the same horizontal origin. Center-aligned text has a ragged left edge and each line originates from a different location.
+
+![An example of Swiss design with bold headings and organized columns.](images/04/04-08-swiss-design-stadttheater-comp.png)
+Figure 4.8 The text and graphic elements of the grid form invisible “leading lines” that move viewers' eyes around the page in our reproduction of a poster by Josef Müller-Brockmann, 1959.
+
+
+
+![DevTools revealing the underlying grid of HTML elements in the Apple Watch Ultra page.](images/04/04-09-applewatch-grids.png)
+Figure 4.9 DevTools revealing the underlying grid of HTML elements in the Apple Watch Ultra page.
+
+
+![Wireframes demonstrate changes, especially noticeable in column number and width, in a responsive layout across device sizes. ](images/04/04-10-responsive-breakpoints-color.png)
+Figure 4.10 These wireframes show how a responsive layout changes across device sizes. 
+
+
+
+![xxxxx](images/04/04-11-caseStudy-Lena-comp-1page.png)
+Figure 4.11 Jan Diehm’s design for The Pudding’s “Does Data Die?” incorporates an interactive grid and explosive image boxes that follow the cursor as the viewer scrolls through the article. The text consistently flows in an easy to read, high contrast single column on the right while graphics animate throughout the page. Just as pixels combine to form an image, the reader combines these elements to understand the history of Lenna's image. Read and interact with this piece at https://pudding.cool/2021/10/lenna/ 
+
+
+![xxxxx](images/04/04-13-caseStudy-waffleBoards.png)
+Figure 4.13 Jan Diehm’s skateboard chart graphic for The Pudding’s “The Good, The Rad, and The Gnarly” appears in an evenly-spaced  8-column grid to visualize music genres that appear in skate company commercials. 
+ALT: Screenshot of the article showing the data visualization as the primary page content. Article text appears below the chart, centered on the page in a single column.
+
+
+![xxxxx](images/04/04-12-caseStudy-Kissed-comp-2pages.png)
+Figure 4.12 Jan Diehm’s design for The Pudding’s “I Kissed a Girl to Call Me By Your Name” featuring Lil Nas X sliding down a pole as a scrolling interaction.
+ALT: Screenshot of The Pudding with a yellow background and graphic scrolling vertically on the right side of the page. 
+
+
 
 
 
@@ -82,7 +120,54 @@ Figure 4.5 A spread from the Gutenberg Bible, c.1450s.
 
 ## Module 4.1
 
+
+![xxxxx](images/04)
+
+
+![xxxxx](images/04)
+
+
+
+
+
+
+![xxxxx](images/04/04-18-colorpalette.jpg)
+Figure 4.18 For this color palette generated on Coolors.co we chose a much lighter shade of the blue that was automatically generated to counterbalance the deep blue, bright pink, and vibrant green in the palette. Consider having two light and/or neutral shades in your palette so you can make contrast between your dark and light values in your design. 
+ALT Screenshot of a color palette created on Coolors.co. 
+
+
+![xxxxx](images/04/04-19-visualizeColors-needPermission.png)
+Figure 4.19 See your color palette in action! The Visualize Colors button leads you to a new web page that applies your color palette to vector art, type, and information design. 
+ALT: Screenshot of the results of pressing the “Visualize Colors” button.
+
+
+![xxxxx](images/04)
+
+
+![xxxxx](images/04)
+
+
+![xxxxx](images/04)
+
+
+
+
+
+
+
 ## Module 4.2
+
+
+### The D.R.Y. Principle
+
+One reason responsive CSS frameworks like Bootstrap are so widely used is that they help you adhere to a software principle called **DRY**. DRY, or “don't repeat yourself,” is aimed at reducing repetition to make writing and managing code easier. You have already been practicing DRY in this book:
+- **More efficient coding** - Writing the same code over and over requires time and energy to keep consistent with previous code. You used CSS to define classes that can be reused across your site. For example, defining a typeface once for the whole site inside an html rule ensures you only need to write it once.
+- **Easier maintenance** - While it makes perfect sense to copy code you've written from a previous project (e.g. to make a website responsive), what if you find a bug? Now you have to stop working on the current task to find and fix the issue in every project that uses that code. This is where Bootstrap helps, providing access to a huge amount of thoroughly-tested boilerplate code with standard features needed for every new site.
+- **Avoiding errors** - Think of a program that changes a color on the page depending on user interaction. However, instead of adhering to DRY, the program updates the color from several different locations. This makes it difficult to find where the error originated. Writing code once will ensure a program does not conflict or cause unexpected behavior.
+In short, when you write DRY code you will be more efficient and encounter fewer errors!
+
+
+
 
 ## Module 4.3
 
@@ -118,39 +203,6 @@ CAPTION
 
 
 
-
-![xxxxx](images/04)
-
-
-![xxxxx](images/04)
-
-
-![xxxxx](images/04)
-
-
-![xxxxx](images/04)
-
-
-![xxxxx](images/04)
-
-
-![xxxxx](images/04)
-
-
-![xxxxx](images/04)
-
-
-
-
-
-
-## 4.2 The DRY Principle
-
-One reason responsive CSS frameworks like Bootstrap are so widely used is that they help you adhere to a software principle called **DRY**. DRY, or “don't repeat yourself,” is aimed at reducing repetition to make writing and managing code easier. You have already been practicing DRY in this book:
-- **More efficient coding** - Writing the same code over and over requires time and energy to keep consistent with previous code. You used CSS to define classes that can be reused across your site. For example, defining a typeface once for the whole site inside an html rule ensures you only need to write it once.
-- **Easier maintenance** - While it makes perfect sense to copy code you've written from a previous project (e.g. to make a website responsive), what if you find a bug? Now you have to stop working on the current task to find and fix the issue in every project that uses that code. This is where Bootstrap helps, providing access to a huge amount of thoroughly-tested boilerplate code with standard features needed for every new site.
-- **Avoiding errors** - Think of a program that changes a color on the page depending on user interaction. However, instead of adhering to DRY, the program updates the color from several different locations. This makes it difficult to find where the error originated. Writing code once will ensure a program does not conflict or cause unexpected behavior.
-In short, when you write DRY code you will be more efficient and encounter fewer errors!
 
 
 
