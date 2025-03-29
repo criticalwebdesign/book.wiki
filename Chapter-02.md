@@ -51,8 +51,7 @@ Figure 2.5 BIG DATA is a manifesto written and designed by Molleindustria https:
 
 
 
-
-## Module 2.1
+## Module 2.1 - Design Fundamentals
 
 
 
@@ -104,7 +103,7 @@ Figure 2.13 In the baby product ad at the top, the results of an eye movement te
 
 
 
-## Module 2.2
+## Module 2.2 - HTML & CSS
 
 
 ![Diagram showing primary components of a URL (Uniform Resource Locator)](images/02/02-13-URL-anatomy.png)
@@ -169,7 +168,7 @@ Figure 2.21 Elements can be positioned four ways. Static is the default, and cau
 
 
 
-## Module 2.3
+## Module 2.3 - Javascript & DevTools 
 
 ![Element tool](images/02/02-22-elementtool.png)
 Figure 2.22 Use the Element tool to select and inspect elements on the page.
@@ -248,3 +247,4 @@ Figure 2.30 This outcome https://criticalwebdesign.github.io/book/02-view-source
 ## Bibliography
 
 - [Eye Tracking 2021 – You Look Where They Look!](https://www.objectiveexperience.com/eye-tracking-ux-research/)
+- https://monoskop.org/images/c/c9/Brand_Stewart_ed_Whole_Earth_Software_Catalog.pdf

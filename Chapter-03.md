@@ -253,15 +253,15 @@ targetElement.addEventListener("mouseover", function(){
 );
 ```
 
-![xxxxx](images/03/03-30-js-eventlistener-anatomy.png)
+![eventlistener](images/03/03-30-js-eventlistener-anatomy.png)
 Figure 3.30 This code shows how to add a click event listener in Javascript. Line 1 creates a new variable to store a reference to the target element. Line 3 attaches an event listener to the target element, designating "mouseover" as the name of the event to listen for. Line 4 is the event handler function that wraps code to run when the event occurs. Note that sometimes the format may be different, since Javascript doesn’t care about whitespace as long as the syntax is correct.
 ALT: A screenshot of the basic anatomy of an event listener.
 
 
-![xxxxx](images/03/03-30-js-eventlistener-mouseout.png)
+![eventlistener mouseout](images/03/03-30-js-eventlistener-mouseout.png)
 Variation with mouseout
 
-![xxxxx](images/03/03-30-js-eventlistener-mouseover.png)
+![eventlistener mouseover](images/03/03-30-js-eventlistener-mouseover.png)
 Variation with mouseover
 
 ![xxxxx](images/03/ch3-unbrand-comp-ikea.png)
