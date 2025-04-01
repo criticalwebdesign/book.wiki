@@ -265,11 +265,11 @@ Variation with mouseout
 Variation with mouseover
 
 ![xxxxx](images/03/ch3-unbrand-comp-ikea.png)
-Figure 3.31 This outcome https://bit.ly/cwd-ikea-time uses the CSS :hover pseudoclass to swap the image of the allen wrench with a graphic of an alarm clock. The TIME wordmark is an unbrand of the IKEA logo. 
+Figure 3.31 This outcome https://criticalwebdesign.github.io/book/03-critical-design/examples/ikea-time/module3.3-finish.html uses the CSS :hover pseudoclass to swap the image of the allen wrench with a graphic of an alarm clock. The TIME wordmark is an unbrand of the IKEA logo. 
 
 
 ![xxxxx](images/03/ch3-unbrand-comp-adobe.png)
-Figure 3.32 This outcome https://bit.ly/cwd-adobe-monopoly uses Javascript to replace the Adobe logo with an unbranded version. The long list below details all the companies they have purchased since 1990.
+Figure 3.32 This outcome https://criticalwebdesign.github.io/book/03-critical-design/examples/adobe-monopoly/ uses Javascript to replace the Adobe logo with an unbranded version. The long list below details all the companies they have purchased since 1990.
 
 
 

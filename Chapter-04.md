@@ -221,10 +221,12 @@ ALT: An image showing the headings in the Bootstrap framework.
 
 ## Module 4.3 - The Bootstrap Grid System
 
+Bootstrap demo https://codepen.io/owenmundy/pen/oNLZpWM
+
 
 ![xxxxx](images/04/04-27-coolors-export-comp.png)
-Figure 4.27 Coolers.co export options and CSS formats.
-ALT: Coolers.co export options and CSS formats
+Figure 4.27 [Coolors.co](https://coolors.co/) export options and CSS formats.
+ALT: Coolors.co export options and CSS formats
 
 
 ![xxxxx](images/04/04-28-bootstrap-containers-w-text.png)
@@ -261,7 +263,7 @@ ALT A screenshot showing before and after adding spacing above the heading
 
 
 ![xxxxx](images/04/04-35-final-exercise-mobile-comps-new.jpg)
-Figure 4.35 Our final composition for multiple breakpoints seen in the browser with DevTools. The Toggle Device Toolbar (see the cursor in the upper right corner of the top image) enables you to view your work across multiple devices in the Chrome browser.
+Figure 4.35 Our final composition https://criticalwebdesign.github.io/book/04-on-the-grid/examples/the-new-york-felines/module4.3-finish.html for multiple breakpoints seen in the browser with DevTools. The Toggle Device Toolbar (see the cursor in the upper right corner of the top image) enables you to view your work across multiple devices in the Chrome browser.
 
 
 
