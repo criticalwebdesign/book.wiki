@@ -154,6 +154,39 @@ Figure 4.20 Use the Text tool and replace images with a genre of your choice. Re
 ALT: A screenshot of our New York Felines redesign.
 
 
+
+
+
+
+## Module 4.2 - Integrating Bootstrap
+
+
+
+
+
+
+
+### The D.R.Y. Principle
+
+One reason responsive CSS frameworks like Bootstrap are so widely used is that they help you adhere to a software principle called **DRY**. DRY, or “don't repeat yourself,” is aimed at reducing repetition to make writing and managing code easier. You have already been practicing DRY in this book:
+- **More efficient coding** - Writing the same code over and over requires time and energy to keep consistent with previous code. You used CSS to define classes that can be reused across your site. For example, defining a typeface once for the whole site inside an html rule ensures you only need to write it once.
+- **Easier maintenance** - While it makes perfect sense to copy code you've written from a previous project (e.g. to make a website responsive), what if you find a bug? Now you have to stop working on the current task to find and fix the issue in every project that uses that code. This is where Bootstrap helps, providing access to a huge amount of thoroughly-tested boilerplate code with standard features needed for every new site.
+- **Avoiding errors** - Think of a program that changes a color on the page depending on user interaction. However, instead of adhering to DRY, the program updates the color from several different locations. This makes it difficult to find where the error originated. Writing code once will ensure a program does not conflict or cause unexpected behavior.
+In short, when you write DRY code you will be more efficient and encounter fewer errors!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ![xxxxx](images/04/04-21-bootstrapRoot.png)
 Figure 4.21 Use DevTools to inspect the CSS breakpoint and color classes that Bootstrap adds to the root element
 ALT: Using the styles tab in DevTools to inspect the CSS classes that Bootstrap adds
@@ -181,6 +214,12 @@ ALT: A screenshot of DevTools with custom properties in place.
 ![xxxxx](images/04/04-26-bootstrap-headings.png)
 Figure 4.26 The headings in the Bootstrap framework scale at consistent values.
 ALT: An image showing the headings in the Bootstrap framework. 
+
+
+
+
+
+## Module 4.3 - The Bootstrap Grid System
 
 
 ![xxxxx](images/04/04-27-coolors-export-comp.png)
@@ -224,60 +263,6 @@ ALT A screenshot showing before and after adding spacing above the heading
 ![xxxxx](images/04/04-35-final-exercise-mobile-comps-new.jpg)
 Figure 4.35 Our final composition for multiple breakpoints seen in the browser with DevTools. The Toggle Device Toolbar (see the cursor in the upper right corner of the top image) enables you to view your work across multiple devices in the Chrome browser.
 
-![xxxxx](images/04/)
-
-
-![xxxxx](images/04/)
-
-
-![xxxxx](images/04/)
-
-
-
-
-
-
-
-## Module 4.2
-
-
-### The D.R.Y. Principle
-
-One reason responsive CSS frameworks like Bootstrap are so widely used is that they help you adhere to a software principle called **DRY**. DRY, or “don't repeat yourself,” is aimed at reducing repetition to make writing and managing code easier. You have already been practicing DRY in this book:
-- **More efficient coding** - Writing the same code over and over requires time and energy to keep consistent with previous code. You used CSS to define classes that can be reused across your site. For example, defining a typeface once for the whole site inside an html rule ensures you only need to write it once.
-- **Easier maintenance** - While it makes perfect sense to copy code you've written from a previous project (e.g. to make a website responsive), what if you find a bug? Now you have to stop working on the current task to find and fix the issue in every project that uses that code. This is where Bootstrap helps, providing access to a huge amount of thoroughly-tested boilerplate code with standard features needed for every new site.
-- **Avoiding errors** - Think of a program that changes a color on the page depending on user interaction. However, instead of adhering to DRY, the program updates the color from several different locations. This makes it difficult to find where the error originated. Writing code once will ensure a program does not conflict or cause unexpected behavior.
-In short, when you write DRY code you will be more efficient and encounter fewer errors!
-
-
-
-
-## Module 4.3
-
-
-<table>
-<tr>
-<td valign="top"><a href="images/04"><img src="images/04" alt="ALT"></a><br>
-CAPTION
-</td>
-<td valign="top"><a href="images/04"><img src="images/04" alt="ALT"></a><br>
-CAPTION
-</td>
-</tr>
-</table>
-
-
-
-<table>
-<tr>
-<td valign="top"><a href="images/04"><img src="images/04" alt="ALT"></a><br>
-CAPTION
-</td>
-<td valign="top"><a href="images/04"><img src="images/04" alt="ALT"></a><br>
-CAPTION
-</td>
-</tr>
-</table>
 
 
 
