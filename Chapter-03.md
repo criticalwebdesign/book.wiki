@@ -67,9 +67,6 @@ Figure 3.8 Ben & Jerry's uses several graphics to express their identity includi
 ![Delocator.net logo variations ](images/03/03-09-delocator-logos.png)
 Figure 3.9 Delocator.net logo variations (2005, 2009) include the distressed type reference to Starbucks, and in later versions stars to emphasize wayfinding. https://web.archive.org/web/20050408030457/http://delocator.net/
 
-![xxxxx](images/03/03-10-color-models.png)
-Figure 3.10 Color values expressed in RGB, Hex, and CSS. Each rule in the CSS column will create the same color in the browser.
-
 
 
 
@@ -102,7 +99,7 @@ Figure 3.12 The Figma Shapes menu.
 Figure 3.13 Continue to build a mock-up that loosely shows where elements are placed in the composition. We used the Rectangle tool to draw a placeholder for the image that appears towards the top center of the web page.
 
 
-8. Figma, like other design applications, uses standard key commands for essential operations. Explore the key commands in the menus like undo (Cmd+Z), redo (Cmd+Shift+Z), copy (Cmd+c), and paste (Cmd+v) while experimenting as needed. 
+8. Figma, like other design applications, uses standard key commands for essential operations. Explore the key commands in the menus like undo (Cmd+Z), redo (Cmd+Shift+Z), copy (`Cmd+c`), and paste (`Cmd+v`) while experimenting as needed. 
 9. Notice that you can see the image of your rectangle on the canvas as well as the layer for your new vector shape in the vertical panel on the left side of the screen. As you add more shapes you can organize these layers by dragging them above or below each other in the panel, or select multiple layers by holding the Shift key. Layers can be grouped together by pressing Cmd+G.
 10. Press the “v” key to switch to the Move tool and click once to select your rectangle. In the Design panel (on the right) you can now see the properties of the object you selected. Experiment with this panel by changing the shape’s color, stroke, and other properties. 
 11. Use the Type tool to position type on the page. Pay attention to the weight of the font (Regular, semi-bold, bold, and so on) and color of the typography, but don’t think too much about the typeface yet. For now, select Arial or any sans serif font from the list. You will learn more about typography in the next section of this module. Remember, you are constructing a mock-up and not a final design (Figure 3.14). 
@@ -132,6 +129,45 @@ Figure 3.18 An overview of aspects of a typeface, including the names given to t
 
 ![Design iterations showing Owen's subversion of the Adobe logo](images/03/03-19-logo-variations.png)
 Figure 3.19 Owen tried several sans serif font faces before selecting one for his subversion of the Adobe logo.
+
+
+
+
+
+
+### Color in the Browser
+
+As you can see in the case study, color is an essential part of the brand identity. Color enabled xtine's project to reference the original while adding additional information to transform it into a form of commentary.
+
+A color model explains how colors interact. The colors you see when you print a document or mix paint come from light reflecting off the pigments. As you add more pigments to a material (like paper or canvas) it becomes darker, even muddy. Thus the four primary pigments in CMYK (Cyan Magenta Yellow Black) printer ink is an example of the subtractive color model. 
+
+Alternately, in the additive color model used by computer screens and digital cameras, light is mixed together, rather than pigments, to produce the color humans perceive. Additive color is based on 256 possible values for each channel in the RGB (red, green, and blue) color space. Computers store and use binary data so these values range from 0-255, which can be seen in Table 3.1. Increasing the values in each channel results in colors that appear lighter. For example, when all three are set to the maximum amount of light (255, 255, 255), the result is white, while 0, 0, 0 is black. 
+
+The hexadecimal number system is another popular way to denote colors in CSS. Each character in the hexadecimal system uses 16 possible values, from 0-9, followed by alphabetic characters A-F. With hexadecimal color, characters 1-2 represent red, 3-4 are green, and 5-6 are blue. 
+
+![Color values](images/03/03-10-color-models.png)
+Color values expressed in RGB, Hex, and CSS. Each rule in the CSS column will create the same color in the browser.
+
+The colors discussed so far are all opaque. To control transparency of your color you can add a fourth alpha channel to the RGB colors. To do this in CSS use either the rgba() function (the fourth channel is a value from 0-1) or the HEXA notation which adds a 7th and 8th character to your hexadecimal color values.
+
+```css
+.red50pct { color: rgba(255, 0, 0, 0.5); }
+.red50pct { color: #ff000080; }
+```
+
+There are many websites where you can see the relationship between these, including color palette generators like https://rgbacolorpicker.com
+
+
+
+
+
+### Exercise 3.1.4 Choose a Matching Typeface
+
+With typeface fundamentals in mind, select a typeface that matches the IKEA identity and incorporate it into your design.
+
+1. If your logo includes letters, upload it to What the Font https://www.myfonts.com/pages/whatthefont to discover similar typefaces. You do not have to purchase a typeface. Instead, you can just use the tool to observe the results, leading you to find a typeface appropriate for your project. 
+1. Google Fonts https://fonts.google.com hosts a series of typefaces made for display on the web. Browse by categories, filter for serif or sans-serif fonts, and preview the font in whatever text you type into the box. Once you find a matching font, click to see its specimen page. Beneath the preview area, select the font by pressing the Select button (the plus) on the right side of the preview. The Selected family menu appears on the right side of the browser. If it doesn't appear then click on the icon on the top right of the window. You should select several fonts and display them together so you can make a visual comparison as Owen did in his Monopoly project (Figure 3.19). 
+1. Sometimes you can find information about an organization's font using a Web search. Search Google for "IKEA logo font". Often organizations will start with a particular font and modify it to make it hard to copy or better match their identity. Identities also evolve, as you will find with IKEA. The font we chose (and you will download and use in Exercise 3.3.1) was Futura Press. You will also find IKEA Logo Font on dafont.com, which would be viable.  
 
 
 
