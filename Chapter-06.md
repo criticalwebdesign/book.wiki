@@ -10,7 +10,8 @@ Chapter 6 takes the reader “off the grid,” introducing them to historical ex
 
 
 
-![xxxxx](images/06/06-01-netartdiagram.gif)
+![xxxxx](images/06/06-01-netartdiagram.gif) 
+
 Figure 6.1 MTAA, Simple Net Art Diagram, 1997. This punchy illustration alludes to the reconstitution of meaning that happens in the communication system between the artist (that is, the art work) and viewer. CC BY MTAA
 
 ![xxxxx](images/06/06-02-lowres.png)
