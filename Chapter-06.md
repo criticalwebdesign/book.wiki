@@ -61,9 +61,9 @@ Figure 6.9 Kate Compton, Tracery user interface (editor) used to build most of t
 
 
 
-## Module 6.1
+## Module 6.1 Brainstorming and Experimentation
 
-## Module 6.2
+## Module 6.2 CSS Grid, Transform, and Animation
 
 
 
@@ -202,7 +202,7 @@ CAPTION
 
 
 
-## Module 6.3
+## Module 6.3 Javascript Functions, Arrays, & Loops
 
 
 

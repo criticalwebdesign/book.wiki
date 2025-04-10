@@ -11,20 +11,13 @@ Chapter 11 is the coda to this text. We offer readers places where they might ex
 
 
 
-## Module 11.1
-
-## Module 11.2
-
-## Module 11.3
+## Module 11.1 Continue Learning and Sharing
 
 
 
 
 
-
-
-
-## Keep Playing
+### Keep Playing
 
 The following playgrounds and coding communities are terrific places to continue to play and experiment. While we are light-heartedly referring to this as an “exercise” we do not have distinct directions. Simply follow the URL and explore!
 
@@ -39,7 +32,7 @@ The following playgrounds and coding communities are terrific places to continue
 
 
 
-## Keep Looking
+### Keep Looking
 
 A healthy part of any creative practice is to be aware of what else is going on. Whether you are finding work online or offline at museums, exhibitions, festivals, there are many places to find inspiring and thought-provoking works. 
 
@@ -57,7 +50,7 @@ A healthy part of any creative practice is to be aware of what else is going on.
 
 
 
-## Stay Connected
+### Stay Connected
 
 The following organizations have a legacy of bringing new digital and interactive works to viewers spanning net.art, speculative design, interactive stories, and other new media works. 
 
@@ -75,7 +68,7 @@ The following organizations have a legacy of bringing new digital and interactiv
 
 
 
-## Explore Journals
+### Explore Journals
 
 - The New River, https://thenewriver.us is a journal promoting digital art and writing
 - Media-N, https://iopn.library.illinois.edu/journals/median is the peer-reviewed, open-access journal of the College Art Association’s New Media Caucus
@@ -87,9 +80,10 @@ The following organizations have a legacy of bringing new digital and interactiv
 
 
 
+## Module 11.2 Professional Practices
 
 
-## Servers and Hosting
+### Servers and Hosting
 
 Glitch is unique, but there are other full-stack platforms with a free tier to know about.
 
@@ -100,13 +94,22 @@ Glitch is unique, but there are other full-stack platforms with a free tier to k
 - https://netlify.com
 
 
-
-## Professional Practices
+### Professional Practices
 
 ![fastgoodcheap](images/11/11-fastgoodcheap.png)
 
 - The website fastgood.cheap only allows the user to select two of the three options at a time. This commentary on design suggests a more respectful consideration for how clients engage with the design industry. Alas, it’s not possible to deliver on all three objectives.
 - http://www.shouldiworkforfree.com offers a fun but honest take on how you may consider business opportunities.
 - AIGA's resources https://www.aiga.org/resources/business-freelance-resources
+
+
+
+
+
+
+## Module 11.3 How to Be Brave
+
+> Just be brave and make the work. Don’t worry about gate-keepers giving you permission or validating your ideas.
+
 
 

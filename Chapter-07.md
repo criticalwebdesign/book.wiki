@@ -11,19 +11,19 @@ In Chapter 7 we turn to accessibility and inclusion as goals of ethical design. 
 
 
 
-![xxxxx](images/07)
+![xxxxx](images/07/07-01-ethical-hierarchy-of-needs.png)
 Figure 7.1 Our interpretation of the “Ethical Hierarchy of Needs” (CC BY 4.0) from the Ethical Design Manifesto, created by Aral Balkan and Laura Kalbag https://ind.ie/ethical-design/ 
 ALT: Diagram showing the “Ethical Hierarchy of Needs”
 
 
 
-![xxxxx](images/07)
+![xxxxx](images/07/07-02-design-patterns-navigation.png)
 Figure 7.2 A selection of common design patterns for website navigation presented across these four sketches (in color) includes (clockwise from top left) the “main menu,” “breadcrumb,” “pagination,” and “fat footer.”
 ALT Diagram showing common design patterns for navigation
 
 
 
-![xxxxx](images/07)
+![xxxxx](images/07/07-03-dark-pattern-thredup.png)
 Figure 7.3 Deceptive patterns can be found on many shopping websites that pressure users to complete purchases by informing them that items are in high demand (Fake Social Proof) and/or will likely sell out soon (Fake Scarcity). 
 
 
@@ -31,70 +31,143 @@ Figure 7.3 Deceptive patterns can be found on many shopping websites that pressu
 
 
 
-## Module 7.1
+## Module 7.1 Accessibility
 
 
 
-![xxxxx](images/07)
-Figure 7.5 This screenshot of WAVE’s summary from October 2023 shows errors and alerts drawing attention to elements one could adjust to achieve greater accessibility. 
-ALT A screenshot of WAVE in action, providing a summary for the AIGA Our Story page.
-
-
-
-![xxxxx](images/07)
-
-
-
-
-
-## Module 7.2
-
-## Module 7.3
-
-
-
-
-![xxxxx](images/07)
-
-
-
-![xxxxx](images/07)
-
-
-
-![xxxxx](images/07)
-
-
-
-![xxxxx](images/07)
-
-
-
-![xxxxx](images/07)
-
-
-
-![xxxxx](images/07)
-
-
-
-![xxxxx](images/07)
-
-
-
-![xxxxx](images/07)
-
-
-
-
-
-## Accessibility Testing Tools
+### Accessibility Testing Tools
 
 A list of accessibility testing tools that we found to be helpful and intuitive:
 
 - WAVE https://wave.webaim.org/ 
 - ANDI https://www.ssa.gov/accessibility/andi/ 
 - LERA https://advancedbytez.com/lera/ 
+
+
+
+![xxxxx](images/07/07-05-WAVE-viewFromHere.png)
+Figure 7.5 This screenshot of WAVE’s summary from October 2023 shows errors and alerts drawing attention to elements one could adjust to achieve greater accessibility. 
+ALT A screenshot of WAVE in action, providing a summary for the AIGA Our Story page.
+
+
+
+![xxxxx](images/07/07-06-WAVE-errors.png)
+Figure 7.6 There are 9 errors found, including missing alternative text, which we can confirm in the code drawer at the bottom.
+ALT: A screenshot of WAVE focusing on missing alternative text.
+
+
+![xxxxx](images/07/07-07-WAVE-skippedHeading.png)
+Figure 7.7 The “Skipped heading level” alert shows where the code presents heading levels seemingly out of order. 
+ALT A screenshot of the WAVE tool displaying a skipped heading level alert.
+
+
+
+![xxxxx](images/07/07-08-color-vision-test.png)
+Figure 7.8 Results from using the Emulate vision deficiencies option in DevTools. The original Ishihara test image is on the left, followed by the Protanopia and then Deuteranopia (red-green) emulation.
+ALT: In red-green color blindness the users cannot distinguish the green dots in the center of the circle that make a "74".
+
+
+
+
+## Module 7.2 Design Patterns & Prototypes
+
+![xxxxx](images/07/07-09-proportions.png)
+Figure 7.9 Potential methods for representing proportionality of a value, including (from top) horizontal stacked bar charts, proportional area charts, and icon array charts.
+
+
+
+
+
+![xxxxx](images/07/07-10-wireframe.png)
+Figure 7.10 A design showing 50.8% of users affected by accessibility issues. 
+ALT Design wireframe with portraits contained in circles using contrast in opacity to visualize data.  
+
+
+
+![xxxxx](images/07/07-11-card-layout-iterations.png)
+Figure 7.11 Variations of layouts showing the card pattern used to combine the percentage and text blurb into an interactive menu. 
+ALT Design iterations made in Figma.
+
+
+
+![xxxxx](images/07/07-12-finalLayout.png)
+Figure 7.12 This final design departs from the card to use a progressive disclosure pattern. As users hover over the number values text is revealed underneath to describe the statistic.
+
+
+![xxxxx](images/07/07-13-header.png)
+Figure 7.13 The title, menu with percentage values, and text blurb.
+ALT The header area includes text and a series of navigation buttons with percentage values.
+
+
+
+![xxxxx](images/07/07-14-nav-setActive.png)
+Figure 7.14 The navigation menu now shows which menu option is currently active.
+ALT Screenshot of the navigation with a menu option selected.
+
+
+
+![xxxxx](images/07/07-15-testingInConsole.png)
+Figure 7.15 Using numbers to test the for loop.
+ALT Screenshot of the web page and DevTools console.
+
+
+
+
+![xxxxx](images/07/07-16-control-flow-if-ifelse-else-statement.png)
+Figure 7.16 This diagram demonstrates the normal flow of javascript code, as well as different scenarios using if statements. 
+ALT: A diagram showing the flow of if statements 
+
+
+
+![xxxxx](images/07/07-17-control-flow-if-statement-code.png)
+Figure 7.17 The anatomy of an if statement. 
+ALT: A diagram showing the syntax for an if statement in Javascript
+
+
+![xxxxx](images/07/07-18-testingRandomization.png)
+Figure 7.18 The Console shows the 36 randomized integers selected for the user array, between the numbers 0 and 115.
+ALT Screenshot of the web page and Console while testing randomization.
+
+
+![xxxxx](images/07/07-19-navigationWorks.png)
+Figure 7.19 The working example after the above changes.
+ALT: Screenshot of the page in development with a functioning navigation bar.
+
+
+
+
+## Module 7.3 Implementing Accessible Design
+
+
+
+
+
+
+
+![xxxxx](images/07/07-20-wave-summary.png)
+7.20 The WAVE tool summary shows errors, alerts, structural elements, and more. 
+ALT Screenshot of the WAVE tool summary for our current page design. 
+
+
+![xxxxx](images/07/07-21-waveErrors.png)
+Figure 7.2 The 36 errors are all cases of missing alternative text for the portrait images.
+ALT Screenshot of the WAVE errors.
+
+
+
+![xxxxx](images/07/07-22-waveSuccess.png)
+Figure 7.22 Results of a retest of our page after edits to correct accessibility errors and alerts.
+ALT A screenshot of the WAVE accessibility report
+
+
+
+![xxxxx](images/07/07-23-userCount-viewport.png)
+Figure 7.23 Before and after adding the code to update the number of users based on the viewport size.
+
+![xxxxx](images/07/07-24-finalDesign.png)
+Figure 7.24 The final design follows accessibility guidelines.
+ALT: Screenshot of the final project file in the browser.
+
 
 
 ## Related

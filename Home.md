@@ -5,7 +5,7 @@
 <!-- https://bit.ly/cwd-wiki-09#data-privacy -->
 
 
-![img](images/figma-thumbnail.png)
+<img src="images/figma-thumbnail.png" width="400">
 
 
 A collection of related content, references, and inspiration to accompany the book. 

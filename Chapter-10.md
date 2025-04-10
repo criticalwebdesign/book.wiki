@@ -25,34 +25,13 @@ Chapter 10 discusses the power designers have to evoke participation and collect
 
 
 
+Other groups who encourage technology companies to consider the public good over profit:
 
-## Organizations
-
-Groups who encourage technology companies to consider the public good over profit:
-
-<!-- - https://tacticaltech.org
-- https://themarkup.org
 - https://www.humanetech.com
-- https://www.gamesforchange.org
-- https://tosdr.org -->
 - https://accountabletech.org
 - https://cltc.berkeley.edu/
 - https://cyber.harvard.edu/
 - https://lowtechmagazine.com/
-
-
-<!-- ## Online Participation
-
-Examples that involve crowdsourced information, user contributions, or other shared experiences.
-
-
-- https://tosdr.org/
-- https://en.greatfire.org/analyzer
-- https://thenicestplace.net/
-- Miranda July [Somebody](https://somebodyapp.com/)
-- Pip Shea [Any Cast](https://dev.themaninblue.com/anycast/)
-- Alex Fuller [On a Mountain Top](http://www.onamountaintop.com)
-- Jonathan Harris and Sep Kamvar http://wefeelfine.org/ -->
 
 
 
@@ -64,7 +43,7 @@ Examples that involve crowdsourced information, user contributions, or other sha
 ![xxxxx](images/10/10-02-Greatfire-Analyzer.png)
 Figure 10.2 The https://en.greatfire.org/analyzer shows which domains and keywords are blocked from within the "Great Firewall of China." Enter a website address and watch as the site attempts to access it from servers located within the People's Republic of China, to display a real-time report on the country's elaborate censorship network. The latest statistics about the number of blocked services (17,489 domains!) are saved to their database and displayed on the front page for the world to see. 
 
-
+Examples that involve crowdsourced information, user contributions, or other shared experiences.
 
 - GreatFire.org is a site that brings “transparency to the Great Firewall of China.” Their GreatFire Analyzer tool https://en.greatfire.org/analyzer makes visible and provides crowdsourced reports on the Network-making Power (Castells) enacted by the Chinese government in the form of censorship, domain blocking, and deep packet inspection (Figure 10.2). 
 - Brooke Singer and her team created https://www.toxicsites.us to collect and reconfigure publicly-available data into a more usable interface "to engage people in public information and encourage participation". 
@@ -73,11 +52,20 @@ Figure 10.2 The https://en.greatfire.org/analyzer shows which domains and keywor
 
 
 
+
+
+
+
+
 ### Shared Experiences
 
 - Projects like Pip Shea's [Any Cast](https://dev.themaninblue.com/anycast/) transform a mundane activity (like agreeing to Terms of Use for free wifi) into a collectively-generated stream of thoughts to create a whole truly greater than the sum of its parts. A similar project (without wifi, but still online today) is Alex Fuller's http://www.onamountaintop.com which equally allows anyone to share a simple message outside of their bubble and without signing away one's privacy. 
 - Dries Depoorter offers another humorous take on shared experience with Die With Me, a networked chat app that connects people around the world who have less than 5% battery left on their phones. 
 Speedshow.net was created by Aram Bartoll as a reusable model to transform Internet cafés into one-night internet art exhibitions that others can extend or expand at any location.
+
+
+
+
 
 
 ### Participatory Service
@@ -111,7 +99,7 @@ Figure 10.7 Jonathan Harris and Sep Kamvar, We Feel Fine, “Emotional Graph,”
 
 
 
-## Module 10.1
+## Module 10.1 Planning and Design
 
 
 
@@ -172,9 +160,13 @@ Figure 10.14 A few of the mockups for Big Feelings. As you can see, an iterative
 
 
 
+### Map Resources
 
+- https://leafletjs.com/
+- https://geojson.io
+- https://jsonlint.com/
 
-## Map Tileset Providers
+### Map Tileset Providers
 
 - https://omundy.github.io/free-tiles/
 - http://mc.bbbike.org/mc/
@@ -183,14 +175,6 @@ Figure 10.14 A few of the mockups for Big Feelings. As you can see, an iterative
 - https://maps.stamen.com/
 - https://www.thunderforest.com/maps/
 - https://www.mapbox.com/gallery
-
-## Map Resources
-
-- https://leafletjs.com/
-- https://geojson.io
-- https://jsonlint.com/
-
-
 
 
 
