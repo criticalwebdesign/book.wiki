@@ -22,7 +22,7 @@ A collection of related content, references, and inspiration to accompany the bo
 
 ## Chapters
 
-- [Chapter 00 - Introduction](Chapter-00)
+- [Chapter 00 Introduction](Chapter-00)
 - [Chapter 01 - Networks](Chapter-01)
 - [Chapter 02 - View Source](Chapter-02)
 - [Chapter 03 - Critical Design](Chapter-03)
@@ -32,7 +32,7 @@ A collection of related content, references, and inspiration to accompany the bo
 - [Chapter 07 - Ethical Design](Chapter-07)
 - [Chapter 08 - Generative Design](Chapter-08)
 - [Chapter 09 - Data Tracking](Chapter-09)
-- [Chapter 10 - Design & Power](Chapter-10)
+- [Chapter 10 Design & Power](Chapter-10)
 - [Chapter 11 - Distribution](Chapter-11)
 
 

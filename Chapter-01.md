@@ -516,11 +516,37 @@ Since you created this project on your computer's hard drive, it only exists “
 
 
 
+### Preview changes in Codespaces
+
+Github Codespaces, like https://github.dev or https://vscode.dev/ lets you edit your project in a web browser. But Codespaces lets you see changes immediately thanks to a virtual host it runs in the background. 
+
+1. Go to https://github.com/codespaces
+2. Click **New codespace**
+3. On the page that opens, **Select a Repository** from the dropdown. 
+4. Leave **Branch**, **Region**, and **Machine type** and click **Create codespace**
+5. A new window will open with a VS Code-like editor. It looks like github.dev but thanks to a virtual machine running in the background you can install extensions and preview your work.
+6. Select the Extension button (on the left) and search for Live Server. We installed [this one](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) with 60 million installs
+7. Click **Install** and **Trust Publisher**
+8. Back on the Explorer tab, right click on a file you want to preview and choose **Open with Live Server** to open a preview page in a new tab.
+
+
+> Verified [students](https://docs.github.com/en/education/manage-coursework-with-github-classroom/integrate-github-classroom-with-an-ide/using-github-codespaces-with-github-classroom) get free use of GitHub Codespaces, up to 180 core hours per month. 
+
+> Note: It is also possible [to run an HTTP server](https://stackoverflow.com/a/75497415/441878) with Codespaces. 
 
 
 
 
-## Footnotes
+
+
+
+
+
+
+
+
+
+## Glitch.com
 
 
 
@@ -620,32 +646,6 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
 
 
 <!-- </details> -->
-
-
-
-
-## Preview your changes with Github Codespaces
-
-Github Codespaces, like https://github.dev or https://vscode.dev/ lets you edit your project in a web browser. But Codespaces lets you see changes immediately thanks to a virtual host it runs in the background. 
-
-1. Go to https://github.com/codespaces
-2. Click **New codespace**
-3. On the page that opens, **Select a Repository** from the dropdown. 
-4. Leave **Branch**, **Region**, and **Machine type** and click **Create codespace**
-5. A new window will open with a VS Code-like editor. It looks like github.dev but thanks to a virtual machine running in the background you can install extensions and preview your work.
-6. Select the Extension button (on the left) and search for Live Server. We installed [this one](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) with 60 million installs
-7. Click **Install** and **Trust Publisher**
-8. Back on the Explorer tab, right click on a file you want to preview and choose **Open with Live Server** to open a preview page in a new tab.
-
-
-> Verified [students](https://docs.github.com/en/education/manage-coursework-with-github-classroom/integrate-github-classroom-with-an-ide/using-github-codespaces-with-github-classroom) get free use of GitHub Codespaces, up to 180 core hours per month. 
-
-> Note: It is also possible [to run an HTTP server](https://stackoverflow.com/a/75497415/441878) with Codespaces. 
-
-
-
-
-
 
 
 

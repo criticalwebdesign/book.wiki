@@ -1,5 +1,5 @@
 
-Links, references, and footnotes from Chapter 0 - Introduction
+Links, references, and footnotes from Chapter 0 Introduction
 
 
 
@@ -13,6 +13,13 @@ ALT: A screenshot of clickclickclick.click
 
 
 
+## Module 0.1 How This Book Is Organized
+
+1. Context
+1. Modules
+1. Active Learning
+1. Teaching Guide
+1. Chapter Summaries (see individual chapters)
 
 
 ## Module 0.2 Technical Requirements

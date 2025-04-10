@@ -1,5 +1,5 @@
 
-Links, references, and footnotes from Chapter 10 - Design & Power
+Links, references, and footnotes from Chapter 10 Design & Power
 
 
 

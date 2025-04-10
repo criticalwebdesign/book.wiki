@@ -9,7 +9,43 @@ In Chapter 7 we turn to accessibility and inclusion as goals of ethical design. 
 
 
 
+
+
+![xxxxx](images/07)
+Figure 7.1 Our interpretation of the “Ethical Hierarchy of Needs” (CC BY 4.0) from the Ethical Design Manifesto, created by Aral Balkan and Laura Kalbag https://ind.ie/ethical-design/ 
+ALT: Diagram showing the “Ethical Hierarchy of Needs”
+
+
+
+![xxxxx](images/07)
+Figure 7.2 A selection of common design patterns for website navigation presented across these four sketches (in color) includes (clockwise from top left) the “main menu,” “breadcrumb,” “pagination,” and “fat footer.”
+ALT Diagram showing common design patterns for navigation
+
+
+
+![xxxxx](images/07)
+Figure 7.3 Deceptive patterns can be found on many shopping websites that pressure users to complete purchases by informing them that items are in high demand (Fake Social Proof) and/or will likely sell out soon (Fake Scarcity). 
+
+
+
+
+
+
 ## Module 7.1
+
+
+
+![xxxxx](images/07)
+Figure 7.5 This screenshot of WAVE’s summary from October 2023 shows errors and alerts drawing attention to elements one could adjust to achieve greater accessibility. 
+ALT A screenshot of WAVE in action, providing a summary for the AIGA Our Story page.
+
+
+
+![xxxxx](images/07)
+
+
+
+
 
 ## Module 7.2
 
@@ -17,6 +53,36 @@ In Chapter 7 we turn to accessibility and inclusion as goals of ethical design. 
 
 
 
+
+![xxxxx](images/07)
+
+
+
+![xxxxx](images/07)
+
+
+
+![xxxxx](images/07)
+
+
+
+![xxxxx](images/07)
+
+
+
+![xxxxx](images/07)
+
+
+
+![xxxxx](images/07)
+
+
+
+![xxxxx](images/07)
+
+
+
+![xxxxx](images/07)
 
 
 
