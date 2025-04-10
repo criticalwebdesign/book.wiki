@@ -5,7 +5,7 @@
 <!-- https://bit.ly/cwd-wiki-09#data-privacy -->
 
 
-![img](images/00/00-02-code-playground.png)
+![img](images/figma-thumbnail.png)
 
 
 A collection of related content, references, and inspiration to accompany the book. 
