@@ -128,6 +128,12 @@ ALT Side-by-side screenshots of the project expressed with two color palettes: b
 ![xxxxx](images/08/08-24-boxes-6-inputs.png)
 Figure 8.24 When you complete the exercises in 8.2 your version of the Generative Arp project will include controls for the number of polygons and their height values.
 
+
+
+
+
+
+
 ## Module 8.3 Survey of Generative Practices 
 
 
@@ -160,7 +166,7 @@ Macromedia’s Flash was a software tool that combined an animation timeline, a 
 
 
 
-## P5 Intro
+### P5 Intro
 
 <!-- Formerly:
 Exercise 8.3.1 Create Generative Arp with p5.js -->
