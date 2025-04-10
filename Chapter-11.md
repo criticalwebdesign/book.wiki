@@ -1,5 +1,5 @@
 
-Links, references, and footnotes from Chapter 11 - Distribution
+Links, references, and footnotes from Chapter 11 Distribution
 
 
 

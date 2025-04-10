@@ -1,5 +1,5 @@
 
-Links, references, and footnotes from Chapter 2 - View Source
+Links, references, and footnotes from Chapter 2 View Source
 
 
 
@@ -51,7 +51,7 @@ Figure 2.5 BIG DATA is a manifesto written and designed by Molleindustria https:
 
 
 
-## Module 2.1 - Design Fundamentals
+## Module 2.1 Design Fundamentals
 
 
 
@@ -103,7 +103,7 @@ Figure 2.13 In the baby product ad at the top, the results of an eye movement te
 
 
 
-## Module 2.2 - HTML & CSS
+## Module 2.2 HTML & CSS
 
 
 ![Diagram showing primary components of a URL (Uniform Resource Locator)](images/02/02-13-URL-anatomy.png)
@@ -168,7 +168,7 @@ Figure 2.21 Elements can be positioned four ways. Static is the default, and cau
 
 
 
-## Module 2.3 - Javascript & DevTools 
+## Module 2.3 Javascript & DevTools 
 
 ![Element tool](images/02/02-22-elementtool.png)
 Figure 2.22 Use the Element tool to select and inspect elements on the page.

@@ -166,7 +166,7 @@ Figure 10.14 A few of the mockups for Big Feelings. As you can see, an iterative
 
 
 
-## Module 10.2 - Interactive Maps
+## Module 10.2 Interactive Maps
 
 
 
@@ -213,7 +213,7 @@ Figure 10.18 The result of exercises in Module 10.2 is a map populated with fake
 
 
 
-## Module 10.3 - Using a Database
+## Module 10.3 Using a Database
 
 - Remix our Big Feelings Starter https://glitch.com/edit/#!/big-feelings-starter project. 
 

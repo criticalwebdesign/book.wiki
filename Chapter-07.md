@@ -1,5 +1,5 @@
 
-Links, references, and footnotes from Chapter 7 - Ethical Design
+Links, references, and footnotes from Chapter 7 Ethical Design
 
 
 

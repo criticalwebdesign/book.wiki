@@ -1,5 +1,5 @@
 
-Links, references, and footnotes from Chapter 6 - Off the Grid
+Links, references, and footnotes from Chapter 6 Off the Grid
 
 
 

@@ -1,5 +1,5 @@
 
-Links, references, and footnotes from Chapter 3 - Critical Design
+Links, references, and footnotes from Chapter 3 Critical Design
 
 
 ## Context - Critical Design
@@ -55,7 +55,7 @@ Figure 3.6 Two still images from Paula Scher’s 2008 talk, “Great Design is S
 
 
 
-## Module 3.1 - Design with Figma
+## Module 3.1 Design with Figma
 
 ![A t-shirt with the word “branding” in HTML close tag syntax next to a dark canvas-style shoe with a white circle where the brand’s logo would typically appear.](images/03/03-07-branding.jpg)
 Figure 3.7 Examples of un-branding from Adbusters include Owen’s t-shirt (left) and one of xtine’s Blackspot Unswoosher shoes (right).
@@ -172,7 +172,7 @@ With typeface fundamentals in mind, select a typeface that matches the IKEA iden
 
 
 
-## Module 3.2 - File Paths, Images, & Pseudo-classes
+## Module 3.2 File Paths, Images, & Pseudo-classes
 
 
 
@@ -224,7 +224,7 @@ ALT The Figma crop interface.
 
 
 
-## Module 3.3 - Web Fonts & Javascript Events
+## Module 3.3 Web Fonts & Javascript Events
 
 
 ### Exercise 3.3.1 Use @font-face to Add Custom Fonts

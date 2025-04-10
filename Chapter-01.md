@@ -1,4 +1,4 @@
-Links, references, and footnotes from Chapter 1 - Networks
+Links, references, and footnotes from Chapter 1 Networks
 
 
 
@@ -40,7 +40,7 @@ XML (eXtensible Markup Language) is a customizable markup language. It contains 
 
 
 
-## Module 1.1 - Introducing HTML 
+## Module 1.1 Introducing HTML 
 
 ### Markdown example
 
@@ -154,7 +154,7 @@ Figure 1.16 An anchor tag with an href attribute. The attribute value can be wra
 
 
 
-## Module 1.2 - Version Control
+## Module 1.2 Version Control
 
 
 
@@ -431,7 +431,7 @@ While all Git tasks can be performed on the command line (see the tutorial in th
 
 
 
-## Module 1.3 - Github
+## Module 1.3 Github
 
 
 ### Install Github Desktop

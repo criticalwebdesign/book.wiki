@@ -1,4 +1,4 @@
-Links, references, and footnotes from Chapter 8 - Generative Design
+Links, references, and footnotes from Chapter 8 Generative Design
 
 ## Context - Generative Design
 
