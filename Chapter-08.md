@@ -11,7 +11,7 @@ Untitled (Collage with Squares Arranged according to the Law of Chance) on the M
 
 
 ![xxxxx](images/08/08-01-arp-controls.png)
-Figure 8.1 A screenshot from our Generative Arp criticalwebdesign.github.io#8-2-live
+Figure 8.1 A screenshot from our Generative Arp https://criticalwebdesign.github.io#8-2-live
 
 
 
@@ -26,11 +26,11 @@ Figure 8.3 Our version of a diagram showing the flow of the algorithmic project 
 
 
 ![xxxxx](images/08/08-04-Web-Leegte-Superposition-comp.png)
-Figure 8.4 Jan Robert Leegte and Superposition, Web, 2023. Web, https://opensea.io/collection/web-2023, is a generative cross-linked network of 1000 web pages. The entire network of pages can be explored using the links on any page as a starting point. In addition to each unique generated composition, including its color palette, interface, and even favicon, each document is “on the chain”, making the code for the generated network accessible from any single blockchain record. 
+Figure 8.4 Jan Robert Leegte and Superposition, Web, 2023. *Web* https://opensea.io/collection/web-2023, is a generative cross-linked network of 1000 web pages. The entire network of pages can be explored using the links on any page as a starting point. In addition to each unique generated composition, including its color palette, interface, and even favicon, each document is “on the chain”, making the code for the generated network accessible from any single blockchain record. 
 ALT Four screenshots of Web by Leegte and Superposition
 
 
-![xxxxx](images/08)
+![xxxxx](images/08/cloudFlare.webp)
 Figure 8.5 To be truly secure, the seed for a PRNG must use entropy, like the half-life of radioactive material, or some other unpredictable source. Cloudflare, a web performance and security company, uses pixel data from photographs of a wall of constantly flowing lava lamps to ensure their encryption algorithms cannot be reverse-engineered. Photo courtesy of Wiki author [HaeB](https://commons.wikimedia.org/wiki/File:Lava_lamp_wall_at_Cloudflare_office_-2.jpg).
 
 
@@ -38,7 +38,8 @@ Figure 8.5 To be truly secure, the seed for a PRNG must use entropy, like the ha
 Figure 8.6 Amy Alexander’s Deep Hysteria (2023) reveals gender bias in artificial intelligence by laying bare how AI describes, and therefore understands or “sees,” a series of neutral facial expressions. Alexander writes that the series “repurposes algorithmic bias in the service of unraveling a deep human bias” (https://amy-alexander.com/projects/deep-hysteria/). In conversation with historical renderings of female patients diagnosed with hysteria, Alexander created this AI rendering of “distressed women” using Stable Diffusion to illustrate reflective texts that accompany her project.
 ALT Six portraits of women with distressed and contorted faces expressing the concept of hysteria.
 
-
+![xxxxx](images/08/08-Aaronson-Oracle-comp.png)
+Aaronson Oracle (2019) by Adam Pearce https://roadtolarissa.com/
 
 ![xxxxx](images/08/08-07-caseStudy-mccarthy.jpg)
 Figure 8.7 Lauren Lee McCarthy, Autonomous, 2024. Photography by David Leonard.
@@ -82,7 +83,7 @@ ALT Side-by-side screenshots showing a random number of polygons filled with a v
 
 
 ![xxxxx](images/08/08-13-svg-basic.png)
-Figure 8.13 SVG images are created using XML (eXtensible Markup Language), making their code easy to understand like HTML. 
+Figure 8.13 SVG images https://www.w3schools.com/graphics/svg_intro.asp are created using XML (eXtensible Markup Language), making their code easy to understand like HTML. 
 ALT A cyan triangle, magenta square, and yellow circle next to the letters “svg” in black above a block of code that renders the image.
 
 
@@ -315,7 +316,7 @@ More info
 
 
 
-### Early Generative Art
+### Generative Art and Design
 
 
 ![xxxxx](images/08/08-25-schwartz.png)
@@ -324,9 +325,6 @@ Figure 8.25 Lillian Schwartz & Kenneth Knowlton, Pixillation HD, 1970. In this f
 ![xxxxx](images/08/08-26-nake.png)
 Figure 8.26 Frieder Nake, 13/9/65 Nr. 2 (“Homage to Paul Klee”), 1965.
 
-
-
-### Generative Design
 
 ![xxxxx](images/08/08-27-reas.png)
 Figure 8.27 Casey Reas created 923 EMPTY ROOMS #874 using P5.js, see https://arttab.xyz/?id=114. 
@@ -342,6 +340,9 @@ More inspiring examples of generative art and design
 -   Generative design tutorials and examples https://generativeartistry.com/
 -   Google Experiments https://experiments.withgoogle.com/
 -   https://www.rightclicksave.com/article/an-interview-with-frieder-nake
+
+![xxxxx](images/08/arttab-asendorf-4.png)
+Work by Kim Asendorf https://naz.cx/ available in ArtTab https://arttab.xyz/ a chrome extension that features a vast collection of dynamic artworks https://arttab.xyz/explore
 
 
 
@@ -381,7 +382,29 @@ ALT: Two screenshots of Parrish’s The Nonsense Laboratory displays the Mixer a
 
 
 
+<table>
+<tr>
+<td valign="top"><a href="images/08/08-storyland1.png"><img src="images/08/08-storyland1.png" alt="ALT"></a>
+
+</td>
+<td valign="top"><a href="images/08/08-storyland2.png"><img src="images/08/08-storyland2.png" alt="ALT"></a>
+</td>
+</tr>
+</table>
+A pioneering work demonstrating these connections is Nanette Wylde’s [Storyland](https://collection.eliterature.org/1/works/wylde__storyland.html ). Wylde describes the project as “a randomly created narrative which plays with social stereotypes and elements of popular culture.” This work was developed in 2002, revised for a second version in 2004 with the now outdated application and web format Flash, and recently preserved for viewers with [Ruffle](https://github.com/ruffle-rs/ruffle) (a Flash Player emulator written in Rust) by the Electronic Literature Lab in 2023. It is archived in [Volume 1 of the Electronic Literature Archive](https://collection.eliterature.org/1/index.html).
+
+
+
+
+
+
+
+
 ### Generative Design in Games
+
+
+![xxxxx](images/08/Fractal_weeds.jpg)
+Figure 8.10 An example of procedural generation using the symbols, rules, and recursive nature (fractals) of an L-system to “grow” 3D models of weeds. Image uploaded to Wikipedia by user [Solkoll](https://en.m.wikipedia.org/wiki/File:Fractal_weeds.jpg). 
 
 
 ![xxxxx](images/08/08-29-no-mans-sky.png)
@@ -426,12 +449,5 @@ Figure 8.23 Pixeldudesmaker by 0x72 https://0x72.itch.io/pixeldudesmaker lets yo
 
 
 
-### SVG
 
--   https://www.w3schools.com/colors/default.asp
--   https://www.w3schools.com/graphics/svg_intro.asp
 
-## Resources
-
--   [HTML & CSS](Resources#html-css)
--   [Javascript](Resources#javascript)
