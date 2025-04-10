@@ -5,18 +5,19 @@
 <!-- https://bit.ly/cwd-wiki-09#data-privacy -->
 
 
-![img](assets/img/00-02-code-playground.png)
-
-
-<!-- > Occassionally, we wanted to elaborate on a specific topic in the book or share other examples. The Wiki is where that content landed.  -->
-
-
+![img](images/00/00-02-code-playground.png)
 
 
 A collection of related content, references, and inspiration to accompany the book. 
 
 - ⚠️ Find an issue? [Check the errata](../errata.md)
 - 🙌 Want to share or 💬 ask a question? [Join the discussion](../discussions)
+
+
+<!-- 
+> Occassionally, we wanted to elaborate on a specific topic in the book or share other examples. The Wiki is where that content landed.  
+-->
+
 
 
 
