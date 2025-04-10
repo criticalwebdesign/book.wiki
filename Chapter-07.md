@@ -30,6 +30,10 @@ Figure 7.3 Deceptive patterns can be found on many shopping websites that pressu
 
 
 
+![xxxxx](images/07/07-04-eclipsesoundscapes.png)
+Reginé Gilbert is an Industry Assistant Professor and James Weldon Johnson Professor at NYU in the Integrated Design & Media program of the Tandon School of Engineering. She lives and works in New York City. Reginé is author of Inclusive Design for a Digital World: Designing with Accessibility in Mind. For the last three years my students have been working on a NASA-funded UX/UI project to make soundscapes of the eclipse accessible for blind and low-vision folks. ARISA Labs received the grant to collect sounds from the eclipse for their Citizen Science project, https://eclipsesoundscapes.org. This project uses technology to study how solar eclipses affect life on earth. For instance, we know that before and after a solar eclipse you won’t hear crickets, but during the eclipse you will, because we have heard recordings of the crickets made by citizen scientists (participants with recorders). These recorded sounds are uploaded to the Zooniverse platform and shared through the EclipseSoundscapes web page. https://eclipsesoundscapes.org
+
+
 
 ## 7.1 Accessibility
 

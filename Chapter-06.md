@@ -10,7 +10,7 @@ Chapter 6 takes the reader “off the grid,” introducing them to historical ex
 
 
 
-![xxxxx](images/06/06-01-Simple_Net_Art_Diagram.png)
+![xxxxx](images/06/06-01-netartdiagram.gif)
 Figure 6.1 MTAA, Simple Net Art Diagram, 1997. This punchy illustration alludes to the reconstitution of meaning that happens in the communication system between the artist (that is, the art work) and viewer. CC BY MTAA
 
 ![xxxxx](images/06/06-02-lowres.png)
@@ -54,25 +54,65 @@ Figure 6.9 Kate Compton, Tracery user interface (editor) used to build most of t
 
 
 
-
-
-
-
-
-
-
 ## 6.1 Brainstorming and Experimentation
+
+
+![xxxxx](images/06/06-10-baldwin-iterations.png)
+Figure 6.10 Owen used a quote from the poet and author, James Baldwin, to create four distinct grid layouts. The Figma layout grid is hidden in this figure, but it is clear the columns and rows provide structure to the text.
+
+
+![xxxxx](images/06/06-11-moodboard.png)
+Figure 6.11 This mood board includes a selection of text and image works made by women. While some present easily-found grid structures, all of these works use intentional expressive typographic design or juxtapose text and image to animate their ideas. 
+
+
+
+
+
 
 ## 6.2 CSS Grid, Transform, and Animation
 
 
 
+![xxxxx](images/06/06-12-css-grid-examples.png)
+Figure 6.12 The CSS grid module enables a wide variety of column and row configurations and sizes. 
+
+
+![xxxxx](images/06/06-13-grid-1.png)
+Figure 6.13 The lines of the poem presented in rows and columns thanks to the CSS grid.
+ALT: The lines of the poem presented in rows and columns thanks to the CSS grid.
+
+
+
+![xxxxx](images/06/06-14-grid-2.png)
+Figure 6.14 The background image is centered in the browser. It appears only once, and the text is juxtaposed on top of it as a well-organized series of divs controlled by CSS grid.
+ALT: Screenshot of the web page at the end of Section 6.1.2. The background covers the web page and text sits neatly on top of it. 
+
+
+
+![xxxxx](images/06/06-15-CSS-transformations.png)
+Figure 6.15 The CSS transform property allows for several fundamental geometric transformations. See this Codepen to experiment with these examples https://bit.ly/cwd-codepen-css-transform 
 
 
 
 
 
 
+
+
+
+## 6.3 Javascript Functions, Arrays, & Loops
+
+
+![xxxxx](images/06/06-16-JS-function-anatomy.png)
+Figure 6.16 Use the function keyword to declare a function, one or more parameters to customize its task, and return to send data back to the location where it was called. ​​To use a function, call it with the function's name and two parentheses (). 
+
+![xxxxx](images/06/06-17-for-loop.png)
+Figure 6.17 A loop is a kind of control structure that will repeat until a condition is met.
+ALT: Diagram showing how a loop repeats until a condition is met.
+
+
+![xxxxx](images/06/06-18-js-for-loop-anatomy.png)
+Figure 6.18 A Javascript for loop includes a control variable, loop condition, and iterator. If the condition is true then the code in the statement block will run.
 
 
 
@@ -154,45 +194,6 @@ document.addEventListener("click", function () {
 
 
 
-<table>
-<tr>
-<td valign="top"><a href="images/06"><img src="images/06" alt="ALT"></a><br>
-CAPTION
-</td>
-<td valign="top"><a href="images/06"><img src="images/06" alt="ALT"></a><br>
-CAPTION
-</td>
-</tr>
-</table>
-
-
-
-
-
-
-
-![xxxxx](images/06)
-
-
-![xxxxx](images/06)
-
-
-![xxxxx](images/06)
-
-
-![xxxxx](images/06)
-
-
-![xxxxx](images/06)
-
-
-![xxxxx](images/06)
-
-
-![xxxxx](images/06)
-
-
-![xxxxx](images/06)
 
 
 
@@ -202,13 +203,27 @@ CAPTION
 
 
 
-## 6.3 Javascript Functions, Arrays, & Loops
+
+
+![xxxxx](images/06/06-explodeTheWeb-laTimes.png)
+![xxxxx](images/06/06-19-nyt-explode.png)
+Figure 6.19 The LA Times and The New York Times websites get a redesign with two lines of code in the Console. 
+
+![xxxxx](images/06/ch6-haiku-xtine-1.gif)
+https://criticalwebdesign.github.io/book/06-off-the-grid/examples/module6.3-finish.html 
+
+
+![xxxxx](images/06/ch6-birds-1.gif)
+https://criticalwebdesign.github.io/book/06-off-the-grid/examples/birds.html 
 
 
 
+![xxxxx](images/06/ch6-maintenance-3.gif)
+https://criticalwebdesign.github.io/book/06-off-the-grid/examples/maintenance.html
 
 
-
+![xxxxx](images/06/ch6-baldwin-1.gif)
+https://criticalwebdesign.github.io/book/06-off-the-grid/examples/baldwin.html
 
 
 
