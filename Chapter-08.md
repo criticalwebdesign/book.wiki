@@ -12,15 +12,23 @@ In Chapter 8 we explore generative design, looking at the loop as a computationa
 
 
 
-## Module 8.1
-
-## Module 8.2
-
-## Module 8.3
+## Module 8.1 Generative Arp Visualization
 
 
 
 
+## Module 8.2 SVGs & Color Arrays
+
+## Module 8.3 
+
+
+
+
+
+
+
+
+![xxxxx](images/08)
 
 
 
@@ -117,7 +125,49 @@ Example generative art and design web interfaces
 
 ## P5 Intro
 
-Coming soon...
+<!-- Formerly: 
+Exercise 8.3.1 Create Generative Arp with p5.js -->
+
+In this introduction to p5.js you’ll recreate a basic version of Generative Arp. As with other libraries, you can use p5.js by downloading or hotlinking to the Javascript file on a CDN. To minimize setup, we use the p5.js editor in the browser.
+
+1. Open the p5.js Web Editor https://editor.p5js.org which will show a new file (a “Sketch”) where you can immediately start coding.
+
+> **Author’s Note: P5 Editor** <br>
+> Like other code playgrounds, you can sign up and log into the p5.js editor so that you can save your sketches in a personal library. 
+
+2. p5.js contains two default functions in the main Sketch file. The `setup()` function is called once, when the program starts, to define key properties of the coded environment (like background size and color). The `draw()` function runs directly after, continuously executing the lines of code contained inside its block until the program is stopped. Update your `draw()` function to match ours below and press the play button at the top left corner in the web editor interface. You should see a line that extends diagonally from the top left corner `(0,0)` towards the middle of the canvas `(100,100)` (Figure 8.32).
+
+```p5
+function draw() {
+	background(220);
+	line(0,0,100,100);
+}
+```
+
+
+![xxxxx](images/08)
+
+
+![xxxxx](images/08)
+
+
+![xxxxx](images/08)
+
+
+![xxxxx](images/08)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
