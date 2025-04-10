@@ -4,37 +4,148 @@ Links, references, and footnotes from Chapter 8 - Generative Design
 
 In Chapter 8 we explore generative design, looking at the loop as a computational construct that evades the human condition. That is, the loop allows a viewer a never-ending and no-way-out experience. Works by Amy Alexander, Allison Parrish, and Lauren Lee McCarthy influence exercises in the modules as readers create a playful “Geneartive Arp” website, riffing on a series of paintings by DADA artist Jean Arp.
 
+
+
+![xxxxx](images/08/08-01-jean-arp-moma.png)
+Untitled (Collage with Squares Arranged according to the Law of Chance) on the Museum of Modern Art’s website: https://www.moma.org/collection/works/37013
+
+
+![xxxxx](images/08/08-01-arp-controls.png)
+Figure 8.1 A screenshot from our Generative Arp criticalwebdesign.github.io#8-2-live
+
+
+
+
+
+![xxxxx](images/08/08-02-architecture.jpg)
+Figure 8.2 Heydar Aliyev Centre by Zaha Hadid Architects. The studio for the late architect, Zaha Hadid, incorporates systems to produce outputs that are then filtered and improved by humans. The computer is not the producer of the design, but used to automate and save time in the iterative process. 
+
+
+![xxxxx](images/08/08-03-regenerative-design-diagram.png)
+Figure 8.3 Our version of a diagram showing the flow of the algorithmic project from concept to execution is inspired by Hartmut Bohnacker, Julia Laub, Benedikt Groß, and Claudius Lazzeroni’s 2009 infographic in Generative Gestaltung. Our version places the designer at the center of the process. None of the rules, code, or outputs would be initiated or further extended into action without the human putting the idea into play and making decisions following the iterative process.
+
+
+![xxxxx](images/08/08-04-Web-Leegte-Superposition-comp.png)
+Figure 8.4 Jan Robert Leegte and Superposition, Web, 2023. Web, https://opensea.io/collection/web-2023, is a generative cross-linked network of 1000 web pages. The entire network of pages can be explored using the links on any page as a starting point. In addition to each unique generated composition, including its color palette, interface, and even favicon, each document is “on the chain”, making the code for the generated network accessible from any single blockchain record. 
+ALT Four screenshots of Web by Leegte and Superposition
+
+
+![xxxxx](images/08)
+Figure 8.5 To be truly secure, the seed for a PRNG must use entropy, like the half-life of radioactive material, or some other unpredictable source. Cloudflare, a web performance and security company, uses pixel data from photographs of a wall of constantly flowing lava lamps to ensure their encryption algorithms cannot be reverse-engineered. Photo courtesy of Wiki author [HaeB](https://commons.wikimedia.org/wiki/File:Lava_lamp_wall_at_Cloudflare_office_-2.jpg).
+
+
+![xxxxx](images/08/08-06-alexander.jpg)
+Figure 8.6 Amy Alexander’s Deep Hysteria (2023) reveals gender bias in artificial intelligence by laying bare how AI describes, and therefore understands or “sees,” a series of neutral facial expressions. Alexander writes that the series “repurposes algorithmic bias in the service of unraveling a deep human bias” (https://amy-alexander.com/projects/deep-hysteria/). In conversation with historical renderings of female patients diagnosed with hysteria, Alexander created this AI rendering of “distressed women” using Stable Diffusion to illustrate reflective texts that accompany her project.
+ALT Six portraits of women with distressed and contorted faces expressing the concept of hysteria.
+
+
+
+![xxxxx](images/08/08-07-caseStudy-mccarthy.jpg)
+Figure 8.7 Lauren Lee McCarthy, Autonomous, 2024. Photography by David Leonard.
+
+
+
+
+
 ## Module 8.1 Generative Arp Visualization
+
+
+
+![xxxxx](images/08/08-08-visual-generative-arp-pseudo-code.png)
+Figure 8.8 A visual flowchart showing the flow of the program described by the pseudocode.
+
+
+![xxxxx](images/08/08-09-endlesshorse.png)
+Figure 8.9 endless.horse (2015) by Colleen Josephson and Kyle Miller, created during the Stupid Shit No One Needs & Terrible Ideas Hackathon https://stupidhackathon.com, depicts an ASCII art horse with legs that automatically extend as users scroll. 
+ALT ASCI art fills a browser with a horse with long legs
+
+
+![xxxxx](images/08/08-10-randomOutputs.jpg)
+Figure 8.10 Four examples of outputs producing a random number of divisions that would hold polygons in later exercises.
+ALT 8.10 Four screenshots showing random numbers of boxes.
+
+
+![xxxxx](images/08/08-11-boxes-2-red.png)
+Figure 8.11 Two instances of Generative Arp show a random number of rectangles in red.
+ALT Screenshots demonstrating Generative Arp so far.
+
+
+![xxxxx](images/08/08-12-boxes-3-colors.png)
+Figure 8.12 Two instances of Generative Arp with various colors and rotations.
+ALT Side-by-side screenshots showing a random number of polygons filled with a variety of colors.
+
+
+
+
 
 ## Module 8.2 SVGs & Color Arrays
 
-## Module 8.3
 
-![xxxxx](images/08)
+![xxxxx](images/08/08-13-svg-basic.png)
+Figure 8.13 SVG images are created using XML (eXtensible Markup Language), making their code easy to understand like HTML. 
+ALT A cyan triangle, magenta square, and yellow circle next to the letters “svg” in black above a block of code that renders the image.
 
-## Generative Art and Design
 
-More inspiring examples of generative design
+![xxxxx](images/08/08-14-svg-devTools.png)
+Fig 8.14 The SVG appears as an image in the Chrome browser, but a closer look at its source code shows how this image is composed of coordinates between the open and close <svg> tags.
+ALT Screenshot of an SVG in Chrome with DevTools showing its code.
 
--   A browser extension that shows curated generative works when you open a new tab https://arttab.xyz/
--   A selection of generative projects https://www.artblocks.io/
--   Generative Design: Visualize, Program, and Create with JavaScript in p5.js, 2nd Edition (2018) https://generative-gestaltung.de
--   Form+Code in Design, Art, and Architecture (2010) https://formandcode.com
--   Generative design tutorials and examples https://generativeartistry.com/
--   Google Experiments https://experiments.withgoogle.com/
--   https://www.rightclicksave.com/article/an-interview-with-frieder-nake
 
-## Creative Coding Tools
+![xxxxx](images/08/08-15-quadsInbrowser.png)
+Figure 8.15 The polygons in the browser. Click or reload the page to see their color, size, and position change.
+ALT Myriad shapes in a variety of colors, sizes, and positions on a dark background.
 
--   https://p5js.org/
--   https://svgjs.dev
+
+![xxxxx](images/08/08-16-svg-polygon-math.png)
+Figure 8.16 This diagram illustrates how the polygon points are selected. Each magenta circle defines the area within which the x or y values could be created.
+
+![xxxxx](images/08/08-17-polygonsInBrowser.png)
+Figure 8.17 SVG Polygons generated for the browser. Click or refresh the page to see a new composition of polygons.
+ALT Multi-colored polygons on a dark background.
+
+
+![xxxxx](images/08/08-18-jevbratt-new.gif)
+Figure 8.18 The colors in 1:1 (1999) by Lisa Jevbratt are based on rules she created using data collected via web crawlers. She assigned colors to groups of IP addresses that were accessible on the internet at the time, yet a degree of randomness exists in the outcome thanks to the many uncontrollable factors that contribute to the state of each address, such as dynamic software and databases, glitches and system errors, access to technology, and inclination to contribute to the growth by millions of people, to name a few. 
+
+
+![xxxxx](images/08/08-19-coolors.png)
+Figure 8.19 Export the code from a trending color palette on https://coolors.co/palettes/trending 
+ALT Screenshot of the export interface on coolors.co. 
+
+
+
+![xxxxx](images/08/08-20-random-color-values-from-array.png)
+Figure 8.20 A diagram showing how a PRNG can be used to select random colors from an array. Each color is stored at an index number starting at 0. 
+
+![xxxxx](images/08/08-21-boxes-5-svg-custom-palette.png)
+Figure 8.21 Two palettes from Coolors.co in our Generative Arp project.
+ALT Side-by-side screenshots of the project expressed with two color palettes: blue and purple hues on the left and orange and yellow hues on the right.
+
+
+
+
+![xxxxx](images/08/08-24-boxes-6-inputs.png)
+Figure 8.24 When you complete the exercises in 8.2 your version of the Generative Arp project will include controls for the number of polygons and their height values.
+
+## Module 8.3 Survey of Generative Practices 
+
+
+
+
+### Creative Coding Tools
+
+In this book we prioritize foundational concepts in HTML, CSS, and JS which you can later apply to any project, regardless of what additional tool is trending. Still, we want to share a sample of the many powerful Javascript libraries and frameworks for creating generative design and art online. Many of these libraries were created by artists or designers, some of whom are featured in the book. We hope you experiment with these tools, and continue to seek out others that will advance your critical and creative coding experiences.
+
+-   p5.js https://p5js.org (created by Lauren McCarthy, see the Case Study in this chapter), and the popular Processing programming environment https://processing.org (Ben Fry and Casey Reas) on which the Javascript version is based, have been instrumental in helping artists and designers learn programming concepts to create games, interactive experiences, and data visualizations.
+-   SVG.js https://svgjs.dev (Wout Fierens) lets you dig deeper into SVG gradients, bezier curves, and animations. Its powerful functions make manipulating SVG files easier and enjoyable. Search for "SVG" on Codepen to see what other designers are doing with this versatile format.
 -   Two.js https://two.js.org (Jonathan "Jono" Brandel) is a two-dimensional drawing library for the web that also lets you output graphics to the page using SVG, HTML Canvas, and WebGL. See his [codepen](https://codepen.io/jonobr1/) for [inspiring examples](https://codepen.io/jonobr1/pen/MWaeWRr) [created using two.js](https://codepen.io/jonobr1/pen/qBONdKX)
--   http://paperjs.org/
+-   Paper.js http://paperjs.org (Jürg Lehni & Jonathan Puckey) is a vector graphics scripting framework that uses the HTML Canvas. As with others, check out the inspiring examples on their site.
 -   Three.js https://threejs.org (Ricardo Cabello) is a 3D graphics library for the web using JS and WebGL. This framework, and Cabello's (“mrdoob”) personal work, is rooted in the early generative visualizations of the DemoScene and Flash. See his [work](https://mrdoob.com/#/117/fire) at https://mrdoob.com
--   https://d3js.org/
--   https://twinery.org/
+-   D3.js https://d3js.org (Mike Bostock) is a multi-faceted visualization library popular among data journalists for telling stories with data.
+-   Twine https://twinery.org (Chris Klimas) is a tool for telling interactive, nonlinear stories using HTML, CSS, and Javascript. Twine has a huge user base, especially for creating game-like narrative experiences https://itch.io/games/made-with-twine
+-   The honorable mention goes to some of the popular UI frameworks we discussed in the introduction. "Reactive" tools like React, Angular, Vue, and Svelte can greatly simplify keeping your page content updated (in reaction to) changes to data in your code. While we considered incorporating them in the exercises (see our experiment with the Svelte UI Framework here https://criticalwebdesign.github.io#string-art-generator), their setup, complexity, and special syntax can add a lot of overhead, making them only helpful for creating large websites.
 
-## Flash
+### Flash
 
 Macromedia’s Flash was a software tool that combined an animation timeline, a highly intuitive vector drawing and tweening tool, and a script editor which allowed creators to attach scripts to keyframes, objects, or events. Flash files could be exported in SWF format and then embedded in HTML. Flash was widespread, inspiring international conferences, and artists, designers, game developers across the web. Adobe, who purchased Macromedia, has mostly discontinued Flash today due to performance, accessibility, and security issues on mobile devices. While publishing Flash projects online is no longer possible one can still find evidence of its impact on generative design:
 
@@ -44,66 +155,9 @@ Macromedia’s Flash was a software tool that combined an animation timeline, a 
 -   Manny Tan https://experiments.withgoogle.com/search?q=Manny%20Tan
 -   The New York Times has recently made it possible to view all their interactive reporting built using Flash in their archives. See: Robert Kosara, “The New York Times Now Has a Web Flash Player,” (January 8, 2024) https://eagereyes.org/blog/2024/nytimes-web-flash-player.
 
-<table>
-<tr>
-<td valign="top"><a href="images/08/sample-two-moji-1.png"><img src="images/08/sample-two-moji-1.png" alt="ALT"></a>
-</td>
-<td valign="top"><a href="images/08/sample-two-moji-2.png"><img src="images/08/sample-two-moji-2.png" alt="ALT"></a>
-</td>
-</tr>
-<tr>
-<td valign="top"><a href="images/08/sample-two-moji-3.png"><img src="images/08/sample-two-moji-3.png" alt="ALT"></a>
-</td>
-<td valign="top"><a href="images/08/sample-two-moji-4.png"><img src="images/08/sample-two-moji-4.png" alt="ALT"></a>
-</td>
-</tr>
-</table>
-Two Moji: A Modern Epic of Love and Betrayal https://taper.badquar.to/2/two_moji.html (2018) by Mark Sample generates infinite dramatic stories depicting guilty pleasure, forbidden romance, and crimes of passion using only emoji and Javascript.
 
-## Electronic and Generative Literature
 
-Examples related to computational, electronic, or generative literature/poetry
 
--   The Electronic Literature Archives https://eliterature.org/electronic-literature-archives/
--   The Electronic Literature Organization https://eliterature.org/
--   The New Media Writing Prize https://newmediawritingprize.co.uk/
--   The New River: A Journal of Digital Art & Literature https://thenewriver.us/
--   The School for Poetic Computation https://sfpc.study/
--   Taper https://taper.badquar.to/
-
-## Generative Design in Games
-
-Related examples found in video games
-
--   https://gigl.scs.carleton.ca/sites/default/files/ling_xu/treemodelingwithguidingvectors.pdf
--   https://www.google.com/search?q=procedural+generation&tbm=isch
--   https://taper.badquar.to/2/tty.html
--   https://en.wikipedia.org/wiki/Development_of_No_Man%27s_Sky
--   https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life
--   https://en.wikipedia.org/wiki/Boids
-
-## Demoscene
-
-Another important influence on the history and practice of generative art is the demoscene, a subculture of hackers, clubs, and competitions (a.k.a. demoparties) (Figure 8.x) that blended creativity, hacking, and hardware testing. Emerging in Europe during the 1980s, demos were small self-contained computer programs written to test computer hardware capabilities using the most intense algorithmically-generated graphics and audio effects of the time. Typical competition categories restricted the size of the demo's executable, the compiled code packaged into a single file, by overall size (e.g. 1k, 4k, or 64k), and platform (8-bit like Atari or Commodore 64 or 16 bit Amiga). While the results (like "[PC DOS Demoscene mix](https://www.youtube.com/watch?v=O4T7pIs--LA)" or "[Hologon by The Electronic Knights [Amiga 500]](https://www.youtube.com/watch?v=pYtleuGV7ok)") might appear simplistic today, their output can be appreciated for their technical and artistic constraints when considering the abundant limitations on their hardware and access to programming resources (Stinson, Liz. “[The Ever-Changing Art of the Screensaver.](https://eyeondesign.aiga.org/the-ever-changing-art-of-the-screensaver/)” in Eye on Design).
-
-<a href="https://upload.wikimedia.org/wikipedia/commons/e/ea/Assembly2004-areena01.jpg" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/Assembly2004-areena01.jpg" width="600"></a>
-
-Caption: Hackers gathered in an ice rink during the 2004 Assembly demoscene party in Finland
-
-## Generative Interfaces
-
-Example generative art and design web interfaces
-
--   The NSynth Sound Maker (2017) by Yotam Mann https://experiments.withgoogle.com/sound-maker
--   Pixeldudesmaker by 0x72 https://0x72.itch.io/pixeldudesmaker
--   itch.io is popular for publishing indie games, but also showcases an impressive collection of procedural generators https://itch.io/tools/tag-procedural
--   Pippen Barr https://pippinbarr.com/itisasifyouweredoingwork/
--   https://galaxykate0.tumblr.com/post/139774965871/so-you-want-to-build-a-generator
-
-## P5.js
-
--   https://p5js.org/
--   https://www.w3schools.com/graphics/canvas_intro.asp
 
 ## P5 Intro
 
@@ -250,16 +304,129 @@ ALT Screenshot of p5.js editor and preview window displaying stacks of quadrilat
 
 The components of this basic generative page can be used in any of the above frameworks we mention above. And while we think they are great, and encourage you to experiment with them, keep in mind that you don’t need to be dependent upon any specific tool. Instead, the idea should dictate the methods you choose to use. However you continue to add to and customize your project, keep experimenting!
 
-> Check out Kate Compton's [So you want to build a generator...](https://galaxykate0.tumblr.com/post/139774965871/so-you-want-to-build-a-generator) tutorial
+More info
+
+-   https://p5js.org/
+-   https://www.w3schools.com/graphics/canvas_intro.asp
+-   Check out Kate Compton's [So you want to build a generator...](https://galaxykate0.tumblr.com/post/139774965871/so-you-want-to-build-a-generator) tutorial
 
 
 
 
-![xxxxx](images/08)
 
-![xxxxx](images/08)
 
-## SVG
+### Early Generative Art
+
+
+![xxxxx](images/08/08-25-schwartz.png)
+Figure 8.25 Lillian Schwartz & Kenneth Knowlton, Pixillation HD, 1970. In this film, Schwartz developed an editing technique that synthesized computer code, black and white pixels, and hand-drawn colored animation to create abstracted pixel-like movement with a seemingly saturated color palette. See https://archive.org/details/1970LillianSchwartzPixillation.
+
+![xxxxx](images/08/08-26-nake.png)
+Figure 8.26 Frieder Nake, 13/9/65 Nr. 2 (“Homage to Paul Klee”), 1965.
+
+
+
+### Generative Design
+
+![xxxxx](images/08/08-27-reas.png)
+Figure 8.27 Casey Reas created 923 EMPTY ROOMS #874 using P5.js, see https://arttab.xyz/?id=114. 
+ALT Screenshot of an artful browser filled with patterning, contrasting colors, and fluid, organic shapes.
+
+
+More inspiring examples of generative art and design
+
+-   A browser extension that shows curated generative works when you open a new tab https://arttab.xyz/
+-   A selection of generative projects https://www.artblocks.io/
+-   Generative Design: Visualize, Program, and Create with JavaScript in p5.js, 2nd Edition (2018) https://generative-gestaltung.de
+-   Form+Code in Design, Art, and Architecture (2010) https://formandcode.com
+-   Generative design tutorials and examples https://generativeartistry.com/
+-   Google Experiments https://experiments.withgoogle.com/
+-   https://www.rightclicksave.com/article/an-interview-with-frieder-nake
+
+
+
+
+### Electronic and Generative Literature
+
+Examples related to computational, electronic, or generative literature/poetry
+
+-   The Electronic Literature Archives https://eliterature.org/electronic-literature-archives/
+-   The Electronic Literature Organization https://eliterature.org/
+-   The New Media Writing Prize https://newmediawritingprize.co.uk/
+-   The New River: A Journal of Digital Art & Literature https://thenewriver.us/
+-   The School for Poetic Computation https://sfpc.study/
+-   Taper https://taper.badquar.to/
+
+<table>
+<tr>
+<td valign="top"><a href="images/08/sample-two-moji-1.png"><img src="images/08/sample-two-moji-1.png" alt="ALT"></a>
+</td>
+<td valign="top"><a href="images/08/sample-two-moji-2.png"><img src="images/08/sample-two-moji-2.png" alt="ALT"></a>
+</td>
+</tr>
+<tr>
+<td valign="top"><a href="images/08/sample-two-moji-3.png"><img src="images/08/sample-two-moji-3.png" alt="ALT"></a>
+</td>
+<td valign="top"><a href="images/08/sample-two-moji-4.png"><img src="images/08/sample-two-moji-4.png" alt="ALT"></a>
+</td>
+</tr>
+</table>
+Two Moji: A Modern Epic of Love and Betrayal https://taper.badquar.to/2/two_moji.html (2018) by Mark Sample generates infinite dramatic stories depicting guilty pleasure, forbidden romance, and crimes of passion using only emoji and Javascript.
+
+
+
+![xxxxx](images/08/08-28-nonsenseLabComp.png)
+Figure 8.28 Allison Parrish, The Nonsense Laboratory, 2021, https://experiments.withgoogle.com/nonsense-laboratory. 
+ALT: Two screenshots of Parrish’s The Nonsense Laboratory displays the Mixer and Explorer portions of the Laboratory’s interface. 
+
+
+
+### Generative Design in Games
+
+
+![xxxxx](images/08/08-29-no-mans-sky.png)
+Figure 8.29 Four screenshots from No Man’s Sky (2016) which used procedural generation to create over 18 quintillion planets, each with their own ecosystem and unique flora, fauna, and alien species.
+
+Related examples found in video games
+
+-   https://gigl.scs.carleton.ca/sites/default/files/ling_xu/treemodelingwithguidingvectors.pdf
+-   https://www.google.com/search?q=procedural+generation&tbm=isch
+-   https://taper.badquar.to/2/tty.html
+-   https://en.wikipedia.org/wiki/Development_of_No_Man%27s_Sky
+-   https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life
+-   https://en.wikipedia.org/wiki/Boids
+
+### Demoscene
+
+Another important influence on the history and practice of generative art is the demoscene, a subculture of hackers, clubs, and competitions (a.k.a. demoparties) (Figure 8.x) that blended creativity, hacking, and hardware testing. Emerging in Europe during the 1980s, demos were small self-contained computer programs written to test computer hardware capabilities using the most intense algorithmically-generated graphics and audio effects of the time. Typical competition categories restricted the size of the demo's executable, the compiled code packaged into a single file, by overall size (e.g. 1k, 4k, or 64k), and platform (8-bit like Atari or Commodore 64 or 16 bit Amiga). While the results (like "[PC DOS Demoscene mix](https://www.youtube.com/watch?v=O4T7pIs--LA)" or "[Hologon by The Electronic Knights [Amiga 500]](https://www.youtube.com/watch?v=pYtleuGV7ok)") might appear simplistic today, their output can be appreciated for their technical and artistic constraints when considering the abundant limitations on their hardware and access to programming resources (Stinson, Liz. “[The Ever-Changing Art of the Screensaver.](https://eyeondesign.aiga.org/the-ever-changing-art-of-the-screensaver/)” in Eye on Design).
+
+<a href="https://upload.wikimedia.org/wikipedia/commons/e/ea/Assembly2004-areena01.jpg" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/Assembly2004-areena01.jpg" width="600"></a>
+
+Caption: Hackers gathered in an ice rink during the 2004 Assembly demoscene party in Finland
+
+### Generative Interfaces
+
+Example generative art and design web interfaces
+
+-   The NSynth Sound Maker (2017) by Yotam Mann https://experiments.withgoogle.com/sound-maker
+-   Pixeldudesmaker by 0x72 https://0x72.itch.io/pixeldudesmaker
+-   itch.io is popular for publishing indie games, but also showcases an impressive collection of procedural generators https://itch.io/tools/tag-procedural
+-   Pippen Barr https://pippinbarr.com/itisasifyouweredoingwork/
+-   https://galaxykate0.tumblr.com/post/139774965871/so-you-want-to-build-a-generator
+
+
+![xxxxx](images/08/08-30-emoji-simulator-3.png)
+Figure 8.30 Nicky Case’s Emoji Simulator https://ncase.me/sim/ creates generative emoji “worlds” using Conway’s Game of Life and other systems. 
+
+![xxxxx](images/08/08-22-NSynth-2017-Yotam-Mann.png)
+Figure 8.22 The NSynth Sound Maker (2017) https://experiments.withgoogle.com/sound-maker by Yotam Mann uses machine learning trained with a neural network of over 300,000 instrument sounds. 
+
+![xxxxx](images/08/08-23-pixel-dudes.png)
+Figure 8.23 Pixeldudesmaker by 0x72 https://0x72.itch.io/pixeldudesmaker lets you modify your preferences after an initial completely random output. See other procedural generator interfaces on the Chapter 8 wiki.
+
+
+
+### SVG
 
 -   https://www.w3schools.com/colors/default.asp
 -   https://www.w3schools.com/graphics/svg_intro.asp
