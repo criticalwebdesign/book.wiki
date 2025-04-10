@@ -44,7 +44,7 @@ Figure 5.6 Alexei Shulgin, Form Art, 1997 (https://www.c3.hu/collection/form/ind
 
 
 
-## Module 5.1 Usability Testing
+## 5.1 Usability Testing
 
 
 ![xxxxx](images/05/05-07-wireframing.jpg)
@@ -55,7 +55,7 @@ ALT 5.7 A large sheet of white paper contains many square post-it notes in red, 
 
 
 
-## Module 5.2 Javascript Data Types
+## 5.2 Javascript Data Types
 
 
 ![xxxxx](images/05/05-08-js-lamp-program-flow.png)
@@ -71,7 +71,7 @@ ALT: A diagram showing how Javascript organizes data by primitive and non-primit
 
 
 
-## Module 5.3 Javascript & Web Forms 
+## 5.3 Javascript & Web Forms 
 
 
 

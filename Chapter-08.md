@@ -48,7 +48,7 @@ Figure 8.7 Lauren Lee McCarthy, Autonomous, 2024. Photography by David Leonard.
 
 
 
-## Module 8.1 Generative Arp Visualization
+## 8.1 Generative Arp Visualization
 
 
 
@@ -79,7 +79,7 @@ ALT Side-by-side screenshots showing a random number of polygons filled with a v
 
 
 
-## Module 8.2 SVGs & Color Arrays
+## 8.2 SVGs & Color Arrays
 
 
 ![xxxxx](images/08/08-13-svg-basic.png)
@@ -134,7 +134,7 @@ Figure 8.24 When you complete the exercises in 8.2 your version of the Generativ
 
 
 
-## Module 8.3 Survey of Generative Practices 
+## 8.3 Survey of Generative Practices 
 
 
 

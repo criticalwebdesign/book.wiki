@@ -11,7 +11,7 @@ Chapter 11 is the coda to this text. We offer readers places where they might ex
 
 
 
-## Module 11.1 Continue Learning and Sharing
+## 11.1 Continue Learning and Sharing
 
 
 
@@ -80,7 +80,7 @@ The following organizations have a legacy of bringing new digital and interactiv
 
 
 
-## Module 11.2 Professional Practices
+## 11.2 Professional Practices
 
 
 ### Servers and Hosting
@@ -107,7 +107,7 @@ Glitch is unique, but there are other full-stack platforms with a free tier to k
 
 
 
-## Module 11.3 How to Be Brave
+## 11.3 How to Be Brave
 
 > Just be brave and make the work. Don’t worry about gate-keepers giving you permission or validating your ideas.
 

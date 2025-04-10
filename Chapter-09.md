@@ -27,7 +27,7 @@ Figure 9.5 Joelle Dietrick and Owen Mundy, Tally Saves the Internet, 2021. https
 
 
 
-## Module 9.1 DevTools & Data
+## 9.1 DevTools & Data
 
 
 - https://glitch.com/edit/#!/remix/glitch-hello-website
@@ -93,7 +93,7 @@ ALT 9.16 Two custom typefaces presented in black and white.
 
 
 
-## Module 9.2 JSON Data & APIs 
+## 9.2 JSON Data & APIs 
 
 - Tracking the Trackers https://criticalwebdesign.github.io/book/09-data-tracking/examples/trackers.html
 - JS Objects https://codepen.io/owenmundy/pen/OJGWyvL?editors=1011 
@@ -139,7 +139,7 @@ ALT A diagram showing how the contents of a dynamic website arrive in the browse
 
 
 
-## Module 9.3 Async Javascript & Node.js
+## 9.3 Async Javascript & Node.js
 
 
 

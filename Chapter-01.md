@@ -40,7 +40,7 @@ XML (eXtensible Markup Language) is a customizable markup language. It contains 
 
 
 
-## Module 1.1 Introducing HTML 
+## 1.1 Introducing HTML 
 
 ### Markdown example
 
@@ -154,7 +154,7 @@ Figure 1.16 An anchor tag with an href attribute. The attribute value can be wra
 
 
 
-## Module 1.2 Version Control
+## 1.2 Version Control
 
 
 
@@ -431,7 +431,7 @@ While all Git tasks can be performed on the command line (see the tutorial in th
 
 
 
-## Module 1.3 Github
+## 1.3 Github
 
 
 ### Install Github Desktop
@@ -642,7 +642,7 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
     - <a href="https://glitch.com/edit/#!/cwd-chapter05">cwd-chapter05</a>
     - <a href="https://glitch.com/edit/#!/cwd-chapter06">cwd-chapter06</a> - The index page only contains a heading labeling it a blank starter page. The code you will write is exemplified in the haiku.html file you will find in the example folder.
     - <a href="https://glitch.com/edit/#!/cwd-chapter07">cwd-chapter07</a>
-    - <a href="https://glitch.com/edit/#!/cwd-chapter08">cwd-chapter08</a> (Module 8.1) and <a href="https://cwd-chapter08.glitch.me/module02.html">Module 8.2</a>
+    - <a href="https://glitch.com/edit/#!/cwd-chapter08">cwd-chapter08</a> (8.1) and <a href="https://cwd-chapter08.glitch.me/module02.html">8.2</a>
 
 
 <!-- </details> -->

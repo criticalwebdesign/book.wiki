@@ -13,7 +13,7 @@ ALT: A screenshot of clickclickclick.click
 
 
 
-## Module 0.1 How This Book Is Organized
+## 0.1 How This Book Is Organized
 
 1. Context
 1. Modules
@@ -22,7 +22,7 @@ ALT: A screenshot of clickclickclick.click
 1. Chapter Summaries (see individual chapters)
 
 
-## Module 0.2 Technical Requirements
+## 0.2 Technical Requirements
 
 - Install Chrome Web browser: https://www.google.com/chrome
 - Create a Github account https://github.com
@@ -38,7 +38,7 @@ Statcounter Browser Market Share Worldwide Jan 2009 - June 2023”
 
 
 
-## Module 0.3 Conventions & Resources
+## 0.3 Conventions & Resources
 
 - You can find all our examples and exercise assets in the Critical Web Design book repository https://github.com/criticalwebdesign/book on Github. This includes...
 - An Errata https://github.com/criticalwebdesign/book/blob/main/errata.md with information about and submitting errors

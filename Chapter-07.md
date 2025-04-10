@@ -31,7 +31,7 @@ Figure 7.3 Deceptive patterns can be found on many shopping websites that pressu
 
 
 
-## Module 7.1 Accessibility
+## 7.1 Accessibility
 
 
 
@@ -69,7 +69,7 @@ ALT: In red-green color blindness the users cannot distinguish the green dots in
 
 
 
-## Module 7.2 Design Patterns & Prototypes
+## 7.2 Design Patterns & Prototypes
 
 ![xxxxx](images/07/07-09-proportions.png)
 Figure 7.9 Potential methods for representing proportionality of a value, including (from top) horizontal stacked bar charts, proportional area charts, and icon array charts.
@@ -136,7 +136,7 @@ ALT: Screenshot of the page in development with a functioning navigation bar.
 
 
 
-## Module 7.3 Implementing Accessible Design
+## 7.3 Implementing Accessible Design
 
 
 

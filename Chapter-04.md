@@ -119,7 +119,7 @@ ALT: Screenshot of The Pudding with a yellow background and graphic scrolling ve
 
 
 
-## Module 4.1 Responsive Design in Figma
+## 4.1 Responsive Design in Figma
 
 
 ![xxxxx](images/04/04-15-grid-figma.png)
@@ -158,7 +158,7 @@ ALT: A screenshot of our New York Felines redesign.
 
 
 
-## Module 4.2 Integrating Bootstrap
+## 4.2 Integrating Bootstrap
 
 
 
@@ -219,7 +219,7 @@ ALT: An image showing the headings in the Bootstrap framework.
 
 
 
-## Module 4.3 The Bootstrap Grid System
+## 4.3 The Bootstrap Grid System
 
 Bootstrap demo https://codepen.io/owenmundy/pen/oNLZpWM
 

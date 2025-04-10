@@ -99,7 +99,7 @@ Figure 10.7 Jonathan Harris and Sep Kamvar, We Feel Fine, “Emotional Graph,”
 
 
 
-## Module 10.1 Planning and Design
+## 10.1 Planning and Design
 
 
 
@@ -154,7 +154,7 @@ Figure 10.14 A few of the mockups for Big Feelings. As you can see, an iterative
 
 
 
-## Module 10.2 Interactive Maps
+## 10.2 Interactive Maps
 
 
 
@@ -191,13 +191,13 @@ Figure 10.17 GeoGoo https://geogoo.net by Jodi (Joan Heemskerk and Dirk Paesmans
 
 
 ![xxxxx](images/10/10-18-leaflet-map-finished.png)
-Figure 10.18 The result of exercises in Module 10.2 is a map populated with fake data using two libraries, Leaflet (for the map) and Faker.js (for the data). 
+Figure 10.18 The result of exercises in 10.2 is a map populated with fake data using two libraries, Leaflet (for the map) and Faker.js (for the data). 
 
 
 
 
 
-## Module 10.3 Using a Database
+## 10.3 Using a Database
 
 - Remix our Big Feelings Starter https://glitch.com/edit/#!/big-feelings-starter project. 
 
