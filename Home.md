@@ -10,7 +10,8 @@
 
 A collection of related content, references, and inspiration to accompany the book. 
 
-- ⚠️ Find an issue? [Check the errata](../errata.md)
+- Chapter examples can be found in the [main repository](https://github.com/criticalwebdesign/book)
+- ⚠️ Find an issue in the book? [Check the errata](https://github.com/criticalwebdesign/book/blob/main/errata.md) or let us know in the discussion
 - 🙌 Want to share or 💬 ask a question? [Join the discussion](../discussions)
 
 
@@ -37,9 +38,10 @@ A collection of related content, references, and inspiration to accompany the bo
 - [Chapter 11 Distribution](Chapter-11)
 
 
-## All Resources
+## Resources
 
-[Resources for the whole book](Resources)
+A collection of [links and resources for the whole book](Resources)
+
 - [Design](https://github.com/criticalwebdesign/book/wiki/Resources#design)
 - [Figma](https://github.com/criticalwebdesign/book/wiki/Resources#figma)
 - [Usability](https://github.com/criticalwebdesign/book/wiki/Resources#usability)
