@@ -3,7 +3,15 @@
 
 ## Design
 
-- https://designlab.com/figma-101-course/design-an-app-screen
+
+### Figma
+
+- Figma file from the book https://www.figma.com/community/file/1473760785966033305/critical-web-design
+- [Design an App Screen](https://designlab.com/figma-101-course/design-an-app-screen) in Designlab's [Figma 101 course](https://designlab.com/figma-101-course) 
+
+### Usability
+
+- https://www.nngroup.com/articles/usability-101-introduction-to-usability/
 - https://digital.gov/topics/usability/
 
 
@@ -21,16 +29,15 @@
 
 ## Web Development
 
-- https://www.w3schools.com/whatis/default.asp
-
+- W3 School [Web Development Roadmap](https://www.w3schools.com/whatis/default.asp)
+- [Beginner's Roadmap to Web Development](https://coder-coder.com/wp-content/uploads/2019/08/roadmap-development-infographic.jpg)
+- roadmap.sh [frontend](https://roadmap.sh/frontend) and [backend](https://roadmap.sh/backend)
 
 
 ## HTML CSS
 
-- https://www.codecademy.com/catalog/language/html-css
-- https://www.w3schools.com/html/default.asp
-- https://www.w3schools.com/css/default.asp
-
+- [Codecademy](https://www.codecademy.com/catalog/language/html-css) lessons on [HTML](https://www.codecademy.com/learn/learn-html) / [CSS](https://www.codecademy.com/learn/learn-css) / [Javascript](https://www.codecademy.com/learn/introduction-to-javascript)
+- [W3 School](https://www.w3schools.com/) lessons on [HTML](https://www.w3schools.com/html/default.asp) / [CSS](https://www.w3schools.com/css/default.asp) / [Javascript](https://www.w3schools.com/js/default.asp)
 
 
 
@@ -54,6 +61,11 @@
 ## JSON
 
 - https://www.w3schools.com/js/js_json_intro.asp
+
+
+## Command Line
+
+- https://omundy.github.io/learn-computing/slides/command-line.html
 
 
 ## Node.js
