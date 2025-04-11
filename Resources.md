@@ -3,18 +3,27 @@
 
 ## Design
 
+- Paula Scher [Great design is serious, not solemn](https://www.ted.com/talks/paula_scher_great_design_is_serious_not_solemn) (2008) (21:35)
+- [Aaron Draplin Takes On a Logo Design Challenge](https://www.youtube.com/watch?v=gVUVUoXrPzM) (16:20)
+- [Pro Logo Designer Rebrands The LA Clippers](https://www.youtube.com/watch?v=U1eFch20Cc8) (18:19)
+- [60-30-10 Color Rule](https://www.youtube.com/watch?v=UWwNIMHFdW4&ab_channel=JesseShowalter) (6:17)
 
 ### Figma
 
-- Figma file from the book https://www.figma.com/community/file/1473760785966033305/critical-web-design
+- [Figma file from the book](https://www.figma.com/community/file/1473760785966033305/critical-web-design) 
+- Charli Marie [Figma tutorial](https://www.youtube.com/watch?v=cCNLD5IZY34) (18:34)
+- [How to wireframe | Figma](https://www.figma.com/blog/how-to-wireframe) (2019)
+- [Figma Tutorial: Creating Styles](https://www.youtube.com/watch?v=gtQ_A3imzsg)(6:00)
 - [Design an App Screen](https://designlab.com/figma-101-course/design-an-app-screen) in Designlab's [Figma 101 course](https://designlab.com/figma-101-course) 
 
 ### Usability
 
 - https://www.nngroup.com/articles/usability-101-introduction-to-usability/
 - https://digital.gov/topics/usability/
-
-
+- https://wave.webaim.org/
+- https://developer.mozilla.org/en-US/docs/Learn/Accessibility/What_is_accessibility
+- Dmitry Fadeyev [10 Usability Findings and Guidelines](http://www.smashingmagazine.com/2009/09/24/10-useful-usability-findings-and-guidelines/)
+- Jakob Nielsen [Top Ten (Enduring) Mistakes in Web Design](https://www.nngroup.com/articles/top-10-enduring/)
 
 ## Git
 
@@ -22,7 +31,7 @@
 - https://www.codecademy.com/learn/learn-git
 
 
-## Github
+### Github
 
 - Wikis https://github.com/MyHoneyBadger/awesome-github-wiki?tab=readme-ov-file
 
@@ -45,7 +54,7 @@
 
 - https://getbootstrap.com/
 - https://www.w3schools.com/bootstrap5/index.php
-
+- Sam Norton [Understanding Bootstrap 5 Layout](https://designmodo.com/bootstrap-5-layout/)
 
 
 ## Javascript
@@ -55,7 +64,7 @@
 - https://www.codecademy.com/learn/learn-intermediate-javascript
 - https://eloquentjavascript.net/
 - https://javascript.info/
-
+- https://youmightnotneedjquery.com
 
 
 ## JSON
@@ -107,6 +116,7 @@
 
 ## Assets
 
+- https://loremipsum.io/
 - https://saganipsum.com/
 - https://hipsum.co/
 - https://cupcakeipsum.com/
