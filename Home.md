@@ -10,9 +10,10 @@
 
 A collection of related content, references, and inspiration to accompany the book. 
 
-- Chapter examples can be found in the [main repository](https://github.com/criticalwebdesign/book)
+- 👉 Chapter examples can be found in the [main repository](https://github.com/criticalwebdesign/book)
 - ⚠️ Find an issue in the book? [Check the errata](https://github.com/criticalwebdesign/book/blob/main/errata.md) or let us know in the discussion
 - 🙌 Want to share or 💬 ask a question? [Join the discussion](../discussions)
+- 💡 See the [Critical Web Design Index](https://criticalwebdesign.github.io/index/) for inspiration
 
 
 <!-- 
