@@ -238,11 +238,6 @@ Figure 2.30 This outcome https://criticalwebdesign.github.io/book/02-view-source
 
 
 
-## Resources
-
-- [HTML & CSS](Resources#html-css)
-- [Javascript](Resources#javascript)
-
 
 ## Bibliography
 

@@ -236,8 +236,3 @@ https://criticalwebdesign.github.io/book/06-off-the-grid/examples/baldwin.html
 
 
 
-
-## Resources
-
-- [HTML & CSS](Resources#html-css)
-- [Javascript](Resources#javascript)

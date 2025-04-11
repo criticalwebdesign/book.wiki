@@ -332,7 +332,3 @@ Figure 3.32 This outcome https://criticalwebdesign.github.io/book/03-critical-de
 - https://www.theverge.com/2023/12/18/24005996/adobe-figma-acquisition-abandoned-termination-fee
 
 
-## Resources
-
-- [HTML & CSS](Resources#html-css)
-- [Javascript](Resources#javascript)

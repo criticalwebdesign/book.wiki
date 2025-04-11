@@ -294,7 +294,3 @@ Figure 4.35 Our final composition https://criticalwebdesign.github.io/book/04-on
 
 
 
-## Resources
-
-- [HTML & CSS](Resources#html-css)
-- [Javascript](Resources#javascript)
