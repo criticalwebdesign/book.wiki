@@ -8,7 +8,7 @@
 <img src="images/figma-thumbnail.png" width=500>
 
 
-A collection of related content, references, and inspiration to accompany the book. 
+Related content, references, and inspiration to accompany the book. 
 
 - 👉 Chapter examples can be found in the [main repository](https://github.com/criticalwebdesign/book)
 - ⚠️ Find an issue in the book? [Check the errata](https://github.com/criticalwebdesign/book/blob/main/errata.md) or let us know in the discussion
