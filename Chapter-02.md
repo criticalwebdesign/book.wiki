@@ -8,7 +8,7 @@ Links, references, and footnotes from Chapter 2 View Source
 In Chapter 2 readers will learn about copyleft practices and concrete poetry while reimagining a quote from a design manifesto for the browser using HTML, CSS, and Javascript. Following the prompts in Chapter 2, readers will choose a license for their manifesto/concrete poem and cite their source in the console. 
 
 ![An image of The New York Times from the developer console.](images/02/02-01-ascii-art-nyt.png)
-Figure 2.1 This ASCII art image of The New York Times logo can only be viewed by using developer features found in all web browsers.
+Figure 2.1 This ASCII art image of The New York Times logo can only be viewed by using developer features found in all web browsers. See more at https://omundy.github.io/console.love
 
 
 
@@ -68,7 +68,7 @@ Figure 2.7 Open (Abre), Augusto de Campos and Julio Plaza, Poemobiles 1968-1974,
 
 
 ![ASCII art of Tweety Bird cartoon with the phrase “Smash the Patriarchy”](images/02/02-07-ascii-art-patriarchy.png)
-Figure 2.8 "SMASH THE PATRIARCHY" ASCII art found in DevTools console “What is Code?” by Paul Ford.
+Figure 2.8 "SMASH THE PATRIARCHY" ASCII art found in DevTools console “What is Code?” by Paul Ford. See more at https://omundy.github.io/console.love
 
 
 
@@ -124,7 +124,8 @@ Figure 2.15 This CSS diagram shows the anatomy of a rule, including the selector
 
 
 
-
+2.2.5 CSS Specificity 
+Now that you have three rules applied to the h1 tag, you might be wondering why the blue style has priority? Unless you explicitly override it, all styles set in parent elements are inherited by the child elements. If you set a parent element purple (like our body), then all the child elements will also be purple (like the paragraph tags). The word “cascading” in the language name refers to the way that CSS resolves conflicting rules in a specific order. When conflicts arise, as they do in our h1 exercise, the most important style wins. The term for how the CSS cascade determines the winner is specificity (Figure) and it primarily depends on two factors: what kind of selector you use for the rule and where in the document you apply it. One rule of thumb is, "the closer the rule is applied to the element to be styled, the more likely it will override the others." Browsers give priority to rules included as inline styles first, then it will look at the head of the page, then an external stylesheet, and lastly it will apply any browser defaults.
 
 ![A diagram showing CSS specificity. ](images/02/02-16-css-specificity.png)
 Figure 2.16 CSS specificity describes how likely a rule will be used by the browser over others applied to the same elements. 
@@ -145,7 +146,7 @@ Figure 2.18 An example showing the difference between block-level, inline, and i
 
 
 
-![Abstract Browsing](images/02/)
+![Abstract Browsing](images/02/02-19-abstractbrowsing.png)
 Figure 2.19 Abstract Browsing by Rafaël Rozendaal and Reinier Feijen (2014) is a browser extension that transforms all block-level elements on every webpage into colorful abstract patterns. 
 
 
@@ -160,6 +161,42 @@ Figure 2.20 A diagram showing the margin, border, padding, and content component
 
 ![CSS position](images/02/02-21-CSS-position.png)
 Figure 2.21 Elements can be positioned four ways. Static is the default, and causes the element to "go with the flow" of the page. Relative position means an element's position can be offset using the top, right, bottom, or left properties. Absolute position will make the element's origin the top left of a page. Fixed position is the same as absolute, except the element will stay fixed even if the page scrolls.
+
+
+### Exercise 2.2.5 Using CSS Display and Position Properties
+
+Edit the box model properties in CSS.
+
+1. Open view-source/index.html in VS Code. In the <style> element, add a new CSS rule for paragraphs and set their display property to inline-block. If you test your work you'll see they are no longer taking up the full width.
+
+```css
+p { 
+	display: inline-block; 
+}
+```
+
+2. Update the p rule in CSS to reflect the code sample below. The code shown in gray was already added. You can see the updated rule adds spacing between the paragraphs in Figure 2.21.
+
+```css
+p {
+	display: inline-block;
+	width: 70px;
+	height: 20px;
+	margin: 20px 20px 0 0;
+	padding: 10px;
+	background-color: lavender;
+}
+```
+
+3. Another way to affect an element's position is by completely removing it from the flow of the page. Add a new class to your CSS using the code below. Then add this class to the last paragraph element on the page. This will cause the paragraph to be positioned relative to the top left corner of the browser window. See Figure 2.16 and this codepen for more https://codepen.io/owenmundy/pen/LYmRqob 
+
+```css
+.anywhere {
+	position: absolute;
+	top: 350px;
+	left: 180px;
+}
+```
 
 
 
