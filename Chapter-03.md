@@ -222,6 +222,46 @@ ALT The Figma crop interface.
 
 
 
+### Exercise: Add An External Stylesheet
+
+Follow the steps to add a CSS file, saving and refreshing your work in the browser each time.
+
+1. In Codespaces, right click on the left panel under the view-source/ folder, and select New file… from the context menu. A box will appear to name the file. If you type a path with forward slashes in this box before the filename (and you didn't already create the assets and css folders in Exercise 1.3.1) VS Code will automatically create the folder hierarchy with those folders. Type the following and press return to make VS Code make a new folder named assets, which contains a new folder named css, which contains a new file named styles.css. You could have also done this using several individual steps, but this is faster. 
+
+```css
+assets/css/styles.css
+```
+
+2. Open the new CSS file, type the following rules, and save it. Like HTML, you can use whitespace as you like in CSS to make contents readable.
+body { color: purple; }
+
+```css
+h1 {
+	color: red;
+font-weight: bold;
+}
+```
+
+3. Now that you have an external stylesheet, you'll need to link to it from HTML before your styles will be applied. Until you complete this step, you simply have two files that are unaware of one another. Add the link tag in the index.html file, after the <title> element, but before the closing </head> of the document. If you’re writing in VS Code, the tag is:
+
+```css
+<link rel="stylesheet" href="assets/css/styles.css">
+```
+
+4. The link tag tells the browser to also fetch this other document when it loads the page. The rel attribute defines the relationship between the HTML and CSS files and the href attribute is the path to the CSS file. Add the following paragraph tags to help test the CSS:
+
+```html
+<p>A paragraph</p>
+<p>A paragraph</p>
+<p>A paragraph</p>
+```
+
+5. Save and view your work in the browser. If you followed the instructions, all your paths are correct, and your documents are saved, you should see a red h1 and purple paragraphs. 
+
+
+
+
+
 
 
 ## 3.3 Web Fonts & Javascript Events
