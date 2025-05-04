@@ -267,15 +267,24 @@ font-weight: bold;
 ## 3.3 Web Fonts & Javascript Events
 
 
+### 3.3.1 Using Custom Fonts on the Web
+
+Computers display text by matching each character’s unique codepoint (see Unicode discussion in Module 2.2) to its corresponding glyph, or visual representation of a character, in a given font file. For example, U+0041 is the codepoint for the Latin capital “A”. To display this character on the screen in a specific font each users’ computer needs to access the typeface file containing the glyphs for all the codepoints. If the font is not accessible the text will be displayed in some other (potentially undesirable) default font. It is also possible that a codepoint may not exist in a font because it does not contain characters for a given human language. In this case the character itself will be substituted with a default character.
+
+Nowadays, designers have access to many more typeface options using the CSS @font-face rule that makes it possible to link to a custom font just as you would an image or any other page resource. There are many font MIME types that can be used with @font-face like TrueType (TTF) and OpenType (OTF), but the Web Open Font Format (WOFF) and WOFF2 (the next generation) formats offer the best compression and support across browsers. See the wiki for instructions to use the @font-face rule.  
+
+
+
+
 ### Exercise 3.3.1 Use @font-face to Add Custom Fonts
 
 In this exercise you will use @font-face to style text on your page using a custom typeface. The font that we are using is called Futura Press, which we found online with a search for “font used in IKEA logo.” In your own work, you might use a Google Web Font or another custom font that you will download and possibly convert to WOFF format. 
 
 1. Open the index page, critical-design/index.html (or preview the index file in a new page from Glitch) in Chrome and use DevTools to inspect the text on the page. 
-1. Find the CSS rule for the body element and examine the font-family declaration. Notice it sets the font to Helvetica, then “falls back” to Arial, and finally defaults to any sans-serif font. Helvetica requires a fee to license so you likely do not have it installed on your system (the sidebar explains how to see installed fonts), so you are actually viewing Arial (which looks very similar). 
-1. To add a CSS rule to change the font for the word “TIME” to the Futura Press typeface identified above you will need to add the font file to your project and link it from the CSS file. Download the TTF (TrueType font) file from https://www.wfonts.com/font/futura-press and add this file as an asset. If you’re using VS Code, place it next to your CSS file in: critical-design/assets/css/ (Glitch users can upload the file in the Assets area.)
-1. To ensure the font can be viewed on every device it is best to add a WOFF or WOFF2 format. You can convert it using one of many online tools like https://cloudconvert.com/ttf-to-woff and save the converted file next to the TTF file.
-1. Add the following @font-face rule to your stylesheet right before the h2 rule. Adjust the filename as needed. Browsers will choose the first supported font from the prioritized list in the src declaration. 
+2. Find the CSS rule for the body element and examine the font-family declaration. Notice it sets the font to Helvetica, then “falls back” to Arial, and finally defaults to any sans-serif font. Helvetica requires a fee to license so you likely do not have it installed on your system (the sidebar explains how to see installed fonts), so you are actually viewing Arial (which looks very similar). 
+3. To add a CSS rule to change the font for the word “TIME” to the Futura Press typeface identified above you will need to add the font file to your project and link it from the CSS file. Download the TTF (TrueType font) file from https://www.wfonts.com/font/futura-press and add this file as an asset. If you’re using VS Code, place it next to your CSS file in: critical-design/assets/css/ (Glitch users can upload the file in the Assets area.)
+4. To ensure the font can be viewed on every device it is best to add a WOFF or WOFF2 format. You can convert it using one of many online tools like https://cloudconvert.com/ttf-to-woff and save the converted file next to the TTF file.
+5. Add the following @font-face rule to your stylesheet right before the h2 rule. Adjust the filename as needed. Browsers will choose the first supported font from the prioritized list in the src declaration. 
 
 ```css
 @font-face {
@@ -307,16 +316,44 @@ Figure 3.26 Select and use custom typefaces in your design with Google Fonts.
 Figure 3.27 This code creates a new variable called greeting, and assigns a string of text as the value. 
 
 
+
+
+
+### Exercise 3.3.4 Import a Javascript file into HTML
+
+Link to direct an external Javascript file to the HTML document.
+
+1. In VS Code, create a new file called main.js at the following path
+
+```
+critical-design/assets/js/main.js
+```
+
+2. Add this code to main.js to log a message to the console. Save the file. 
+
+```js
+console.log("Hello from main.js");
+```
+
+3. Before you can see this message in your web page you need to embed the Javascript file in the HTML document using the <script> element. VS Code users should open critical-design/index.html and add the following element just before the closing </body> tag, so the code executes after the document has loaded. 
+
+```html
+<script src="assets/js/main.js"></script>
+```
+
+4. Save index.html and preview your work in Chrome. Open the DevTools Console (be sure to navigate to the Console) to confirm the message appears.
+
+
+
 ![Javascript event listener diagram shows the path from user to event to listener to handler.](images/03/03-28-JS-event-handlers.png)
 Figure 3.28 An event can be initiated by a user (e.g. click, keypress, mouseover, mouseout, scroll, etc.) or something happening on the web page (like when it finishes loading or catches an error). An event listener “listens” for the event to happen, then calls an event handler which runs code in response to the event. Much of the time “listener” and “handler” are interchangeable, since they need to work together to respond to events.
 
 
 
 
-<!-- missing image -->
-<!-- ![xxxxx](images/03)
+![xxxxx](images/03/03-29-devtools.png)
 Figure 3.29 DevTools will highlight a target element if you hover over the line in the Console. This can be handy for debugging when you need to confirm that a selector is working.
-ALT: Screenshot of DevTools highlighting a target element when the mouse is hovering over the line in the Console. -->
+ALT: Screenshot of DevTools highlighting a target element when the mouse is hovering over the line in the Console.
 
 
 
