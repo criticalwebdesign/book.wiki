@@ -540,6 +540,18 @@ Github Codespaces, like https://github.dev or https://vscode.dev/ lets you edit 
 
 
 
+### Install Live Server for VS Code
+
+When you view code stored on your computer with a browser it accesses your page using a `file:///` url. This is fine for basic websites, but presents issues when you want to use data in your project (see CORS in Chapter 9) or do local accessibility testing with a browser extension. Plus, it is time consuming to push each potential fix to Github Pages and wait to retest. A local server (a.k.a. **localhost**) lets you simulate your code on a live website. You could install a server on your computer, but it's quicker to use a Live Server extension for VS Code. 
+
+1. In VS Code, go to View > Extensions
+1. Search for "Live Server" (we like [one by Ritwick Dey](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer), but they all generally offer the same functionality) and then click Install.
+1. Right click on any HTML page and choose Open with **Live Server**. This will open your file using a temporary local server using a localhost address (127.0.0.1 is the address that a computer uses to communicate with itself).
+1. As you edit and save your file the server will detect changes and automatically refresh your page!
+
+
+
+
 
 
 
