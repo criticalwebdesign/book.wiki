@@ -174,6 +174,23 @@ ALT: Screenshot of the final project file in the browser.
 
 
 
+
+> **Best Practices: ARIA**
+> One method for making HTML documents accessible that we do not explore in this exercise is the use of ARIA roles for clarifying HTML elements or features that are not already well-defined for the browser. As we noted in the aiga.org discussion above, much of the time it would be better to simply use the semantic HTML already available. In fact, this is so often the case, that it is also a best practice. The Mozilla documentation for ARIA includes the following statements from the W3 specification about the importance of semantic HTML and its priority over ARIA landmarks: The first rule of ARIA use is, "If you can use a native HTML element or attribute with the semantics and behavior you require already built in, instead of repurposing an element and adding an ARIA role, state or property to make it accessible, then do so." Read more at https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA 
+
+
+
+
+
+
+> **Best Practice: Process of Elimination**
+> If ever you are coding and run into a hard to solve problem, consider using a process of elimination to find your issue. This can be done in HTML, CSS, JS or any code language (or a situation in life) by disabling or removing factors which make it hard to detect an issue. For example, say you are working on the prompt from this chapter and for some reason you cannot make the background fill the whole page
+
+
+
+
+
+
 ## Related
 
 - https://arstechnica.com/uncategorized/2008/08/target-to-pay-6-million-to-settle-site-accessibility-suit/

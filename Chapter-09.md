@@ -49,6 +49,23 @@ Figure 9.7 Example server access logs from https://iknowwhereyourcatlives.com sh
 ALT 9.7 
 
 
+### Exercise 9.1.1 View Requests & Server Logs
+
+> Note: While the information in this tutorial generally still holds true, [you can't perform it with Glitch any longer](https://www.theverge.com/news/673457/glitch-coding-platform-shutting-down) [😢](https://blog.glitch.com/post/changes-are-coming-to-glitch/)
+
+View a server log file and the corresponding response and request headers inside DevTools to learn how data is captured for analytics.
+
+1. Open Glitch's “Hello World” site https://glitch.com/edit/#!/remix/glitch-hello-website 
+1. At the bottom, click Preview and choose "Preview in a new window"
+1. Arrange (detach the tab if necessary) and resize these two browser windows so you can see the Glitch editor and preview simultaneously.
+1. In the Glitch editor window, click LOGS to open the server logs.
+1. In the Glitch preview window, open DevTools and select the Network tab.
+1. Reload the preview window and watch as the browser sends a request to the Glitch server, which logs the date, time, and type of the request, along with the filename, response code, and details about the client. In Figure 9.8 you can see we are using Chrome on MacOS 10.15. Note that Glitch's server operates using a software proxy, so instead of displaying your IP address as it does in most logs (Figure 9.7), it shows the request coming from `127.0.0.1` or `localhost` which is the address computers use to refer to themselves. 
+1. Look at the DevTools in the preview window and find the waterfall graphic showing all the responses and how long each took from the request until they were received. Make sure "All" is checked in the filtering method or reload the page if you don't see them. 
+1. Select one of the files from the response list and examine the metadata that appears under the Headers tab on the right. The request headers include the URL, method, status code, and other information, while the response headers tell you the content type, server, and more.
+
+
+
 ![xxxxx](images/09/09-08-glitch-server-logs.png)
 Figure 9.8 The Glitch server logs (left) and site preview(right) with DevTools showing the server request and response for all the files of the web page.
 
