@@ -49,9 +49,9 @@ Figure 9.7 Example server access logs from https://iknowwhereyourcatlives.com sh
 ALT 9.7 
 
 
-### Exercise 9.1.1 View Requests & Server Logs
+### Activity: View Requests & Server Logs
 
-> Note: While the information in this tutorial generally still holds true, [you can't perform it with Glitch any longer](https://www.theverge.com/news/673457/glitch-coding-platform-shutting-down) [😢](https://blog.glitch.com/post/changes-are-coming-to-glitch/)
+> Note: While the information in this tutorial generally still holds true, [Glitch has moved on.](https://www.theverge.com/news/673457/glitch-coding-platform-shutting-down) [😢](https://blog.glitch.com/post/changes-are-coming-to-glitch/)
 
 View a server log file and the corresponding response and request headers inside DevTools to learn how data is captured for analytics.
 
@@ -160,41 +160,12 @@ ALT A diagram showing how the contents of a dynamic website arrive in the browse
 
 
 
-![Screenshot showing the returned message in JSON format.](images/09/09-21-test-api.png)
-Figure 9.21 Our project returns JSON data from the API.
- 
-
-
-![Charts showing synchronous vs. asynchronous wait times in bright hues on a black background.](images/09/09-22-sync-async-compared.png)
-Figure 9.22 The performance benefits from using asynchronous code are visible on these side-by-side charts.
- 
-
-
-![Chart showing the concept of a promise chain in planning a meet-up to ride bikes.](images/09/09-23-request-response.png)
-Figure 9.23 The work day is almost over and you want to go ride bikes with your friends. You reach out to see who is available (three requests) and wait for a reply. Of the three you ask, Sam cannot ride (promise rejected), Letícia can go at 3:45pm, and Angel can meet at 4:30pm (two promises pending). You do other work while you wait, perhaps finishing the section of a chapter you are writing, and then head out to meet each friend who resolves their promise by arriving at the trailhead.
-
-
-
-### Bad Password API
-
-![Screenshot of the Bad Password API web page.](images/09/09-24-bad-password-api-finished-1.png)
-Figure 9.24 By completing the modules in Chapter 9 you will produce a Bad Password API.
-
-- Async Javascript https://codepen.io/owenmundy/pen/MWRJxjK
-- https://bad-password-api.glitch.me/api
-- https://glitch.com/edit/#!/bad-password-api
-- https://github.com/omundy/bad-password-api-starter
-- https://bad-password-api.glitch.me/api/common
-- https://bad-password-api.glitch.me/api/custom?params=pets,dates
 
 
 
 
 
-
-
-
-## Data Privacy
+### Data Privacy
 
 - Jamie Wilkinson and Greg Leuch (fffff.at) [Google Alarm extension](https://fffff.at/google-alarm/) 
 - Ben Grosser [Facebook Demetricator](https://bengrosser.com/projects/facebook-demetricator/)
@@ -205,7 +176,7 @@ Figure 9.24 By completing the modules in Chapter 9 you will produce a Bad Passwo
 - https://pointerpointer.com/ 
 
 
-## Javascript Prototype
+### Javascript Prototype
 
 Objects are commonly used to represent the properties and behaviors of entities in a programming model called **Object Oriented Programming (OOP)**. OOP languages use predefined classes and inheritance to derive behavior. For example, all objects of a car class will have wheels and headlights that turn on, which are inherited by its child classes that define more specific properties. 
 
@@ -258,9 +229,31 @@ new Date()
 
 
 
-## Install Node
 
-Here's a basic install process for Node.js. While you can download and run a [prebuilt installer](https://nodejs.org/en/download) we prefer using NVM (Node Version Manager) to let you manage and upgrade your installation later:
+## 9.4 Create a Bad Password API
+
+
+
+### Bad Password API
+
+![Screenshot of the Bad Password API web page.](images/09/09-24-bad-password-api-finished-1.png)
+Figure 9.24 By completing the modules in Chapter 9 you will produce a Bad Password API.
+
+- Async Javascript https://codepen.io/owenmundy/pen/MWRJxjK
+- https://bad-password-api.glitch.me/api
+- https://glitch.com/edit/#!/bad-password-api
+- https://github.com/omundy/bad-password-api-starter
+- https://bad-password-api.glitch.me/api/common
+- https://bad-password-api.glitch.me/api/custom?params=pets,dates
+
+
+
+
+
+
+### Install Node
+
+A basic install process for Node.js. While you can download and run a [prebuilt installer](https://nodejs.org/en/download) we prefer using NVM (Node Version Manager) to let you manage and upgrade your installation later:
 
 1. Install NVM with Homebrew (Mac only) or run the [Node NVM install scripts](https://nodejs.org/en/download/package-manager) (all platforms) one line at a time on the command line.
 
@@ -298,6 +291,68 @@ console.log(greeting);
 ```bash
 node index.js
 ```
+
+
+
+
+
+6. To make Node run continuously, listening for requests to the API, you'll need to install additional code. Click on the file called `package.json` and find the property named **dependencies**. Every Node.js project has a package.json which lists the libraries the project uses, as well as other metadata. 
+
+
+> **Pro Tip: NPM Install**
+If you are following along on your own computer, you would run `npm install` in the Terminal to install package.json dependencies. NPM will download and install the packages into a specially-named folder called `node_modules`, which Node can access simply with the `import` command. Note that there are several Node package managers, but NPM is a popular choice. 
+
+
+7. Also note that package.json has a "main" property which tells NPM the default file to run for this project. Click on that file. While Node can be used for many purposes, `server.js` imports and uses a web framework (that you just installed with NPM) called [Fastify](https://fastify.dev) that will run continuously, accepting requests to the API and returning new data. The code in this file is boilerplate language required to start the application server but we added comments to explain what is happening. Notice the line that imports another Javascript file called routes.js that contains all the routes (the URLs for the API endpoints) that you will create.
+
+8. Open the `routes.js` file and you will see the following code. This is a function expression (see Chapter 6 on the wiki) that uses the async declaration (which we describe in next section) and a "fat arrow" syntax. As you saw in server.js this function is imported from the `routes.js` file (`import routes from "./routes.js"`) and used to define the endpoints for the API. The second line, that exports the routes function, makes that possible.
+
+```js
+const routes = async (server, options) => {
+};
+export default routes;
+```
+
+9. Add this code to create your first endpoint. It will accept `GET` requests to the URL "/api" (the domain name + "/api"). The callback function uses the `server` parameter to send a simple reply, the number `123`. 
+
+```js
+const routes = async (server, options) => {
+    server.get("/api", function (request, reply) {
+        reply.send(123);
+    });
+};
+export default routes;
+```
+
+> **Author Note** You can always compare your API endpoint values with our original https://bad-password-api.glitch.me/api and the source code of the project https://glitch.com/edit/#!/bad-password-api  
+
+
+10. If you open a new browser window and type the custom name that Glitch gave your project and "/api" you should see that the server is accepting requests to that endpoint. 
+11. To make Fastify return a JSON file, simply restructure the value so it's wrapped in curly braces and assigned to a property (Figure 9.21). In the next exercise you will modify the client side code to get the data from this test API endpoint.
+
+```js
+server.get("/api", function (request, reply) {
+  reply.send({ message: 123 });
+});
+```
+
+
+![Screenshot showing the returned message in JSON format.](images/09/09-21-test-api.png)
+Figure 9.21 Our project returns JSON data from the API.
+ 
+
+
+![Charts showing synchronous vs. asynchronous wait times in bright hues on a black background.](images/09/09-22-sync-async-compared.png)
+Figure 9.22 The performance benefits from using asynchronous code are visible on these side-by-side charts.
+ 
+
+
+![Chart showing the concept of a promise chain in planning a meet-up to ride bikes.](images/09/09-23-request-response.png)
+Figure 9.23 The work day is almost over and you want to go ride bikes with your friends. You reach out to see who is available (three requests) and wait for a reply. Of the three you ask, Sam cannot ride (promise rejected), Letícia can go at 3:45pm, and Angel can meet at 4:30pm (two promises pending). You do other work while you wait, perhaps finishing the section of a chapter you are writing, and then head out to meet each friend who resolves their promise by arriving at the trailhead.
+
+
+
+
 
 
 

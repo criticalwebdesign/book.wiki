@@ -86,10 +86,10 @@ https://github.com/criticalwebdesign/book/blob/main/01-networks/examples/example
 
 ### 👉 Create a Web Page with Codepen
 
-Code playgrounds like https://github.dev, https://codepen.io, or https://glitch.com make it easy to test and share HTML, CSS, and Javascript in a “web environment.”
+Code playgrounds like https://github.dev or https://codepen.io make it easy to test and share HTML, CSS, and Javascript in a “web environment.”
 
 ![HTML, CSS, and Javascript in a new codepen.](images/00/00-02-code-playground.png)
-Code playgrounds like https://codepen.io or https://glitch.com make it easy to test and share HTML, CSS, and Javascript in a “web environment.”
+Code playgrounds like https://codepen.io make it easy to test and share HTML, CSS, and Javascript in a “web environment.”
 
 
 1. In Chrome, go to https://codepen.io
@@ -560,9 +560,7 @@ When you view code stored on your computer with a browser it accesses your page 
 
 ## Glitch.com
 
-
-
-
+> Note: While the information in this tutorial generally still holds true, [Glitch has moved on.](https://www.theverge.com/news/673457/glitch-coding-platform-shutting-down) [😢](https://blog.glitch.com/post/changes-are-coming-to-glitch/)
 
 
 
@@ -647,6 +645,7 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
 	- Add assets to your Glitch project by pressing the plus icon (+) 
 	- Assets are stored in the cloud so they have a special URL. Click Assets then click on an image to get the path to a file, like `https://cdn.glitch.global/8089e117-cfae-4f3f-b173-b5be4335806f/illustration.png?v=1705516038425`, which you can use to reference images in your code.
 - When building pages in the Glitch editor we recommend closing the built-in Preview Pane and choosing “Preview in a new window” so that you can see only the Console messages related to your page in the DevTools. We encourage readers to prioritize viewing their work where the people would normally access it (in the web browser).
+<!-- 
 - Remix any of our Glitch starter projects. Make sure you are logged in to Glitch or you may see an error message!
 	- <a href="https://glitch.com/edit/#!/cwd-chapter02">cwd-chapter02</a>
     - <a href="https://glitch.com/edit/#!/cwd-chapter03">cwd-chapter03</a> - You will already have main.js
@@ -654,7 +653,9 @@ Glitch is user-friendly, free to use, and provides sample or starter code that i
     - <a href="https://glitch.com/edit/#!/cwd-chapter05">cwd-chapter05</a>
     - <a href="https://glitch.com/edit/#!/cwd-chapter06">cwd-chapter06</a> - The index page only contains a heading labeling it a blank starter page. The code you will write is exemplified in the haiku.html file you will find in the example folder.
     - <a href="https://glitch.com/edit/#!/cwd-chapter07">cwd-chapter07</a>
-    - <a href="https://glitch.com/edit/#!/cwd-chapter08">cwd-chapter08</a> (8.1) and <a href="https://cwd-chapter08.glitch.me/module02.html">8.2</a>
+    - <a href="https://glitch.com/edit/#!/cwd-chapter08">cwd-chapter08</a> (8.1) and <a href="https://cwd-chapter08.glitch.me/module02.html">8.2</a> 
+	
+-->
 
 
 <!-- </details> -->

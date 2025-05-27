@@ -237,6 +237,8 @@ Figure 10.23 The International Pussycats (in-progress) is a virtual post-punk ba
 
 ## Glitch Starter Projects
 
+> Note: [Glitch has moved on.](https://www.theverge.com/news/673457/glitch-coding-platform-shutting-down) [😢](https://blog.glitch.com/post/changes-are-coming-to-glitch/)
+
 - https://glitch.com/discover 
 - https://glitch.com/@glitch 
 - "Hello World" https://glitch.com/edit/#!/glitch-hello-website 
