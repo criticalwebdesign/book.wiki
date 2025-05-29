@@ -49,6 +49,16 @@ A list of accessibility testing tools that we found to be helpful and intuitive:
 
 
 
+### Best Practices: WAVE caveats
+
+- This initial display of the WAVE tool and resulting addition of icons and manipulation of web page elements, we found, took some getting used to. However, WAVE is an industry standard that provides potentially valuable feedback regardless of issues we found as of December 2023: 
+- The WAVE interface almost always breaks the page layout which makes it messy and hard to use. 
+- The design of the WAVE interface itself could be improved. It does not make good use of whitespace, the Summary items are not hotlinked to their respective areas in the tabbed menu, nor does it make a clear distinction between which items are positive or negative accessibility findings on the page.  
+- The icons WAVE uses, which contain tiny miniature icons attached to the bottom right (meant to communicate errors, warnings, and everything else) could be greatly improved to make them more readable, cohesive, and potentially, changed to overlay the page instead of interrupting (and breaking) the HTML flow.
+- We also found WAVE recommendations to be inconsistent across installations. xtine found "structural tag" warnings with the module 7.3 start file, but Owen encountered none of these regardless of testing using the same file, browser, and operating system. 
+
+
+
 ![xxxxx](images/07/07-05-WAVE-viewFromHere.png)
 Figure 7.5 This screenshot of WAVE’s summary from October 2023 shows errors and alerts drawing attention to elements one could adjust to achieve greater accessibility. 
 ALT A screenshot of WAVE in action, providing a summary for the AIGA Our Story page.
