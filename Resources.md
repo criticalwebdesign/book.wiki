@@ -25,6 +25,12 @@
 - Dmitry Fadeyev [10 Usability Findings and Guidelines](http://www.smashingmagazine.com/2009/09/24/10-useful-usability-findings-and-guidelines/)
 - Jakob Nielsen [Top Ten (Enduring) Mistakes in Web Design](https://www.nngroup.com/articles/top-10-enduring/)
 
+
+
+
+
+
+
 ## Git
 
 - https://www.w3schools.com/git/default.asp
@@ -36,11 +42,19 @@
 - Wikis https://github.com/MyHoneyBadger/awesome-github-wiki?tab=readme-ov-file
 
 
+
+
+
+
+
 ## Web Development
 
 - W3 School [Web Development Roadmap](https://www.w3schools.com/whatis/default.asp)
 - [Beginner's Roadmap to Web Development](https://coder-coder.com/wp-content/uploads/2019/08/roadmap-development-infographic.jpg)
 - roadmap.sh [frontend](https://roadmap.sh/frontend) and [backend](https://roadmap.sh/backend)
+
+
+
 
 
 ## HTML CSS
@@ -50,11 +64,9 @@
 
 
 
-## Bootstrap
 
-- https://getbootstrap.com/
-- https://www.w3schools.com/bootstrap5/index.php
-- Sam Norton [Understanding Bootstrap 5 Layout](https://designmodo.com/bootstrap-5-layout/)
+
+
 
 
 ## Javascript
@@ -67,14 +79,25 @@
 - https://youmightnotneedjquery.com
 
 
+
+
+
+
 ## JSON
 
 - https://www.w3schools.com/js/js_json_intro.asp
 
 
+
+
+
 ## Command Line
 
 - https://omundy.github.io/learn-computing/slides/command-line.html
+
+
+
+
 
 
 ## Node.js
@@ -84,8 +107,17 @@
 
 
 
+## Databases
 
-## SQLite
+
+### MongoDB
+
+- https://www.mongodb.com/
+- https://www.mongodb.com/products/platform/atlas-database
+- https://www.w3schools.com/mongodb/
+
+
+### SQLite
 
 - https://www.w3schools.com/sql/default.asp
 - https://www.codecademy.com/catalog/language/sql
@@ -96,7 +128,18 @@
 
 ## Libraries
 
+
+
+
+
+### Bootstrap
+
 - https://getbootstrap.com/
+- https://www.w3schools.com/bootstrap5/index.php
+- Sam Norton [Understanding Bootstrap 5 Layout](https://designmodo.com/bootstrap-5-layout/)
+
+
+
 - https://get.foundation/
 - https://vanillacss.com/
 - https://purecss.io/
@@ -125,13 +168,13 @@
 - https://patterns.helloyes.dev/
 
 
-## Color
+### Color
 
 - https://coolors.co/palettes/trending
 - https://colorbrewer2.org/
 
 
-## Sound
+### Sound
 
 - https://tonejs.github.io/
 - https://github.com/Theodeus/tuna
