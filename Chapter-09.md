@@ -137,6 +137,39 @@ API Tools
 
 
 
+### Exercise 9.2.1 Test an API 
+
+In this exercise you’ll learn to test APIs. There are hundreds of free APIs that offer a wealth of functionality and data for you to use in your projects. Some APIs require you to register and send requests along with a special key to prevent abuse, but there are plenty of public APIs you can use as well.
+
+1. We will use this free API that offers facts about cats. You should always refer to an API's documentation, in this case [catfact.ninja](https://catfact.ninja), to learn about the **endpoints**, or specific URLs used to access particular information. Open the following link in a web browser and you should see a simple JSON document, organized by `key:value` relationships: [catfact.ninja/fact](https://catfact.ninja/fact)
+2. Install the [JSON Formatter extension](http://criticalwebdesign.github.io#json-formatter) for Chrome criticalwebdesign.github.io#json-formatter to make it easier to read JSON data in the browser, and reload the cat fact API (Figure 9.17).
+
+
+![xxxxx](images/09/09-17-cat-fact-api-1.png)
+Figure 9.17 A cat fact in JSON formatted with JSON Formatter. Fascinating.
+
+3. {JSON} Placeholder is a free "realistic" API for testing. For example, access the “users” endpoint to get a list of fake users: [jsonplaceholder.typicode.com/users](https://jsonplaceholder.typicode.com/users)
+4. While basic API testing can be as simple as viewing a web page, sometimes you may need special tools to send data or authenticate. For the next API we'll use a tool called REQBIN to send information with the API request that lets you mimic a web form’s POST request. The “Real REST API” [restful-api.dev](https://restful-api.dev/) we will use features endpoints that operate differently, depending on the HTTP verb you use in the request. Go to [reqbin.com](https://reqbin.com) and add the following URL in the field—watch out for errant spaces at the end of the URL. Send the request with GET selected in the dropdown and you'll see a list of devices.
+
+[`https://api.restful-api.dev/objects`](https://api.restful-api.dev/objects)
+
+5. Change the dropdown to POST, and then under content tab type or paste the following JSON data. Feel free to change the value of any property. Press Send and your data will be sent to the API and then returned with an additional id property. Copy the value of the id.
+
+```json
+{
+   "name": "Owen's Computer",
+   "data": {
+      "year": 2024,
+      "color": "Sparkleberry"
+   }
+}
+```
+
+6. Open a new browser tab and add the id you copied to the end of the following URL after the equal sign and press return. You should see the data you sent with the first request. Here is the one we sent: [criticalwebdesign.github.io#restful-api](http://criticalwebdesign.github.io#restful-api) (Figure 9.18).
+
+```
+https://api.restful-api.dev/objects?id=
+```
 
 
 
@@ -245,6 +278,54 @@ Figure 9.24 By completing the modules in Chapter 9 you will produce a Bad Passwo
 - https://github.com/omundy/bad-password-api-starter
 - https://bad-password-api.glitch.me/api/common
 - https://bad-password-api.glitch.me/api/custom?params=pets,dates
+
+
+
+
+
+
+
+### Full-stack instructions
+
+1. Now that you are getting data from an API into the web page, add a new endpoint to return a common password. In `routes.js` you'll notice we are importing data and functions from a file called `data.js`. If you look at `data.js` you'll see it contains lists of potential words to use in new custom passwords. The property named common is a list of the most `common` passwords that have been hacked. Add this new endpoint to return data from this list inside `routes.js` under the previous route.
+
+```js
+const routes = async (server, options) => {
+    server.get("/api", function (request, reply) {
+        reply.send({ message: 123 });
+    });
+    server.get("/api/common", async function (request, reply) {
+    reply.send({ message: functions.randomFromArray(data.common) }); 
+};
+```
+
+2. Test this endpoint by viewing your project `URL + /common`. You can see our example here: https://bad-password-api.vercel.app/ Refreshing the page returns a new, terrible password.
+3. In `data.js` you saw other collections of popular terms used in easy-to-hack passwords. Let's add an endpoint that uses them. Add the following code beneath the other endpoints inside routes. This will use the existing `returnPassword()` function to check the parameters and return appropriate random phrases from the hacked passwords list.
+
+```js
+server.get("/api/custom", async function (request, reply) {
+    reply.send({ message: returnPassword(request.query.params) });
+});  
+```  
+
+4. In a new tab, visit your `URL + /api/custom?params=pets,dates` (or any other combination of these parameters) to see the new passwords. For example: https://bad-password-api.glitch.me/api/custom?params=pets,dates 
+
+
+
+
+
+
+
+
+
+
+
+### 9.3.1 Node.js & NPM
+
+We’ve mentioned Node.js already a few times, and rightly so. With Node installed, you can run Javascript on your computer or a web server and tap into unlimited functionality, build applications that can read and write to databases, create and manipulate files, communicate with other servers, and so much more. Node.js also includes the Node Package Manager (NPM), a tool that automatically installs and manages Javascript libraries you can use in your projects. We used Vercel in the book because it is a platform that provides scalable full stack server capabilities that include a completely free tier. This means you can use Vercel to host static or dynamic websites using Node.js. 
+
+Installing and running Node on your local machine is standard practice in professional web development, to not only test your full-stack applications on your machine, but to automate and speed up your development. For example, you can use Grunt.js with Node to test, minify, and validate your project code every time you save a file. Node.js can also run scripts that set up and populate new projects or databases with components and data. We've included instructions to install Node.js in the chapter 9 wiki if you would like to experiment. If you are building this project from this chapter on your own machine you can clone this repository: github.com/omundy/bad-password-api-starter
+
 
 
 

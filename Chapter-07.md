@@ -1,9 +1,9 @@
 
-Links, references, and footnotes from Chapter 7 Ethical Design
+Links, references, and footnotes from Chapter 7 Ethical by Design
 
 
 
-## Context - Ethical Design
+## Context - Ethical by Design
 
 In Chapter 7 we turn to accessibility and inclusion as goals of ethical design. We explore and offer examples of “deceptive design” (formerly dark patterns) such as Hidden Costs, Confirm Shaming, and Disguised Ads, and discuss alternatives to such practices. Readers will learn how to identify and test for accessibility using the WAVE Web Accessibility Evaluation Tools, as well as best practices for coding with accessibility in mind. 
 

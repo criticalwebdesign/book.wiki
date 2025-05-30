@@ -32,7 +32,7 @@ Related content, references, and inspiration to accompany the book.
 - [Chapter 04 On the Grid](Chapter-04)
 - [Chapter 05 Usability & Forms](Chapter-05)
 - [Chapter 06 Off the Grid](Chapter-06)
-- [Chapter 07 Ethical Design](Chapter-07)
+- [Chapter 07 Ethical by Design](Chapter-07)
 - [Chapter 08 Generative Design](Chapter-08)
 - [Chapter 09 Data Tracking](Chapter-09)
 - [Chapter 10 Design & Power](Chapter-10)
