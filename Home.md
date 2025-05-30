@@ -39,6 +39,12 @@ Related content, references, and inspiration to accompany the book.
 - [Chapter 11 Distribution](Chapter-11)
 
 
+## Critical Web Design Index
+
+
+Description and link
+
+
 ## Resources
 
 A collection of [links and resources for the whole book](Resources)
