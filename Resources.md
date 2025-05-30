@@ -91,40 +91,6 @@
 
 
 
-## Command Line
-
-- https://omundy.github.io/learn-computing/slides/command-line.html
-
-
-
-
-
-
-## Node.js
-
-- https://www.w3schools.com/nodejs/default.asp
-- https://www.codecademy.com/learn/learn-node-js
-
-
-
-## Databases
-
-
-### MongoDB
-
-- https://www.mongodb.com/
-- https://www.mongodb.com/products/platform/atlas-database
-- https://www.w3schools.com/mongodb/
-
-
-### SQLite
-
-- https://www.w3schools.com/sql/default.asp
-- https://www.codecademy.com/catalog/language/sql
-- https://sqlitetutorial.net/sqlite-commands
-- https://www.digitalocean.com/community/tutorials/how-to-use-sqlite-with-node-js-on-ubuntu-22-04
-
-
 
 ## Libraries
 
@@ -159,10 +125,17 @@
 
 ## Assets
 
+## Text
+
+- https://fonts.google.com/
 - https://loremipsum.io/
 - https://saganipsum.com/
 - https://hipsum.co/
 - https://cupcakeipsum.com/
+
+
+## Images
+
 - https://thenounproject.com/
 - https://fontawesome.com/search?m=free&o=r
 - https://patterns.helloyes.dev/
@@ -179,6 +152,46 @@
 - https://tonejs.github.io/
 - https://github.com/Theodeus/tuna
 - https://beepjs.com/
+
+
+
+
+
+
+
+## Command Line
+
+- https://omundy.github.io/learn-computing/slides/command-line.html
+
+
+
+
+
+
+## Node.js
+
+- https://www.w3schools.com/nodejs/default.asp
+- https://www.codecademy.com/learn/learn-node-js
+
+
+
+## Databases
+
+
+### MongoDB
+
+- https://www.mongodb.com/
+- https://www.mongodb.com/products/platform/atlas-database
+- https://www.w3schools.com/mongodb/
+
+
+### SQLite
+
+- https://www.w3schools.com/sql/default.asp
+- https://www.codecademy.com/catalog/language/sql
+- https://sqlitetutorial.net/sqlite-commands
+- https://www.digitalocean.com/community/tutorials/how-to-use-sqlite-with-node-js-on-ubuntu-22-04
+
 
 
 
