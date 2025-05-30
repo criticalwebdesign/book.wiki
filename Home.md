@@ -13,7 +13,6 @@ Related content, references, and inspiration to accompany the book.
 - 👉 Chapter examples can be found in the [main repository](https://github.com/criticalwebdesign/book)
 - ⚠️ Find an issue in the book? [Check the errata](https://github.com/criticalwebdesign/book/blob/main/errata.md) or let us know in the discussion
 - 🙌 Want to share or 💬 ask a question? [Join the discussion](../discussions)
-- 💡 See the [Critical Web Design Index](https://criticalwebdesign.github.io/index/) for inspiration
 
 
 <!-- 
@@ -21,6 +20,10 @@ Related content, references, and inspiration to accompany the book.
 -->
 
 
+
+## Critical Web Design Index
+
+💡 See the [Critical Web Design Index](https://criticalwebdesign.github.io/index/) for inspiration
 
 
 ## Chapters
@@ -38,11 +41,6 @@ Related content, references, and inspiration to accompany the book.
 - [Chapter 10 Design & Power](Chapter-10)
 - [Chapter 11 Distribution](Chapter-11)
 
-
-## Critical Web Design Index
-
-
-Description and link
 
 
 ## Resources
