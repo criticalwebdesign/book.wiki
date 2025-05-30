@@ -6,7 +6,7 @@ Links, references, and footnotes from Chapter 9 Data Tracking
 
 ## Context - Data Tracking
 
-Chapter 9 focuses on data as part of the networked landscape that is surveilled, bought, and sold, including a discussion of cookies, browser fingerprinting, and advertising business models. The modules guide readers to create a “Bad Password API” using Node.js and Fastify on Glitch.
+Chapter 9 focuses on data as part of the networked landscape that is surveilled, bought, and sold, including a discussion of cookies, browser fingerprinting, and advertising business models. 
 
 
 ![xxxxx](images/09/09-01-termsandconditions.png)
@@ -30,7 +30,6 @@ Figure 9.5 Joelle Dietrick and Owen Mundy, Tally Saves the Internet, 2021. https
 ## 9.1 DevTools & Data
 
 
-- https://glitch.com/edit/#!/remix/glitch-hello-website
 - Ghostery Browser https://www.ghostery.com
 - Tor Project https://www.torproject.org/
 - https://geokitten.com
@@ -273,11 +272,11 @@ new Date()
 Figure 9.24 By completing the modules in Chapter 9 you will produce a Bad Password API.
 
 - Async Javascript https://codepen.io/owenmundy/pen/MWRJxjK
-- https://bad-password-api.glitch.me/api
-- https://glitch.com/edit/#!/bad-password-api
+- https://bad-password-api.vercel.app/api
+<!-- - https://glitch.com/edit/#!/bad-password-api -->
 - https://github.com/omundy/bad-password-api-starter
-- https://bad-password-api.glitch.me/api/common
-- https://bad-password-api.glitch.me/api/custom?params=pets,dates
+- https://bad-password-api.vercel.app/api/common
+- https://bad-password-api.vercel.app/api/custom?params=pets,dates
 
 
 
@@ -308,7 +307,7 @@ server.get("/api/custom", async function (request, reply) {
 });  
 ```  
 
-4. In a new tab, visit your `URL + /api/custom?params=pets,dates` (or any other combination of these parameters) to see the new passwords. For example: https://bad-password-api.glitch.me/api/custom?params=pets,dates 
+4. In a new tab, visit your `URL + /api/custom?params=pets,dates` (or any other combination of these parameters) to see the new passwords. For example: https://bad-password-api.vercel.app/api/custom?params=pets,dates 
 
 
 
@@ -405,7 +404,7 @@ const routes = async (server, options) => {
 export default routes;
 ```
 
-> **Author Note** You can always compare your API endpoint values with our original https://bad-password-api.glitch.me/api and the source code of the project https://glitch.com/edit/#!/bad-password-api  
+> **Author Note** You can always compare your API endpoint values with our original https://bad-password-api.vercel.app/api 
 
 
 10. If you open a new browser window and type the custom name that Glitch gave your project and "/api" you should see that the server is accepting requests to that endpoint. 

@@ -22,7 +22,6 @@ Chapter 11 is the coda to this text. We offer readers places where they might ex
 The following playgrounds and coding communities are terrific places to continue to play and experiment. While we are light-heartedly referring to this as an “exercise” we do not have distinct directions. Simply follow the URL and explore!
 
 - Take a look at projects from the community at Codepen Spark https://codepen.io  
-- Join a code jams at Glitch https://glitch.com  
 - Participate in a game jam at Itch https://itch.io or the Interactive Fiction Database https://ifdb.org 
 - Take a free Javascript course online with Codecademy https://www.codecademy.com 
 - Watch The Coding Train series by Daniel Shiffman https://www.youtube.com/channel/UCvjgXvBlbQiydffZU7m1_aw 
@@ -85,9 +84,8 @@ The following organizations have a legacy of bringing new digital and interactiv
 
 ### Servers and Hosting
 
-Glitch is unique, but there are other full-stack platforms with a free tier to know about.
+[Glitch](https://glitch.com) R.I.P. was unique, but there are other full-stack platforms with a free tier to know about.
 
-- https://glitch.com
 - https://vercel.com
 - https://codesandbox.io  
 - https://stackblitz.com

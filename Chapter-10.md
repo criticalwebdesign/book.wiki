@@ -199,7 +199,6 @@ Figure 10.18 The result of exercises in 10.2 is a map populated with fake data u
 
 ## 10.3 Using a Database
 
-- Remix our Big Feelings Starter https://glitch.com/edit/#!/big-feelings-starter project. 
 
 
 
@@ -216,7 +215,7 @@ Figure 10.21 Markers appear on the map for each feeling, seen in the console wit
 
 
 ![xxxxx](images/10/10-22-big-feelings-finished.png)
-Figure 10.22 The final version of the prompt for Chapter 10 can be found online https://big-feelings.glitch.me/ and the code is here https://glitch.com/edit/#!/big-feelings 
+Figure 10.22 The final version of the prompt for Chapter 10 can be found online https://big-feelings.vercel.app
 
 
 
@@ -226,7 +225,14 @@ Figure 10.23 The International Pussycats (in-progress) is a virtual post-punk ba
 
 
 
-## Glitch Tips
+
+## Other Tutorials 
+
+<details>
+<summary>Glitch (R.I.P.)</summary>
+
+
+### Glitch Tips
 
 - Check the status https://status.glitch.com/ 
 - Type `refresh` in the console to get a server to restart 
@@ -235,7 +241,7 @@ Figure 10.23 The International Pussycats (in-progress) is a virtual post-punk ba
 
 
 
-## Glitch Starter Projects
+### Glitch Starter Projects
 
 > Note: [Glitch has moved on.](https://www.theverge.com/news/673457/glitch-coding-platform-shutting-down) [😢](https://blog.glitch.com/post/changes-are-coming-to-glitch/)
 
@@ -249,13 +255,35 @@ Figure 10.23 The International Pussycats (in-progress) is a virtual post-punk ba
 - https://glitch.com/@storage
 
 
-## SQLite Tips
+
+</details>
+
+
+
+
+
+
+
+
+
+
+<details>
+<summary>SQLite</summary>
+
+
+
+### SQLite Tips
 
 - [SQLite](Resources#json)
 - Check a database file exists (in .data directory) `ls -la .data`
 - Delete (reset) a database `rm .data/sqlite.db` 
 - Dump a table `sqlite3 .data/sqlite.db "select * from People"`
 - Dump a table into an html file `sqlite3 .data/sqlite.db "select * from People" > export.html`
+
+
+
+
+</details>
 
 
 
