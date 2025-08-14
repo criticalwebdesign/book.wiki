@@ -104,29 +104,45 @@
 - https://www.w3schools.com/bootstrap5/index.php
 - Sam Norton [Understanding Bootstrap 5 Layout](https://designmodo.com/bootstrap-5-layout/)
 
-
+### UI
 
 - https://get.foundation/
 - https://vanillacss.com/
 - https://purecss.io/
-- https://fakerjs.dev/
 - https://pudding.cool/process/introducing-scrollama/
+
+
+### Visualization
+
 - https://d3js.org/
 - http://paperjs.org/
 - https://threejs.org/
 - https://p5js.org/
-- https://twinery.org/
 - http://runemadsen.github.io/rune.js/
 - https://two.js.org/
+
+
+
+### Maps
+
+- https://leafletjs.com/
 - http://geojson.io/
+
+
+### Debugging
+
 - https://jsonlint.com/
 - http://htmlpurifier.org/
 
 
+
+
 ## Assets
 
-## Text
+### Text
 
+- https://fakerjs.dev/
+- https://twinery.org/
 - https://fonts.google.com/
 - https://loremipsum.io/
 - https://saganipsum.com/
@@ -134,7 +150,7 @@
 - https://cupcakeipsum.com/
 
 
-## Images
+### Images
 
 - https://thenounproject.com/
 - https://fontawesome.com/search?m=free&o=r
