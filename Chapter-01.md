@@ -230,14 +230,6 @@ Mac: The Terminal application is already installed. Use Spotlight (Cmd+Space) to
 Windows: Install and then open Git Bash [gitforwindows.org](https://gitforwindows.org) We recommend using the default settings during the installation when prompted.
 Linux: [LXTerminal](https://www.raspberrypi.org/documentation/usage/terminal/) is already installed. Locate and open LXTerminal.
 
-> Glitch Tip: A Terminal Alternative
-> If you cannot install a terminal application (maybe you are in a university classroom where downloading applications is prohibitive), you can run the commands we discuss below in the Glitch terminal (Figure 1.18). Note, your username and home directory will be “app”.
-> ![Screenshot of Terminal on Glitch](images/01/01-19-glitch-terminal.png) 
-> Figure 1.18 Access the command line from the Terminal in Glitch using the button on the bottom panel. 
-
-
-
-
 
 
 
@@ -250,7 +242,7 @@ With your command line application open (Terminal or Git Bash) you should see a 
 Figure 1.19 A screenshot of the MacOS Terminal showing output from the whoami and pwd commands.
 
 
-Run each of the commands in Table 1.2.1 by typing them, one at a time, at the prompt, followed by pressing the return (Enter on Windows) key. Type them in the order in which they appear. For readers using Glitch, at the time of writing, most of the prompts were successful in the Terminal. 
+Run each of the commands in Table 1.2.1 by typing them, one at a time, at the prompt, followed by pressing the return (Enter on Windows) key. Type them in the order in which they appear. 
 If you make a mistake press backspace to change your input. At any time you can use Ctl+c (the two keys at the same time) to cancel a command.
 
 Command | Description
@@ -556,109 +548,6 @@ When you view code stored on your computer with a browser it accesses your page 
 
 
 
-
-
-## Glitch.com
-
-> Note: While the information in this tutorial generally still holds true, [Glitch has moved on.](https://www.theverge.com/news/673457/glitch-coding-platform-shutting-down) [😢](https://blog.glitch.com/post/changes-are-coming-to-glitch/)
-
-
-
-### Create a Website with Glitch
-
-Glitch is user-friendly, free to use, and provides sample or starter code that is easy to modify. In the following steps you will explore the Glitch interface then create and preview a new file.
-
-1. Create a free account on Glitch at https://glitch.com.
-2. Once you are logged in, press the “New Project” button. Select the first project type, “Glitch-hello-website” from the list.
-
-<img src="images/01/01-12-glitchNewProject.png" alt="Screenshot of the New Project menu on Glitch." width="400">
-<div><small>Starter app options on Glitch.</small></div>
-
-3. Notice the list of files on the left side panel. Read the contents of the first file you see, README.md, the common name used for a markdown (md) file that describes projects.
-4. Click on index.html to see the Glitch starter HTML file. There are more tags in this page than we have introduced in the chapter. Look for those we have already discussed, like the html, head, body, and p tags.
-5. Click the Preview button (located at the bottom of the browser window). While the preview pane in Glitch is handy, we recommend previewing the file in a new window which lets you drag the edges of the browser window to see how the page looks on different devices.
-6. Press the + icon next to the Files folder. Create a new file and name it hello.html then press the “Add This File” button.
-
-<img src="images/01/01-13-glitch-newFileCOMP.png" alt="Screenshot showing how to add a new file to a project on Glitch." width="500">
-
-7. In the hello.html document, to write the most basic code that produces “hello, world” in the browser, we will begin by adding the opening html tag. Type the word "html" between two angle brackets like so:
-
-```html
-<html></html>
-```
-
-8. Did you notice that Glitch adds the closing tag for you? Glitch, like other text editors, will autocomplete your tag. If it didn’t, you will need to manually type your closing tag, as you will see in our code snippet below. Now add the head section, including a title for the page (ours is “hello!”) and watch as Glitch closes tags that you open. Your code should look like this:
-
-```html
-<html>
-	<head>
-		<title>Hello!</title>
-	</head>
-</html>
-```
-
-> <b>Watch out!</b><br> Glitch will autocomplete tags when the code is written from left-to-right. If, for instance, you type the opening and closing angle brackets before typing the tag in between you may not see autocomplete in action.
-
-9. Add the body section of the page. Your final code will look like this:
-
-```html
-<html>
-	<head>
-		<title>Hello!</title>
-	</head>
-	<body>
-		<h1>Hello, World!</h1>
-	</body>
-</html>
-```
-
-10. When you preview your work in the browser, Glitch will default to the index.html page. To see the page you just coded, add its file path to the end of the URL. Our file is named “hello.html” so we will add that after the slash at the end of our path (Figure 1.14).
-
-11. Back in the Glitch editor, add the following code below the h1 tag. Return to the preview page in the browser and refresh the page using the reload button or Command+r.
-
-```html
-<h1>Hello, World!</h1> <p>My first page</p>
-```
-
-> <b>Pro Tip: Key Commands</b><br> As we noted in the introduction, we are writing this book using Mac OS. Thus, when we instruct readers to refresh with Command+r, Windows users will (usually) translate this instruction to Control+r. For more information, consult the Introduction.
-
-<img src="images/01/01-14-helloWorld.png" alt="Screenshot of hello.html in the browser showing the complete file path.">
-<div><small>Preview hello.html from the Glitch interface. Be sure to amend the file path in the browser if you want to preview any files other than index.html.</small></div>
-
-
-
-
-
-
-
-<!-- <details>
-<summary>Glitch Tips</summary> -->
-
-### Glitch Tips
-
-- Each new project created in Glitch will have a randomly selected project name assigned to it. **Choose Settings > Edit Project Details** to rename it.
-- Glitch automatically saves your files for you.
-- Press the “Prettier” button at the top of the Glitch interface to automatically format your code to make it easy to read and organized.
-- If the Glitch environment ever seems "glitchy" try refreshing the page to fix the issue. You can check the Glitch status at http://status.glitch.com
-- Glitch organizes files differently than a regular website. 
-	- Link to files in your project like so: `<link rel="stylesheet" href="/styles.css">`
-	- Add assets to your Glitch project by pressing the plus icon (+) 
-	- Assets are stored in the cloud so they have a special URL. Click Assets then click on an image to get the path to a file, like `https://cdn.glitch.global/8089e117-cfae-4f3f-b173-b5be4335806f/illustration.png?v=1705516038425`, which you can use to reference images in your code.
-- When building pages in the Glitch editor we recommend closing the built-in Preview Pane and choosing “Preview in a new window” so that you can see only the Console messages related to your page in the DevTools. We encourage readers to prioritize viewing their work where the people would normally access it (in the web browser).
-<!-- 
-- Remix any of our Glitch starter projects. Make sure you are logged in to Glitch or you may see an error message!
-	- <a href="https://glitch.com/edit/#!/cwd-chapter02">cwd-chapter02</a>
-    - <a href="https://glitch.com/edit/#!/cwd-chapter03">cwd-chapter03</a> - You will already have main.js
-    - <a href="https://glitch.com/edit/#!/cwd-chapter04">cwd-chapter04</a> - You will already have all cat images in your assets folder, you simply need to insert the path to the image (go to Assets > click the image icon and copy its link)
-    - <a href="https://glitch.com/edit/#!/cwd-chapter05">cwd-chapter05</a>
-    - <a href="https://glitch.com/edit/#!/cwd-chapter06">cwd-chapter06</a> - The index page only contains a heading labeling it a blank starter page. The code you will write is exemplified in the haiku.html file you will find in the example folder.
-    - <a href="https://glitch.com/edit/#!/cwd-chapter07">cwd-chapter07</a>
-    - <a href="https://glitch.com/edit/#!/cwd-chapter08">cwd-chapter08</a> (8.1) and <a href="https://cwd-chapter08.glitch.me/module02.html">8.2</a> 
-	
--->
-
-
-<!-- </details> -->
 
 
 

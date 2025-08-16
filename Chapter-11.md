@@ -84,12 +84,14 @@ The following organizations have a legacy of bringing new digital and interactiv
 
 ### Servers and Hosting
 
-[Glitch](https://glitch.com) R.I.P. was unique, but there are other full-stack platforms with a free tier to know about.
+Full-stack platforms with a free tier
 
 - https://vercel.com
 - https://codesandbox.io  
 - https://stackblitz.com
 - https://netlify.com
+- [Glitch](https://glitch.com) [R.I.P.](https://www.theverge.com/news/673457/glitch-coding-platform-shutting-down) [😢](https://blog.glitch.com/post/changes-are-coming-to-glitch/)
+
 
 
 ### Professional Practices

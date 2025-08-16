@@ -48,6 +48,8 @@ Figure 9.7 Example server access logs from https://iknowwhereyourcatlives.com sh
 ALT 9.7 
 
 
+<!-- 
+
 ### Activity: View Requests & Server Logs
 
 > Note: While the information in this tutorial generally still holds true, [Glitch has moved on.](https://www.theverge.com/news/673457/glitch-coding-platform-shutting-down) [😢](https://blog.glitch.com/post/changes-are-coming-to-glitch/)
@@ -64,9 +66,13 @@ View a server log file and the corresponding response and request headers inside
 1. Select one of the files from the response list and examine the metadata that appears under the Headers tab on the right. The request headers include the URL, method, status code, and other information, while the response headers tell you the content type, server, and more.
 
 
-
 ![xxxxx](images/09/09-08-glitch-server-logs.png)
-Figure 9.8 The Glitch server logs (left) and site preview(right) with DevTools showing the server request and response for all the files of the web page.
+Figure 9.8 The Glitch server logs (left) and site preview(right) with DevTools showing the server request and response for all the files of the web page. 
+
+-->
+
+
+
 
 
 ![Tan map on a blue background showing statistics about users at each location.](images/09/09-09-statcountermap.png)
@@ -273,13 +279,22 @@ Figure 9.24 By completing the modules in Chapter 9 you will produce a Bad Passwo
 
 - Async Javascript https://codepen.io/owenmundy/pen/MWRJxjK
 - https://bad-password-api.vercel.app/api
-<!-- - https://glitch.com/edit/#!/bad-password-api -->
 - https://github.com/omundy/bad-password-api-starter
 - https://bad-password-api.vercel.app/api/common
 - https://bad-password-api.vercel.app/api/custom?params=pets,dates
 
 
 
+
+
+
+
+
+
+
+### Prompt 9.3 (needs to change)
+
+If you inspect the contents of api/data.js you can see how the project uses comma-separated lists of words. Following methods used in the project, incorporate the list you created in Prompt 9.1 into the interface. Explore the articles linked there and experiment with new parameters. Or, make a fork of the project and create an entirely new generator!
 
 
 
@@ -315,15 +330,6 @@ server.get("/api/custom", async function (request, reply) {
 
 
 
-
-
-
-
-### 9.3.1 Node.js & NPM
-
-We’ve mentioned Node.js already a few times, and rightly so. With Node installed, you can run Javascript on your computer or a web server and tap into unlimited functionality, build applications that can read and write to databases, create and manipulate files, communicate with other servers, and so much more. Node.js also includes the Node Package Manager (NPM), a tool that automatically installs and manages Javascript libraries you can use in your projects. We used Vercel in the book because it is a platform that provides scalable full stack server capabilities that include a completely free tier. This means you can use Vercel to host static or dynamic websites using Node.js. 
-
-Installing and running Node on your local machine is standard practice in professional web development, to not only test your full-stack applications on your machine, but to automate and speed up your development. For example, you can use Grunt.js with Node to test, minify, and validate your project code every time you save a file. Node.js can also run scripts that set up and populate new projects or databases with components and data. We've included instructions to install Node.js in the chapter 9 wiki if you would like to experiment. If you are building this project from this chapter on your own machine you can clone this repository: github.com/omundy/bad-password-api-starter
 
 
 
@@ -450,7 +456,7 @@ See also: [Using Express.js with Vercel](https://vercel.com/guides/using-express
 1. Run `npm install`
 1. Start the app using `nodemon`
 
-#### Deploy on Vercel
+#### Connect to Vercel
 
 1. Quit the app (if still running) `CTL + C`
 1. Login to Vercel. Run `vercel login` and choose the method to login with arrow keys + return. It will complete in the browser. Return to the console and you will see `Congratulations! You are now logged in.`
@@ -460,6 +466,11 @@ See also: [Using Express.js with Vercel](https://vercel.com/guides/using-express
     1. Link to existing project `no` (unless you already set one up)
     1. What's your project's name? `bad-password-api`
     1. In which directory is your code located? `./`
+
+
+#### Deploy on Vercel
+
+
 1. Upload your project to Vercel `vercel` - This will create a private build you can access 
 1. Make it live `vercel --prod`
 
@@ -467,15 +478,8 @@ See also: [Using Express.js with Vercel](https://vercel.com/guides/using-express
 
 
 
+#### TO ADD
 
+https://vercel.com/docs/environment-variables
 
-
-
-
-## Resources
-
-- [HTML & CSS](Resources#html-css)
-- [Javascript](Resources#javascript)
-- [Node.js](Resources#nodejs)
-- [JSON](Resources#json)
 

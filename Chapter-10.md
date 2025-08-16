@@ -40,8 +40,8 @@ Other groups who encourage technology companies to consider the public good over
 
 ### Participation
 
-![xxxxx](images/10/10-02-Greatfire-Analyzer.png)
-Figure 10.2 The https://en.greatfire.org/analyzer shows which domains and keywords are blocked from within the "Great Firewall of China." Enter a website address and watch as the site attempts to access it from servers located within the People's Republic of China, to display a real-time report on the country's elaborate censorship network. The latest statistics about the number of blocked services (17,489 domains!) are saved to their database and displayed on the front page for the world to see. 
+![](images/10/10-02-Greatfire-Analyzer.png)
+The https://en.greatfire.org/analyzer shows which domains and keywords are blocked from within the "Great Firewall of China." Enter a website address and watch as the site attempts to access it from servers located within the People's Republic of China, to display a real-time report on the country's elaborate censorship network. The latest statistics about the number of blocked services (17,489 domains!) are saved to their database and displayed on the front page for the world to see. 
 
 Examples that involve crowdsourced information, user contributions, or other shared experiences.
 
@@ -72,8 +72,8 @@ Speedshow.net was created by Aram Bartoll as a reusable model to transform Inter
 
 
 
-![xxxxx](images/10/10-03-somebody-app.png)
-Figure 10.3 https://somebodyapp.com/ by Miranda July was a short lived but imaginative reconfiguration of critical engagement and interpersonal communication. 
+![somebodyapp](images/10/10-03-somebody-app.png)
+Figure 10.2 https://somebodyapp.com/ by Miranda July was a short lived but imaginative reconfiguration of critical engagement and interpersonal communication. 
 
 
 - Miranda July created Somebody https://somebodyapp.com, an app and messaging service that was, in her words, “half-app, half-human.” The app connected participants in similar geographic areas, letting them send messages, or deliver them for others in person, as a social service (Figure 10.3). The companion film she created offers the best description, representing the app like a cross between Uber and Craigslist, where a stranger (or you) can transmit a message (an apology, an endearment, a breakup) in person that might be difficult to do yourself. 
@@ -81,17 +81,17 @@ Figure 10.3 https://somebodyapp.com/ by Miranda July was a short lived but imagi
 - We Feel Fine (2005) http://wefeelfine.org created by Jonathan Harris and Sepandar Kamvar was an online project that visualized publicly-available text (blogs, social media, etc.) that started with the phrase “I feel …”
 
 
-![xxxxx](images/10/10-04-wefeelfine-madness-hires.jpg)
-Figure 10.4 Jonathan Harris and Sep Kamvar, We Feel Fine, “Madness,” http://wefeelfine.org. 
+![wefeelfine](images/10/10-04-wefeelfine-madness-hires.jpg)
+Figure 10.3 Jonathan Harris and Sep Kamvar, We Feel Fine, “Madness,” http://wefeelfine.org. 
 
-![xxxxx](images/10/10-05-wefeelfine-wff-movements.jpg)
-Figure 10.5 Jonathan Harris and Sep Kamvar, We Feel Fine, “Movements,” “Mobs (Age),” “Mobs,” and "Search Panel,” http://wefeelfine.org. 
+![wefeelfine](images/10/10-05-wefeelfine-wff-movements.jpg)
+Jonathan Harris and Sep Kamvar, We Feel Fine, “Movements,” “Mobs (Age),” “Mobs,” and "Search Panel,” http://wefeelfine.org. 
 
-![xxxxx](images/10/10-06-wefeelfine-wff-montage.jpg)
-Figure 10.6 Jonathan Harris and Sep Kamvar, We Feel Fine, “Madness,” http://wefeelfine.org. 
+![wefeelfine](images/10/10-06-wefeelfine-wff-montage.jpg)
+Jonathan Harris and Sep Kamvar, We Feel Fine, “Madness,” http://wefeelfine.org. 
 
-![xxxxx](images/10/10-07-wefeelfine-graph.png)
-Figure 10.7 Jonathan Harris and Sep Kamvar, We Feel Fine, “Emotional Graph,” http://wefeelfine.org. 
+![wefeelfine](images/10/10-07-wefeelfine-graph.png)
+Jonathan Harris and Sep Kamvar, We Feel Fine, “Emotional Graph,” http://wefeelfine.org. 
 
 
 
@@ -104,14 +104,14 @@ Figure 10.7 Jonathan Harris and Sep Kamvar, We Feel Fine, “Emotional Graph,”
 
 
 
-![xxxxx](images/10/10-08-queering-the-map-1.png)
-Figure 10.8 Queering the Map https://queeringthemap.com (2018) is a community-generated cartographic archive of queer experiences. Created by Lucas LaRochelle, the site catalogs, preserves, and locates the experiences of queer life, including encounters, collective action, and stories of coming out.
+![](images/10/10-08-queering-the-map-1.png)
+Figure 10.855 Queering the Map https://queeringthemap.com (2018) is a community-generated cartographic archive of queer experiences. Created by Lucas LaRochelle, the site catalogs, preserves, and locates the experiences of queer life, including encounters, collective action, and stories of coming out.
 
-![xxxxx](images/10/10-09-exhausting-a-crowd.png)
-Figure 10.9 Exhausting a Crowd (2015) https://exhaustingacrowd.com by Kyle McDonald is a web application that depicts detailed security camera footage upon which website visitors can add annotations synced with both the imagery and the time code of the video. The crowdsourced text laid over the 12 hours of repeating footage from various sites offers curious commentary which perfectly balances the opposing forces of surveillance vs privacy, looking vs being seen, and control vs pleasure that defines our information culture and public spaces.
+![](images/10/10-09-exhausting-a-crowd.png)
+Figure 10.5 Exhausting a Crowd (2015) https://exhaustingacrowd.com by Kyle McDonald is a web application that depicts detailed security camera footage upon which website visitors can add annotations synced with both the imagery and the time code of the video. The crowdsourced text laid over the 12 hours of repeating footage from various sites offers curious commentary which perfectly balances the opposing forces of surveillance vs privacy, looking vs being seen, and control vs pleasure that defines our information culture and public spaces.
 
-![xxxxx](images/10/10-10-pointerPointer.jpg)
-Figure 10.10 https://pointerpointer.com/ (2012) by Studio Moniker and Studio Puckey matches your mouse position to significant locations using a database of images. 
+![](images/10/10-10-pointerPointer.jpg)
+Figure 10.5 https://pointerpointer.com/ (2012) by Studio Moniker and Studio Puckey matches your mouse position to significant locations using a database of images. 
 
 
 ## Map Inspiration
@@ -133,22 +133,22 @@ Figure 10.10 https://pointerpointer.com/ (2012) by Studio Moniker and Studio Puc
 
 
 
-![xxxxx](images/10/10-11-big-feelings-diagram.png)
+![client server db](images/10/10-11-big-feelings-diagram.png)
 Figure 10.11 A diagram showing the relationship between client, server, and database for Big Feelings.
 
 
 
 
-![xxxxx](images/10/10-12-big-feelings-marker-tests.png)
-Figure 10.12 In our initial conversations about Big Feelings we imagined feelings as colorful bubbles on the map, and we wanted our map to feel mushy, like a bunch of big feelings indefinitely overlapping each other. We experimented with color (1), size (2), opacity and blending modes (3), and gradients (4), of the shapes on top of a map screenshot. 
+![mockups1](images/10/10-12-big-feelings-marker-tests.png)
+Figure 10.6 In our initial conversations about Big Feelings we imagined feelings as colorful bubbles on the map, and we wanted our map to feel mushy, like a bunch of big feelings indefinitely overlapping each other. We experimented with color (1), size (2), opacity and blending modes (3), and gradients (4), of the shapes on top of a map screenshot. 
 
 
-![xxxxx](images/10/10-13-big-feelings-color-tests.png)
-Figure 10.13 Once we knew we wanted to represent a list of feelings with associated colors we iterated on what those options would be and placed colored shapes on top of each other with various opacity levels and soft edges. We used common sentiments and selected colors by hand (1). xtine created a new, more contemporary version of the mood language (2). Owen used a gradient in Figma within a mask of circles to create a continuous gradient that spaced-out the color hues (3,4). 
+![color tests](images/10/10-13-big-feelings-color-tests.png)
+Figure 10.6 Once we knew we wanted to represent a list of feelings with associated colors we iterated on what those options would be and placed colored shapes on top of each other with various opacity levels and soft edges. We used common sentiments and selected colors by hand (1). xtine created a new, more contemporary version of the mood language (2). Owen used a gradient in Figma within a mask of circles to create a continuous gradient that spaced-out the color hues (3,4). 
 
 
-![xxxxx](images/10/10-14-big-feelings-mockups.png)
-Figure 10.14 A few of the mockups for Big Feelings. As you can see, an iterative process helped us to improve and test different layouts.
+![mockups2](images/10/10-14-big-feelings-mockups.png)
+A few of the mockups for Big Feelings. As you can see, an iterative process helped us to improve and test different layouts.
 
 
 
@@ -179,35 +179,226 @@ Figure 10.14 A few of the mockups for Big Feelings. As you can see, an iterative
 
 
 ![xxxxx](images/10/10-15-map-tiles.png)
-Figure 10.15 Three zoom levels in a map tileset. The labels in our graphic follow the z (zoom), x (longitude position), and y (latitude position) format of tileset templates.
+Figure 10.7 Three zoom levels in a map tileset. The labels in our graphic follow the z (zoom), x (longitude position), and y (latitude position) format of tileset templates.
 
 
 ![xxxxx](images/10/10-17-geojson.io-options.png)
-Figure 10.16 geojson.io is a user-friendly site for creating and formatting JSON map data.
+Figure 10.8 geojson.io is a user-friendly site for creating and formatting JSON map data.
 
 
 ![xxxxx](images/10/10-15-jodi-geogoo-5.png)
-Figure 10.17 GeoGoo https://geogoo.net by Jodi (Joan Heemskerk and Dirk Paesmans) is a wonderfully chaotic series of animations using the default icons of the Google Map API. Users can select from the dropdown options or simply refresh the page to load new iterations that visualize mathematical functions, symbols, or completely random designs across a variety of terrains and lunar surfaces. *While offline for a period, the site (thankfully) is live again.
+Figure 10.9 GeoGoo https://geogoo.net by Jodi (Joan Heemskerk and Dirk Paesmans) is a wonderfully chaotic series of animations using the default icons of the Google Map API. Users can select from the dropdown options or simply refresh the page to load new iterations that visualize mathematical functions, symbols, or completely random designs across a variety of terrains and lunar surfaces. *While offline for a period, the site (thankfully) is live again.
 
 
 ![xxxxx](images/10/10-18-leaflet-map-finished.png)
-Figure 10.18 The result of exercises in 10.2 is a map populated with fake data using two libraries, Leaflet (for the map) and Faker.js (for the data). 
+Figure 10.10 The result of exercises in 10.2 is a map populated with fake data using two libraries, Leaflet (for the map) and Faker.js (for the data). 
+
+
+
+## 10.3 Data & Maps
+
+```js
+async function main() {
+    let data = await fetchFeelings();
+    console.log(data);
+    await updateMap(data);
+}
+
+function updateMap(data) {
+    removeMarkers();
+    for (let i = 0; i < data.length; i++) {
+        console.log(data[i]);
+        markerLayer[i] = createMarker(data[i]);
+    }
+}
+```
+
+
+## 10.4 Using a Database - Bonus Module!
 
 
 
 
 
-## 10.3 Using a Database
+1. Create a new repo from our Big Feelings Starter template github.com/omundy/big-feelings-starter named big-feelings and then go to github.com/codespaces and open your new repository following our steps in exercise 3.2.1.
+2. You’ll see the structure is similar to our Bad Password API, with a `api/server.js` and `api/routes.js` file. Open `api/database/mongodb.js`. The database code is organized in its own file to “separate the concerns” and organize our work by their specific tasks. This file will connect to the database and return a reference to let us save and retrieve data. You will see that the database functionality (e.g. to create and insert data in the table) has been wrapped with functions to make it easier to run the database queries. 
 
 
 
+
+
+
+### Add data to the map
+
+1. Next, we will connect the web form that lets users submit new data. In `main.js` find the `submitForm()` function. This is called when a user clicks submit. Add the following code to store the form data into a variable called data and log it. If you test your form in a new preview window you will see a JS object containing properties for each of the form’s inputs.
+
+```js
+function submitForm(e) {
+    e.preventDefault();
+    let data = getFormData();
+    console.log(data);
+}
+```
+
+2. We’ve already added a `/api/feeling` route on the server that will receive the request from the form and update the database. Look at it inside `routes.js` and you will notice it uses `server.post` instead of server.get. This means you will need to tell fetch to send this data to the server using a `POST` request. Open main.js and add the following to the bottom of `submitForm()` to create a new options object you can use with fetch that sets the method to `POST`, adds a special header to inform the server it is sending JSON, and stores the data from the form in body. The JSON.stringify() function is built into JS and essentially converts a data object to the text equivalent so it can be sent over the internet.
+
+```js
+function submitForm(e) {
+    e.preventDefault();
+    let data = getFormData();
+    console.log(data);
+    let options = {
+        method: "POST",
+        headers: {
+        "Content-Type": "application/json",
+        },
+        body: JSON.stringify(data),
+    };
+}
+```
+
+3. Now add this fetch code below that sends the options containing the submitted data to the server. The route will return a new copy of the data, so we call the `updateMap()` function again and then a function called `showSuccessMsg()` to let the user know everything worked. You can test your project now, preferably in a new window so you can watch the console and make sure everything works.
+
+```js
+let options = {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(data),
+};
+fetch("/api/feeling", options)
+    .then((response) => response.json())
+    .then(async (json) => {
+    await updateMap(json);
+            showSuccessMsg("Your feeling was added");
+            });
+```
+
+
+
+
+<details>
+<summary>Exercise 10.3.1 Create A SQLite Database</summary>
+
+
+In this exercise you will use the command line and SQLite to create and insert information in a database using CRUD operations. SQLite is simple to use because it requires no special software to be installed on the server and saves the data in a single file. 
+
+1. Remix our Big Feelings Starter https://github.com/criticalwebdesign/big-feelings-starter project. Open the Glitch Terminal and type the below and press return. This will open an SQLite session with a connection to a new SQLite database (test.db) inside a hidden folder called .data.
+
+```bash
+sqlite3 .data/test.db
+```
+
+2. Keywords with a period in front are special commands in SQLite. Type the following to see if there are any tables in the database. 
+
+```bash
+.tables
+```
+
+3. Commands without a preceding period are run as SQL queries. Run this query to add a table called people with three columns. Databases increase their storage efficiency by restricting the data type that can be stored in a column. 
+
+```bash
+CREATE TABLE people ( year INTEGER, first TEXT, last TEXT );
+```
+
+4. Insert a new row in the table using the below query. SQL requires a semicolon. If you forget and press return it will assume you are still typing the query. Simply type the semicolon and press return again.
+
+```bash
+INSERT INTO people VALUES ( 1838, "John", "Muir" );
+```
+
+5. Now you can query the database to retrieve the data. We’ll use the * symbol to select all entries from the people table.
+
+```bash
+SELECT * FROM people;
+```
+
+6. Add another row.
+
+```bash
+INSERT INTO people VALUES ( 1864, "Nellie", "Bly" );
+```
+
+7. Run the select query again but reverse sort the results by year.
+
+```bash
+SELECT * FROM people ORDER BY year DESC;
+```
+
+8. To exit the SQLite session, type the following.
+
+```bash
+.exit
+```
+
+9. List the contents of the .data directory and you will see your database file has been created (Figure 10.19). 
+
+```bash
+ls -la .data
+```
 
 ![xxxxx](images/10/10-19-database-console.png)
 Figure 10.19 The results of exercise 10.3.1.
 
 
+</details>
+
+
+<details>
+<summary>Exercise 10.3.2 Use Node.js and SQLite</summary>
+
+
+Now that you have a fundamental understanding of how to create and query an SQLite database, in this exercise you will connect to and query the database using Node.js.
+
+1. You remixed our Big Feelings Starter https://github.com/criticalwebdesign/big-feelings-starter in the previous exercise. You’ll see the structure is similar to our Bad Password API, with a server.js and routes.js file. Open database.js. The database code is organized in its own file to “separate the concerns” and organize our work by their specific tasks. This file will connect to the database and return a reference to let us save and retrieve data. You will see that the database functionality (e.g. to create and insert data in the table) you learned in the previous exercise has been wrapped with functions to make it easier to run the database queries. 
+2. To use this file, open and go to the top of routes.js then import database.js with the following code before any other code. 
+
+```js
+import db from "./database.js";
+```
+
+3. You won’t notice a difference in the preview pane, but if you use the Terminal to list the files inside the .data directory you will see a new SQLite database file has been created.
+ 
+```js
+ls .data
+```
+
+4. Now you can add API routes that call the functions exported from database.js. Add the following to the routes function to retrieve data for the map. This route will use the db.getAll() function. It uses the await keyword to make sure and wait for the promise that queries the database to finish so that it has results before sending a reply, by returning data. Test this route now in a new browser window by going to <your-url>/api/feelings. You should see an empty array only because there is no data in the database, yet…
+
+```js
+server.get("/api/feelings", async function (request, reply) {
+    let data = await db.getAll();
+    return data;
+});
+```
+
+5. Add this route to the bottom of the routes function in routes.js to add test data to the database. This route is not meant to send data back, we are enabling it to add test data only and then the Fastify server will redirect the browser back to the home page. To test this route you need to simply visit <your-url>/addTestData or click the link under the map (Figure 10.20).
+
+```js
+server.get("/addTestData", async function (request, reply) {
+    await db.addTestData();
+    reply.redirect("/");
+});
+```
+
+
 ![xxxxx](images/10/10-20-big-feelings-api.png)
 Figure 10.20 Data in JSON format for our Big Feelings project. 
+
+
+### SQLite Tips
+
+- [SQLite](Resources#json)
+- Check a database file exists (in .data directory) `ls -la .data`
+- Delete (reset) a database `rm .data/sqlite.db` 
+- Dump a table `sqlite3 .data/sqlite.db "select * from People"`
+- Dump a table into an html file `sqlite3 .data/sqlite.db "select * from People" > export.html`
+
+</details>
+
+
+
 
 
 ![xxxxx](images/10/10-21-big-feelings-console.png)
@@ -219,78 +410,13 @@ Figure 10.22 The final version of the prompt for Chapter 10 can be found online 
 
 
 
-![xxxxx](images/10)
-Figure 10.23 The International Pussycats (in-progress) is a virtual post-punk band made with methods outlined in this chapter. 
+<!-- ![xxxxx](images/10)
+Figure 10.23 The International Pussycats (in-progress) is a virtual post-punk band made with methods outlined in this chapter.  -->
 
 
 
 
 
-## Other Tutorials 
-
-<details>
-<summary>Glitch (R.I.P.)</summary>
-
-
-### Glitch Tips
-
-- Check the status https://status.glitch.com/ 
-- Type `refresh` in the console to get a server to restart 
-- Start a server (if it didn't) `node .`
-- Import a file from the web `wget <url>`
-
-
-
-### Glitch Starter Projects
-
-> Note: [Glitch has moved on.](https://www.theverge.com/news/673457/glitch-coding-platform-shutting-down) [😢](https://blog.glitch.com/post/changes-are-coming-to-glitch/)
-
-- https://glitch.com/discover 
-- https://glitch.com/@glitch 
-- "Hello World" https://glitch.com/edit/#!/glitch-hello-website 
-- "Hello Node" https://glitch.com/edit/#!/glitch-hello-node 
-- "Hello Node/Express" https://glitch.com/edit/#!/hello-express 
-- "Hello Node/Express/SQLite" https://glitch.com/edit/#!/hello-sqlite  
-- https://blog.glitch.com/apps-we-love/
-- https://glitch.com/@storage
-
-
-
-</details>
-
-
-
-
-
-
-
-
-
-
-<details>
-<summary>SQLite</summary>
-
-
-
-### SQLite Tips
-
-- [SQLite](Resources#json)
-- Check a database file exists (in .data directory) `ls -la .data`
-- Delete (reset) a database `rm .data/sqlite.db` 
-- Dump a table `sqlite3 .data/sqlite.db "select * from People"`
-- Dump a table into an html file `sqlite3 .data/sqlite.db "select * from People" > export.html`
-
-
-
-
-</details>
-
-
-
-## Resources
-
-- [HTML & CSS](Resources#html-css)
-- [Javascript](Resources#javascript)
-- [Node.js](Resources#nodejs)
-- [JSON](Resources#json)
-
+https://www.mongodb.com/developer/languages/javascript/node-crud-tutorial/
+https://www.mongodb.com/developer/code-examples/javascript/node-connect-mongodb-3-3-2/
+https://northflank.com/guides/connecting-to-a-mongo-db-database-using-node-js
